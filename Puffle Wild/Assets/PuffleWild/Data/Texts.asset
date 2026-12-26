@@ -1,0 +1,1592 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b32bf3f465b475e2f6415188b50efd09, type: 3}
+  m_Name: Texts
+  m_EditorClassIdentifier: 
+  languages:
+  - English
+  - Deutsch
+  - "Espa\xF1ol"
+  - "Fran\xE7ais"
+  - "Portugu\xEAs"
+  - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+  systemLanguages: 0a0000000f000000220000000e0000001c0000001e000000i
+  entries:
+  - key: ph.assetsspeechbubble_container.ph_goal_met_text
+    texts:
+    - Goal achieved! Keep making matches for a higher score!
+    - "Ziel erreicht! Finde weiter Paare, f\xFCr eine h\xF6here Punktzahl!"
+    - "\xA1Objetivo conseguido! \xA1Sigue haciendo combinaciones para mejorar tu puntuaci\xF3n!"
+    - "Objectif atteint ! Continue \xE0 combiner des baies pour fair monter ton score !"
+    - Meta atingida! Continue combinando e ganhe mais pontos!
+    - "\u0426\u0435\u043B\u044C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u0430! \u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439 \u0432 \u0442\u043E\u043C \u0436\u0435 \u0434\u0443\u0445\u0435, \u0447\u0442\u043E\u0431\u044B \u0437\u0430\u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u043E\u0447\u043A\u0438!"
+  - key: ph.assetsspeechbubble_container.ph_timed_level_text
+    texts:
+    - Some challenges like this one are on a timer. Beat the clock, mate!
+    - Bei Herausforderungen wie dieser geht es um die Zeit. Sei schneller!
+    - "Algunos desaf\xEDos como este, est\xE1n en un cron\xF3metro. \xA1Derrota al reloj, amigo!"
+    - "Certains d\xE9fis comme celui-ci sont chronom\xE9tr\xE9s. Alors fonce !"
+    - "Alguns desafios, como este, dependem do tempo. Ven\xE7a o rel\xF3gio, colega!"
+    - "\u041D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0437\u0430\u0434\u0430\u043D\u0438\u044F \u043D\u0430\u0434\u043E \u0432\u044B\u043F\u043E\u043B\u043D\u0438\u0442\u044C \u0432 \u043E\u0442\u0432\u0435\u0434\u0451\u043D\u043D\u043E\u0435 \u0432\u0440\u0435\u043C\u044F. \u0423\u0441\u043F\u0435\u0439 \u0432\u0441\u0435 \u0432\u043E\u0432\u0440\u0435\u043C\u044F!"
+  - key: pw_collection.assetspuffle_details_container.blue_crystal_powerupdetails_text
+    texts:
+    - "Power-Up: Crystalizes three O\u2019berries into powerful Blasters to use!\n\nThis puffle\u2019s power is crystal clear!\n\n"
+    - "Power-Up: Kristallisiert drei O-Beeren zu m\xE4chtigen Blastern!\nDie Kraft dieses Puffles ist kristallklar"
+    - "Poder especial: cristaliza tres puffitos y los convierte en poderosas bayas. \xA1El poder de este puffle es cristal\xEDsimo"
+    - "Pouvoir : cristallise trois baies et les transforme en baies sp\xE9ciales puissantes !\nUn pouvoir de puffle tr\xE8s pr\xE9cieux"
+    - "Habilidade especial: cristaliza tr\xEAs puffitos em Frutuffles poderosos para usar!\nO poder deste puffle \xE9 cristalino"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0442\u0440\u0438 \u044F\u0433\u043E\u0434\u044B \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438 \u043A\u0440\u0438\u0441\u0442\u0430\u043B\u043B\u0438\u0437\u0443\u044E\u0442\u0441\u044F, \u043F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u044F\u0441\u044C \u0432 \u043C\u043E\u0449\u043D\u044B\u0435 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0438!\n\u0421\u0438\u043B\u0430 \u044D\u0442\u043E\u0433\u043E \u043F\u0430\u0444\u043B\u0430 \u043A\u0440\u0438\u0441\u0442\u0430\u043B\u044C\u043D\u043E \u0447\u0438\u0441\u0442\u0430"
+  - key: pw_collection.assetspuffle_details_container.ghost_puffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Scares up three powerful Blasters to use!
+
+      Helps to win even the most chilling challenges.
+
+'
+    - "Power-Up: St\xF6bert drei m\xE4chtige Blaster auf!\nDamit gewinnt man sogar die schaurigsten Herausforderungen."
+    - "Poder: \xA1Consigue tres Bayas poderosas para asustar!\nTe ayudar\xE1 a ganar hasta los desaf\xEDos m\xE1s escalofriantes."
+    - "Pouvoir sp\xE9cial\_: fait surgir trois baies sp\xE9ciales \xE0 utiliser !\nPermet de r\xE9ussir les plus terrifiants des d\xE9fis."
+    - "Habilidade Especial: Assusta at\xE9 tr\xEAs Adrenalinas poderosas para usar!\nAjuda a vencer desafios de arrepiar."
+    - "\u0443\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u042D\u043D\u0435\u0440\u0433\u0438\u044F \u0441\u0442\u0440\u0430\u0445\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 3 \u043C\u043E\u0449\u043D\u044B\u0445 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044F!\n\u041F\u043E\u043C\u043E\u0436\u0435\u0442 \u043F\u0440\u043E\u0439\u0442\u0438 \u0434\u0430\u0436\u0435 \u0441\u0430\u043C\u044B\u0435 \u0436\u0443\u0442\u043A\u0438\u0435 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u044F."
+  - key: pw_collection.stage.instruction_text
+    texts:
+    - Tap a Puffle to find out more!
+    - Tippe auf einen Puffle, um mehr zu erfahren!
+    - "\xA1Toca un puffle para saber m\xE1s!"
+    - "Touche un puffle pour plus d'infos\_!"
+    - Toque em um puffle para saber mais!
+    - "\u041A\u043E\u0441\u043D\u0438\u0441\u044C \u043F\u0430\u0444\u043B\u0430, \u0447\u0442\u043E\u0431\u044B \u0443\u0437\u043D\u0430\u0442\u044C \u043E \u043D\u0451\u043C."
+  - key: pw_help.assetshow_to_play.blasters_instruction_text
+    texts:
+    - Match L or T Shapes to make Zap Blasters!
+    - Bringe die L- oder T-Form zusammen, um Strom-Blaster zu erzeugen!
+    - "\xA1Forma una L o T para crear una Explosi\xF3n m\xE1gica!"
+    - "Aligne les baies en forme de L ou de T pour obtenir une Baie foudroyante\_!"
+    - "Fa\xE7a combina\xE7\xF5es em forma de L ou T para formar MegaFrutuffles!"
+    - "\u0421\u043E\u0431\u0438\u0440\u0430\u0439 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u0438 \u0432 \u0432\u0438\u0434\u0435 L \u0438\u043B\u0438 T, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u0432\u0437\u0440\u044B\u0432\u043D\u043E\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C!"
+  - key: pw_help.assetshow_to_play.header_blaster_text
+    texts:
+    - Blasters
+    - Blaster
+    - Bayas poderosas
+    - "Baies sp\xE9ciales"
+    - Frutuffles Especiais
+    - "\u0420\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0438"
+  - key: pw_help.assetshow_to_play.header_howtoplay_text
+    texts:
+    - How To Play
+    - Anleitung
+    - "C\xF3mo jugar"
+    - Comment jouer
+    - Como Jogar
+    - "\u041A\u0430\u043A \u0438\u0433\u0440\u0430\u0442\u044C"
+  - key: pw_help.assetshow_to_play.header_moreblasters_text
+    texts:
+    - More Blasters
+    - Mehr Blaster
+    - "M\xE1s bayas poderosas"
+    - "Plus de baies sp\xE9ciales"
+    - Mais Frutuffles Especiais
+    - "\u0415\u0449\u0451 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0438"
+  - key: pw_help.assetshow_to_play.howtoplay_instruction_text
+    texts:
+    - 'Swipe a berry to swap it with another nearby.
+
+      Match 3 berries of the same color to pop them.'
+    - "Streiche \xFCber eine Beere, um sie mit einer anderen in der N\xE4he auszutauschen. Bringe 3 Beeren derselben Farbe zusammen, um sie platzen zu lassen."
+    - Arrastra una baya para intercambiarla por otra cercana. Haz coincidir 3 del mismo color para que exploten.
+    - "Fais glisser une baie pour l'\xE9changer avec une autre \xE0 proximit\xE9.\nCombine 3\_baies de la m\xEAme couleur pour les \xE9liminer."
+    - "Arraste um frutuffle para troc\xE1-lo de lugar com outro.\n Combine 3 frutuffles da mesma cor para elimin\xE1-los."
+    - "\u041F\u0440\u043E\u0432\u0435\u0434\u0438 \u043F\u043E \u044F\u0433\u043E\u0434\u0435, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043C\u0435\u043D\u044F\u0442\u044C \u0435\u0451 \u0441 \u044F\u0433\u043E\u0434\u043E\u0439 \u043F\u043E \u0441\u043E\u0441\u0435\u0434\u0441\u0442\u0432\u0443.\n\u0421\u043E\u0431\u0435\u0440\u0438 3 \u044F\u0433\u043E\u0434\u044B \u043E\u0434\u043D\u043E\u0433\u043E \u0446\u0432\u0435\u0442\u0430, \u0447\u0442\u043E\u0431\u044B \u0443\u0431\u0440\u0430\u0442\u044C \u0438\u0445 \u0441 \u043F\u043E\u043B\u044F."
+  - key: pw_help.assetshow_to_play.moreblasters_instruction_text
+    texts:
+    - 'Match 4 to make a spinning Berry Blaster!
+
+      Match 5 to make Super Blasters.
+
+      Combine Blasters for more crazy effects!'
+    - "Bringe 4 zusammen, um einen drehenden\nBeeren-Blaster zu erzeugen!\nBringe 5 zusammen, um einen Super-Blaster zu erzeugen.\nKombiniere Blaster f\xFCr verr\xFCckte Effekte!"
+    - "\xA1Haz coincidir 4 para crear una Estallabayas giratoria! \n5 iguales crean una Explosi\xF3n de color. \xA1Combina las Bayas \npoderosas para m\xE1s efectos locos!"
+    - "Aligne 4\_baies pour obtenir une Baie Explosive\_!\nAligne 5\_baies pour obtenir une Super Baie.\nCombine les baies sp\xE9ciales pour plus d'effets surprenants !"
+    - "Combine 4 para formar um SuperFrutuffle girat\xF3rio!\nCombine 5 para formar MasterFrutuffles.\nCombine Frutuffles Especiais para mais efeitos incr\xEDveis!"
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 4 \u044F\u0433\u043E\u0434\u044B, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u044F\u0433\u043E\u0434\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C!\n\u0421\u043E\u0431\u0435\u0440\u0438 5 \u044F\u0433\u043E\u0434, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u0441\u0443\u043F\u0435\u0440-\u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C.\n\u041A\u043E\u043C\u0431\u0438\u043D\u0438\u0440\u0443\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0438 \u0434\u043B\u044F \u043F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u044F \u0443\u0434\u0438\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0445 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u043E\u0432!"
+  - key: pw_help.assetspowerups.chargepuffles_instruction_text
+    texts:
+    - 'Matched berries feed puffles.
+
+      As they eat, their charge bars fill up!'
+    - "Gleiche Beeren f\xFCttern Puffles. Durch Essen f\xFCllt sich ihre Ladungsanzeige!"
+    - "Juntas, las bayas iguales alimentan a los puffles. \xA1Cuando comen, recargan sus pilas!"
+    - "Aligne les baies pour nourrir les puffles.\nLeur barre se recharge quand ils mangent\_!"
+    - "Combina\xE7\xF5es de frutuffles alimentam os puffles.\n Quando eles comem, sua energia aumenta!"
+    - "\u0421\u043E\u0431\u0440\u0430\u043D\u043D\u044B\u043C\u0438 \u044F\u0433\u043E\u0434\u0430\u043C\u0438 \u043A\u043E\u0440\u043C\u044F\u0442\u0441\u044F \u043F\u0430\u0444\u043B\u044B.\n\u041A\u043E\u0433\u0434\u0430 \u043F\u0430\u0444\u043B\u044B \u0435\u0434\u044F\u0442, \u0448\u043A\u0430\u043B\u0430 \u0438\u0445 \u0437\u0430\u0440\u044F\u0434\u0430 \u0437\u0430\u043F\u043E\u043B\u043D\u044F\u0435\u0442\u0441\u044F!"
+  - key: pw_help.assetspowerups.header_chargepuffles_text
+    texts:
+    - Charge Up Your Puffles
+    - Lade deine Puffles auf.
+    - Recarga a tus puffles
+    - Recharge tes puffles
+    - "D\xEA Mais Energia aos Seus Puffles"
+    - "\u0417\u0430\u0440\u044F\u0436\u0430\u0439 \u0441\u0432\u043E\u0438\u0445 \u043F\u0430\u0444\u043B\u043E\u0432"
+  - key: pw_help.assetspowerups.header_morepowerups_text
+    texts:
+    - More Power-Ups
+    - Mehr Power-ups
+    - "M\xE1s poderes"
+    - Plus de pouvoirs
+    - Mais Habilidades
+    - "\u0415\u0449\u0451 \u0443\u0441\u0438\u043B\u0435\u043D\u0438\u044F"
+  - key: pw_help.assetspowerups.header_pickyourpuffle_text
+    texts:
+    - Pick Your Puffles
+    - "W\xE4hle deine Puffles."
+    - Elige tus puffles
+    - Choisis tes puffles
+    - Escolha Seus Puffles
+    - "\u0412\u044B\u0431\u0435\u0440\u0438 \u043F\u0430\u0444\u043B\u043E\u0432"
+  - key: pw_help.assetspowerups.header_pufflepowerups_text
+    texts:
+    - Puffle Power-Ups
+    - Puffle-Power-ups
+    - Poderes de tus puffles
+    - Pouvoirs de puffle
+    - Habilidades dos Puffles
+    - "\u0421\u043F\u043E\u0441\u043E\u0431\u043D\u043E\u0441\u0442\u0438 \u043F\u0430\u0444\u043B\u043E\u0432"
+  - key: pw_help.assetspowerups.morepowerups_instruction_text
+    texts:
+    - 'Each puffle power-up helps you win.
+
+      Play with more puffles to win faster!'
+    - 'Jedes Puffle-Power-up verhilft dir zum Sieg.
+
+      Spiele mit mehreren Puffles, um schneller zu gewinnen!'
+    - "El poder de cada puffle te ayuda a ganar. \xA1Juega con \nm\xE1s puffles para ganar m\xE1s r\xE1pido!"
+    - "Le pouvoir sp\xE9cial des puffles t'aide \xE0 gagner.\nJoue avec plus de puffles pour gagner plus rapidement\_!"
+    - "As habilidades especiais ajudam voc\xEA a vencer.\n Jogue com mais puffles para vencer mais r\xE1pido!"
+    - "\u041A\u0430\u0436\u0434\u043E\u0435 \u0443\u0441\u0438\u043B\u0435\u043D\u0438\u0435 \u043F\u0430\u0444\u043B\u043E\u0432 \u043F\u043E\u043C\u043E\u0433\u0430\u0435\u0442 \u0442\u0435\u0431\u0435 \u043F\u043E\u0431\u0435\u0434\u0438\u0442\u044C.\n\u0411\u0435\u0440\u0438 \u0441 \u0441\u043E\u0431\u043E\u0439 \u0431\u043E\u043B\u044C\u0448\u0435 \u043F\u0430\u0444\u043B\u043E\u0432, \u0447\u0442\u043E\u0431\u044B \u0432\u044B\u0438\u0433\u0440\u0430\u0442\u044C \u0431\u044B\u0441\u0442\u0440\u0435\u0435!"
+  - key: pw_help.assetspowerups.pickyourpuffle_instruction_text
+    texts:
+    - 'Pick puffles from your collection for each level.
+
+
+      Drag a puffle to a platform.'
+    - "W\xE4hle Puffles aus deiner Sammlung f\xFCr jedes Level. Ziehe einen Puffle auf eine Plattform."
+    - "Selecciona puffles desde tu colecci\xF3n para cada nivel. Arrastra a un puffle hasta una plataforma. "
+    - "Choisis des puffles de ta collection pour jouer dans chaque niveau. D\xE9place un puffle sur une plateforme. "
+    - "Pegue os puffles de sua cole\xE7\xE3o em cada n\xEDvel. Arraste um puffle at\xE9 a plataforma. "
+    - "\u0412\u044B\u0431\u0438\u0440\u0430\u0439 \u043F\u0430\u0444\u043B\u043E\u0432 \u0438\u0437 \u0441\u0432\u043E\u0435\u0439 \u043A\u043E\u043B\u043B\u0435\u043A\u0446\u0438\u0438 \u0434\u043B\u044F \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u0443\u0440\u043E\u0432\u043D\u044F. \u041F\u0435\u0440\u0435\u0442\u0430\u0449\u0438 \u043F\u0430\u0444\u043B\u0430 \u043D\u0430 \u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u0443. "
+  - key: pw_help.assetspowerups.pufflepowerups_instruction_text
+    texts:
+    - 'Puffles burst with energy when fully charged.
+
+      Tap a charged puffle to use his power-up ability!'
+    - 'Puffles explodieren vor Energie, wenn sie komplett aufgeladen sind.
+
+      Tippe auf einen geladenen Puffle, um sein Power-up zu verwenden!'
+    - "\xA1Recargados al 100%, los puffles estallan de energ\xEDa! \xA1Toca a puffle recargado para usar su poder especial!"
+    - "Les puffles sont plein d'\xE9nergie quand la barre est totalement charg\xE9e. Touche un puffle charg\xE9 pour utiliser son pouvoir sp\xE9cial\_!"
+    - "Os puffles explodem de energia quando est\xE3o totalmente alimentados.\n Toque em um puffle que esteja cheio de energia para usar sua habilidade especial!"
+    - "\u041F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0437\u0430\u0440\u044F\u0436\u0435\u043D\u043D\u044B\u0435 \u043F\u0430\u0444\u043B\u044B \u043C\u043E\u0433\u0443\u0442 \u0432\u0437\u0440\u044B\u0432\u043E\u043C \u0432\u044B\u0441\u0432\u043E\u0431\u043E\u0434\u0438\u0442\u044C \u044D\u043D\u0435\u0440\u0433\u0438\u044E.\n\u041A\u043E\u0441\u043D\u0438\u0441\u044C \u0437\u0430\u0440\u044F\u0436\u0435\u043D\u043D\u043E\u0433\u043E \u043F\u0430\u0444\u043B\u0430, \u0447\u0442\u043E\u0431\u044B \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0435\u0433\u043E \u043E\u0441\u043E\u0431\u0443\u044E \u0441\u043F\u043E\u0441\u043E\u0431\u043D\u043E\u0441\u0442\u044C!"
+  - key: pw_home.stage.mypuffles_text
+    texts:
+    - My Puffles
+    - Meine Puffles
+    - Mis puffles
+    - Mes puffles
+    - Meus Puffles
+    - "\u041C\u043E\u0438 \u043F\u0430\u0444\u043B\u044B"
+  - key: pw_home.stage.play_text
+    texts:
+    - Play
+    - Spielen
+    - Jugar
+    - Jouer
+    - Jogar
+    - "\u0418\u0433\u0440\u0430\u0442\u044C"
+  - key: pw_ingame.stage.quit_text
+    texts:
+    - Are you sure you want to quit?
+    - "Bist du sicher, dass du das Spiel beenden m\xF6chtest?"
+    - "\xBFRealmente quieres salir?"
+    - Veux-tu vraiment quitter la partie ?
+    - Tem certeza de que deseja sair?
+    - "\u0422\u043E\u0447\u043D\u043E \u0445\u043E\u0447\u0435\u0448\u044C \u0432\u044B\u0439\u0442\u0438?"
+  - key: pw_levelstart.assetsgoal_list_container.goal_clear_obstacles_text
+    texts:
+    - Clear all the snow
+    - "R\xE4ume den ganzen Schnee ab."
+    - Deshazte de toda la nieve
+    - "\xC9limine toute la neige"
+    - Elimine toda a neve
+    - "\u0423\u0431\u0435\u0440\u0438 \u0432\u0435\u0441\u044C \u0441\u043D\u0435\u0433"
+  - key: pw_levelstart.assetsgoal_list_container.goal_popoberries_text
+    texts:
+    - Pop these O'berries
+    - Lasse diese O-Beeren zerplatzen.
+    - Haz estallar estos puffitos.
+    - "\xC9limine ces baies"
+    - Elimine estes frutuffles
+    - "\u0423\u0431\u0435\u0440\u0438 \u044D\u0442\u0438 \u044F\u0433\u043E\u0434\u044B \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438"
+  - key: pw_levelstart.assetsgoal_list_container.goal_score_text
+    texts:
+    - Score at least 000 points
+    - Erreiche mindestens 000 Punkte.
+    - Consigue al menos 000 puntos
+    - "Marque au moins 000\_points"
+    - "Fa\xE7a pelo menos 000 pontos"
+    - "\u041D\u0430\u0431\u0435\u0440\u0438 \u043A\u0430\u043A \u043C\u0438\u043D\u0438\u043C\u0443\u043C 000 \u043E\u0447\u043A\u043E\u0432."
+  - key: pw_levelstart.stage.header_pufflewilds_text
+    texts:
+    - 'The Wilds '
+    - Tal
+    - El Bosque
+    - La Nature
+    - Bosque Selvagem
+    - "\u041B\u0435\u0441"
+  - key: pw_levelstart.stage.header_wildwoods_text
+    texts:
+    - Wild Woods
+    - Wilder Wald
+    - Bosque salvaje
+    - Bois sauvages
+    - Bosque Selvagem
+    - "\u0414\u0438\u043A\u0438\u0435 \u043B\u0435\u0441\u0430"
+  - key: pw_levelstart.stage.tap_instruction_text
+    texts:
+    - Tap slots to select puffles
+    - "Tippe auf Slots, um Puffles auszuw\xE4hlen."
+    - Toca los espacios para elegir puffles
+    - "Touche les cases pour s\xE9lectionner des puffles"
+    - Toque nas plataformas para escolher seus puffles
+    - "\u041A\u043E\u0441\u043D\u0438\u0441\u044C \u044F\u0447\u0435\u0435\u043A, \u0447\u0442\u043E\u0431\u044B \u0432\u044B\u0431\u0440\u0430\u0442\u044C \u043F\u0430\u0444\u043B\u043E\u0432"
+  - key: pw_map.assetslocked_starberry_node_popup.more_starberries_text
+    texts:
+    - "Sorry!\n\nYou need 70 Star O'berries \n\nto open this area."
+    - "Sorry!\nDu brauchst 70 Stern-O-Beeren, um diesen Bereich zu \xF6ffnen."
+    - "\xA1Uy!\nPara abrir esta zona necesitas 70 puffitos estrellas."
+    - "D\xE9sol\xE9\_!\nIl te faut 70 Baies d'\xE9toile pour d\xE9bloquer cette zone."
+    - "Desculpe.\nS\xE3o necess\xE1rios 70 puffitos estrela para abrir esta \xE1rea."
+    - "\u0418\u0437\u0432\u0438\u043D\u0438!\n\u043D\u043E \u0442\u0435\u0431\u0435 \u043D\u0443\u0436\u043D\u043E 70 \u044F\u0433\u043E\u0434 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438, \u0447\u0442\u043E\u0431\u044B \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u044D\u0442\u0443 \u043E\u0431\u043B\u0430\u0441\u0442\u044C."
+  - key: pw_ph.assetsspeechbubble_container.ph_bonusnode_text
+    texts:
+    - Look, a puffle creature roams here! Complete this Bonus challenge to add one to your collection!
+    - "Sieh mal, ein Puffle-Wesen! Schlie\xDFe diese Bonus-Herausforderung ab, um eins deiner Sammlung hinzuzuf\xFCgen!"
+    - "\xA1Mira! Aqu\xED hay una criatura puffl\xEDstica dando vueltas \xA1Completa este reto extra para sumar una a tu colecci\xF3n!"
+    - "Regarde, un puffle se trouve par ici\_! Termine ce d\xE9fi bonus pour ajouter un puffle \xE0 ta collection\_!"
+    - "Olha, tem um ser puff\xEDstico passeando por ali! Complete este desafio extra para adicion\xE1-lo \xE0 sua cole\xE7\xE3o!"
+    - "\u0421\u043C\u043E\u0442\u0440\u0438, \u0442\u0443\u0442 \u0435\u0441\u0442\u044C \u0434\u0438\u043A\u0438\u0439 \u043F\u0430\u0444\u043B. \u0412\u044B\u043F\u043E\u043B\u043D\u0438 \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u0443\u044E \u0437\u0430\u0434\u0430\u0447\u0443, \u0447\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0435\u0433\u043E \u0432 \u0441\u0432\u043E\u044E \u043A\u043E\u043B\u043B\u0435\u043A\u0446\u0438\u044E!"
+  - key: pw_ph.assetsspeechbubble_container.ph_reward_wildpuffle_collection_prompt_text
+    texts:
+    - To see your puffles, tap the My Puffles button in the corner.
+    - "Tippe auf \u201EMeine Puffles\u201C in der Ecke, um deine Puffles zu sehen."
+    - "Para ver tus puffles, toca el bot\xF3n de Mis Puffles en la esquina."
+    - Pour voir tes puffles, touche le bouton "Mes puffles" dans le coin.
+    - "Para ver seus puffles, toque no bot\xE3o Meus puffles no canto."
+    - "\u0427\u0442\u043E\u0431\u044B \u043F\u0440\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0441\u0432\u043E\u0438\u0445 \u043F\u0430\u0444\u043B\u043E\u0432, \u043D\u0430\u0436\u043C\u0438 \u043A\u043D\u043E\u043F\u043A\u0443 \u201C\u041C\u043E\u0438 \u043F\u0430\u0444\u043B\u044B\u201D \u0432 \u0443\u0433\u043B\u0443."
+  - key: pw_ph.assetsspeechbubble_container.ph_reward_wildpuffle_text
+    texts:
+    - Way to go! You can play with this puffle in Club Penguin too.
+    - Gut gemacht! Du kannst mit diesem Puffle auch in Club Penguin spielen.
+    - "\xA1Buena onda! Tambi\xE9n puedes jugar con este puffle en Club Penguin."
+    - Bravo ! Tu peux aussi jouer avec ce puffle dans Club Penguin.
+    - "Muito bem! Voc\xEA tamb\xE9m pode jogar com esse puffle no Club Penguin."
+    - "\u041E\u0442\u043B\u0438\u0447\u043D\u043E! \u0421 \u044D\u0442\u0438\u043C \u043F\u0430\u0444\u043B\u043E\u043C \u0442\u044B \u043C\u043E\u0436\u0435\u0448\u044C \u0441\u044B\u0433\u0440\u0430\u0442\u044C \u0432 \u201C\u041A\u043B\u0443\u0431\u0435 \u043F\u0438\u043D\u0433\u0432\u0438\u043D\u043E\u0432\u201D."
+  - key: pw_puffle_info_cards.stage.blue_crystal_name_text
+    texts:
+    - Crystal
+    - Kristall
+    - Cristal
+    - Cristal
+    - Cristal
+    - "\u0425\u0440\u0443\u0441\u0442\u0430\u043B\u044C\u043D\u044B\u0439"
+  - key: pw_puffle_info_cards.stage.ghost_name_text
+    texts:
+    - Ghost
+    - Geist
+    - Fantasma
+    - "Fant\xF4me"
+    - Fantasma
+    - "\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u043F\u0430\u0444\u043B"
+  - key: pw_puffleselect.assetspuffle_info_dialog.black_deerpuffle_name_text
+    texts:
+    - 'Black Deer Puffle
+
+
+'
+    - 'Schwarzer Reh-Puffle
+
+
+'
+    - Puffle ciervo negro
+    - 'Puffle cerf noir
+
+
+'
+    - Puffle Cervo Preto
+    - "\u0427\u0451\u0440\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u043E\u043B\u0435\u043D\u044C\n\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.black_deerpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Flying fireballs blast a row of O\u2019berries!\n\nSnow, rocks, and vines all melt for this fiery fellow.\n\n"
+    - "Power-up: Fliegende Feuerb\xE4lle sprengen eine Reihe O-Beeren!\nSchnee, Felsen und Lianen sind f\xFCr diesen feurigen Gesellen kein Hindernis.\n"
+    - "Poder: \xA1sus bolas de fuego voladoras hacen estallar una fila de puffitos! Nieve, piedras y enredaderas se derriten por este ardiente bichito."
+    - "Pouvoir sp\xE9cial\_: Des boules de feu volantes \xE9liminent une ligne de baies\_!\nNeige, rochers et plantes, rien de lui r\xE9siste."
+    - 'Habilidade Especial: Suas chamas voadoras explodem uma linha inteira de frutuffles! Neve, pedras e plantas... tudo se derrete por este amiguinho flamejante.'
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0428\u0430\u0440\u043E\u0432\u044B\u0435 \u043C\u043E\u043B\u043D\u0438\u0438 \u0432\u044B\u0436\u0438\u0433\u0430\u044E\u0442 \u0440\u044F\u0434 \u044F\u0433\u043E\u0434!\n\u042D\u0442\u043E\u043C\u0443 \u043C\u0430\u043B\u044B\u0448\u0443 \u0441 \u043E\u0433\u043D\u0435\u043D\u043D\u044B\u043C \u0442\u0435\u043C\u043F\u0435\u0440\u0430\u043C\u0435\u043D\u0442\u043E\u043C \u043D\u0438\u043F\u043E\u0447\u0451\u043C \u043D\u0438 \u0441\u043D\u0435\u0433, \u043D\u0438 \u043A\u0430\u043C\u043D\u0438, \u043D\u0438 \u043B\u0438\u0430\u043D\u044B.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.black_puffle_name_text
+    texts:
+    - 'Black Puffle
+
+'
+    - 'Schwarzer Puffle
+
+'
+    - Puffle negro
+    - 'Puffle noir
+
+'
+    - 'Puffle Preto
+
+'
+    - "\u0427\u0451\u0440\u043D\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.black_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Blasts a row of O\u2019berries in a blaze of power!\n\nSnow, rocks, and vines all melt for this puffle.\n\n"
+    - 'Power-up: Sprengt eine Reihe O-Beeren in einem Kraftausbruch!
+
+      Schnee, Felsen und Lianen schmelzen beim Anblick dieses Puffles.
+
+'
+    - "Poder: \xA1hace estallar una fila entera de puffitos con un rayo de luz! Nieve, piedras y enredaderas se derriten por este puffle."
+    - "Pouvoir sp\xE9cial\_: \xC9limine une ligne de baies avec fracas\_!\nNeige, rochers et plantes, rien ne r\xE9siste \xE0 ce puffle."
+    - "Habilidade Especial: Destr\xF3i uma linha inteira de frutuffles com uma chama de poder!\n\nNeve, pedras e plantas...tudo se derrete por este puffle.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041C\u043E\u0433\u0443\u0447\u0438\u0439 \u0440\u0430\u0437\u0440\u044F\u0434 \u044D\u043D\u0435\u0440\u0433\u0438\u0438 \u0432\u0437\u0440\u044B\u0432\u0430\u0435\u0442 \u0440\u044F\u0434 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438!\n\u042D\u0442\u043E\u043C\u0443 \u043F\u0430\u0444\u043B\u0443 \u043D\u0438\u043F\u043E\u0447\u0451\u043C \u043D\u0438 \u0441\u043D\u0435\u0433, \u043D\u0438 \u043A\u0430\u043C\u043D\u0438, \u043D\u0438 \u043B\u0438\u0430\u043D\u044B.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.black_trexpuffle_name_text
+    texts:
+    - 'Black T-Rex Puffle
+
+'
+    - 'Schwarzer T-rex-Puffle
+
+'
+    - Puffle T-Rex negro
+    - 'Puffle tyrannosaure noir
+
+'
+    - 'Puffle T-Rex Preto
+
+'
+    - "\u0427\u0451\u0440\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u0442\u0438\u0440\u0430\u043D\u043D\u043E\u0437\u0430\u0432\u0440\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.black_trexpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Blasts a row of O\u2019berries with a fiery burst!\n\nSnow, rocks, and vines all melt for this prehistoric puffle."
+    - 'Power-up: Sprengt eine Reihe O-Beeren in einem Feuer-Ausbruch!
+
+      Schnee, Felsen und Lianen schmelzen beim Anblick dieses Urzeit-Puffles.'
+    - "Poder: \xA1hace estallar una fila entera de puffitos con una megaexplosi\xF3n! Nieve, piedras y enredaderas se derriten por este prehist\xF3rico puffle."
+    - "Pouvoir sp\xE9cial\_: \xC9limine une ligne de baies avec fracas\_!\nNeige, rochers et plantes, rien ne r\xE9siste \xE0 ce puffle pr\xE9historique."
+    - "Habilidade Especial: Destr\xF3i uma linha inteira de frutuffles com uma chama de poder!\n\nNeve, pedras e plantas...tudo se derrete por este puffle pr\xE9-hist\xF3rico.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041C\u043E\u0449\u043D\u0430\u044F \u043E\u0433\u043D\u0435\u043D\u043D\u0430\u044F \u0432\u0441\u043F\u044B\u0448\u043A\u0430 \u0432\u0437\u0440\u044B\u0432\u0430\u0435\u0442 \u0440\u044F\u0434 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438!\n\u042D\u0442\u043E\u043C\u0443 \u0434\u043E\u0438\u0441\u0442\u043E\u0440\u0438\u0447\u0435\u0441\u043A\u043E\u043C\u0443 \u043F\u0430\u0444\u043B\u0443 \u043D\u0438\u043F\u043E\u0447\u0451\u043C \u043D\u0438 \u0441\u043D\u0435\u0433, \u043D\u0438 \u043A\u0430\u043C\u043D\u0438, \u043D\u0438 \u043B\u0438\u0430\u043D\u044B."
+  - key: pw_puffleselect.assetspuffle_info_dialog.blackpuffle_chargedetails_text
+    texts:
+    - "Charge with: Black O\u2019Berries \n"
+    - "Laden mit: Schwarze O-Beeren \n"
+    - 'Recargar con: puffitos negros'
+    - "Charger avec\_: Baies noires \n"
+    - "Alimenta-se de: Frutuffles Pretos \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0427\u0451\u0440\u043D\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_deerpuffle_name_text
+    texts:
+    - 'Blue Deer Puffle
+
+
+'
+    - 'Blauer Reh-Puffle
+
+
+'
+    - Puffle ciervo celeste
+    - 'Puffle cerf bleu
+
+
+'
+    - Puffle Cervo Azul
+    - "\u0421\u0438\u043D\u0438\u0439 \u043F\u0430\u0444\u043B-\u043E\u043B\u0435\u043D\u044C\n\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_deerpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Bounces a regular O\u2019berry into a powerful Blaster! \nThis loyal deer of a puffle will never leave you feeling blue.\n"
+    - "Power-up: Verwandelt eine normale O-Beere in einen m\xE4chtigen Blaster! \nDieser loyale Reh-Puffle wird niemals zulassen, dass du schlechte Laune hast.\n"
+    - "Poder: \xA1convierte un puffito silvestre en una Baya poderosa! Este leal puffle ciervo nunca te dejar\xE1 a solas. "
+    - "Pouvoir sp\xE9cial\_: Transforme une baie normale en une puissante Baie sp\xE9ciale\_! \nCe fid\xE8le puffle cerf ne te laissera jamais avoir le blues.\n"
+    - "Habilidade Especial: Transforma um frutuffle comum em um poderoso Frutuffle Especial! \nEste fiel puffle cervo nunca vai deixar voc\xEA na m\xE3o.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041E\u0431\u044B\u0447\u043D\u0430\u044F \u044F\u0433\u043E\u0434\u0430 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438 \u043F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044F \u0432 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C! \u042D\u0442\u043E\u0442 \u0432\u0435\u0440\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u043E\u043B\u0435\u043D\u044C \u2013 \u0441\u0438\u043D\u0435\u0433\u043E \u0446\u0432\u0435\u0442\u0430, \u0438 \u043E\u043D \u0438\u0437\u0431\u0430\u0432\u0438\u0442 \u0442\u0435\u0431\u044F \u043E\u0442 \u0437\u0435\u043B\u0451\u043D\u043E\u0439 \u0442\u043E\u0441\u043A\u0438."
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_dogpuffle_name_text
+    texts:
+    - 'Blue Dog Puffle
+
+'
+    - 'Blauer Hunde-Puffle
+
+'
+    - Puffle perro celeste
+    - 'Puffle chien bleu
+
+'
+    - "C\xE3opuffle Azul\n"
+    - "\u0421\u0438\u043D\u0438\u0439 \u043F\u0430\u0444\u043B-\u043F\u0451\u0441\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_dogpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Turns a plain O\u2019berry into a powerful Blaster! \nThis loyal puffle always fetches a ball to help you win.\n"
+    - "Power-up: Verwandelt eine schlichte O-Beere in einen m\xE4chtigen Blaster! \nDieser loyale Puffle f\xE4ngt immer einen Ball, um dir beim Gewinnen zu helfen.\n"
+    - "Poder: \xA1convierte un puffito silvestre en una Baya poderosa! Este leal puffle siempre busca una pelota para ayudarte a ganar."
+    - "Pouvoir sp\xE9cial\_: Transforme une baie normale en une puissante Baie sp\xE9ciale\_! \nCe fid\xE8le puffle va toujours chercher une balle pour t'aider \xE0 gagner.\n"
+    - "Habilidade Especial: Transforma um frutuffle comum em um poderoso Frutuffle Especial! Este puffle fiel \xE9 um \xF3timo companheiro de vit\xF3rias!"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041F\u0440\u043E\u0441\u0442\u0430\u044F \u044F\u0433\u043E\u0434\u0430 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438 \u043F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044F \u0432 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C! \n\u042D\u0442\u043E\u0442 \u0432\u0435\u0440\u043D\u044B\u0439 \u043F\u0430\u0444\u043B \u0432\u0441\u0435\u0433\u0434\u0430 \u0433\u043E\u0442\u043E\u0432 \u043F\u043E\u043C\u043E\u0447\u044C \u0442\u0435\u0431\u0435 \u0432\u044B\u0438\u0433\u0440\u0430\u0442\u044C.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_puffle_name_text
+    texts:
+    - 'Blue Puffle
+
+'
+    - 'Blauer Puffle
+
+'
+    - Puffle celeste
+    - 'Puffle bleu
+
+'
+    - 'Puffle Azul
+
+'
+    - "\u0421\u0438\u043D\u0438\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Turns a plain O\u2019berry into a powerful Blaster with his bouncy ball! \nThis team player always helps you have a ball in the wilds.\n"
+    - "Power-up: Verwandelt mit seinem Ball eine schlichte O-Beere in einen m\xE4chtigen Blaster! \nDieser Teamplayer hilft dir in der Wildnis immer mit einem Ball aus.\n"
+    - "Poder: \xA1convierte un puffito silvestre en una Baya poderosa con su pelota saltarina! Este gran compa\xF1ero siempre te ayuda a tener una pelota a mano."
+    - "Pouvoir sp\xE9cial\_: Transforme une baie normale en une puissante Baie sp\xE9ciale avec sa balle magique\_! \nAvec lui, balle qui roule n'amasse pas mousse.\n"
+    - "Habilidade Especial: Transforma um frutuffle comum em um Frutuffle Especial poderoso com sua bola de borracha! \nEste jogador sempre ajuda voc\xEA a driblar o bosque selvagem."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0415\u0433\u043E \u043C\u044F\u0447 \u043F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u043E\u0431\u044B\u0447\u043D\u0443\u044E \u044F\u0433\u043E\u0434\u0443 \u0432 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C! \n\u042D\u0442\u043E\u0442 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u044B\u0439 \u0438\u0433\u0440\u043E\u043A \u0432\u0441\u0435\u0433\u0434\u0430 \u0433\u043E\u0442\u043E\u0432 \u043E\u0442\u0434\u0430\u0442\u044C \u0442\u0435\u0431\u0435 \u043F\u043E\u0431\u0435\u0434\u043D\u044B\u0439 \u043F\u0430\u0441.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_raccoonpuffle_name_text
+    texts:
+    - 'Blue Raccoon Puffle
+
+'
+    - "Blauer Waschb\xE4r-Puffle\n"
+    - Puffle mapache celeste
+    - 'Puffle raton laveur bleu
+
+'
+    - 'Puffle Guaxinim Azul
+
+'
+    - "\u0421\u0438\u043D\u0438\u0439 \u043F\u0430\u0444\u043B-\u0435\u043D\u043E\u0442\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_raccoonpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Bounces a regular O\u2019berry into a powerful Blaster! \nA blue raccoon puffle is always a ball to have around.\n"
+    - "Power-up: Verwandelt eine normale O-Beere in einen m\xE4chtigen Blaster! \nMit einem blauen Waschb\xE4r-Puffle hat man immer Spa\xDF.\n"
+    - "Poder: \xA1convierte un puffito silvestre en una Baya poderosa! Tener un puffle mapache celeste es como tener una pelota a mano."
+    - "Pouvoir sp\xE9cial\_: Transforme une baie normale en une puissante Baie sp\xE9ciale\_! \nUn puffle raton laveur bleu est toujours une corde de plus \xE0 son arc.\n"
+    - "Habilidade Especial: Transforma um frutuffle comum em um poderoso Frutuffle Especial! \nUm puffle guaxinim azul \xE9 sempre uma m\xE3o na roda.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041E\u0431\u044B\u0447\u043D\u0430\u044F \u044F\u0433\u043E\u0434\u0430 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438 \u043F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044F \u0432 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C! \n\u0421 \u0441\u0438\u043D\u0438\u043C \u043F\u0430\u0444\u043B\u043E\u043C-\u0435\u043D\u043E\u0442\u043E\u043C \u043D\u0438 \u0437\u0430 \u0447\u0442\u043E \u043D\u0435 \u0441\u043E\u0441\u043A\u0443\u0447\u0438\u0448\u044C\u0441\u044F.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_triceratopspuffle_name_text
+    texts:
+    - 'Blue Triceratops Puffle
+
+'
+    - 'Blauer Triceratops-Puffle
+
+'
+    - Puffle triceratops celeste
+    - "Puffle tric\xE9ratops bleu\n"
+    - "Puffle Tricer\xE1topo Azul\n"
+    - "\u0421\u0438\u043D\u0438\u0439 \u043F\u0430\u0444\u043B-\u0442\u0440\u0438\u0446\u0435\u0440\u0430\u0442\u043E\u043F\u0441\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.blue_triceratopspuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Creates a powerful Blaster with his bouncy ball.
+
+      Who knew a dino puffle could be such a team player!
+
+'
+    - "Power-up: Erzeugt mit seinem Ball einen m\xE4chtigen Blaster.\nWer h\xE4tte gedacht, dass ein Dino-Puffle so ein guter Teamplayer ist!\n"
+    - "Poder: crea una baya poderosa con su pelota saltarina. \xBFQui\xE9n dir\xEDa que un dinopuffle ser\xEDa tan colaborador?"
+    - "Pouvoir sp\xE9cial\_: Cr\xE9e une puissante baie sp\xE9ciale avec sa balle magique.\nQui aurait dit qu'un puffle dino avait un tel esprit d'\xE9quipe\_!\n"
+    - "Habilidade Especial: Cria um Frutuffle Especial poderoso com sua bola de borracha. \nQuem diria que um dinopuffle seria t\xE3o parceiro de equipe!\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0432\u043E\u0438\u043C \u043C\u044F\u0447\u043E\u043C \u043E\u043D \u0441\u043E\u0437\u0434\u0430\u0451\u0442 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C.\n\u041A\u0442\u043E \u0431\u044B \u043C\u043E\u0433 \u043F\u043E\u0434\u0443\u043C\u0430\u0442\u044C, \u0447\u0442\u043E \u0434\u0438\u043D\u043E\u0437\u0430\u0432\u0440 \u043E\u043A\u0430\u0436\u0435\u0442\u0441\u044F \u0442\u0430\u043A\u0438\u043C \u043E\u0442\u043B\u0438\u0447\u043D\u044B\u043C \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u044B\u043C \u0438\u0433\u0440\u043E\u043A\u043E\u043C!\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.bluepuffle_chargedetails_text
+    texts:
+    - "Charge with: Blue O\u2019Berries "
+    - 'Laden mit: Blaue O-Beeren '
+    - 'Recargar con: puffitos celestes '
+    - "Charger avec\_: Baies bleues "
+    - 'Alimenta-se de: Frutuffles Azuis '
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0421\u0438\u043D\u044F\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 "
+  - key: pw_puffleselect.assetspuffle_info_dialog.brown_puffle_name_text
+    texts:
+    - 'Brown Puffle
+
+'
+    - 'Brauner Puffle
+
+'
+    - "Puffle caf\xE9"
+    - 'Puffle marron
+
+'
+    - 'Puffle Marrom
+
+'
+    - "\u041A\u043E\u0440\u0438\u0447\u043D\u0435\u0432\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.brown_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Whips up a laser cannon to wipe out a row of O\u2019berries!\n\nRocks, snow, and vines are no obstacle for brainpower.\n\n"
+    - "Power-up: Stellt eine Laserkanone auf, die eine Reihe O-Beeren abschie\xDFt!\nFelsen, Schnee und Lianen sind kein Hindernis f\xFCr Kluge.\n"
+    - "Poder: \xA1improvisa un ca\xF1\xF3n l\xE1ser para hacer volar una fila de puffitos! Nieve, piedras y enredaderas no son obst\xE1culos para el poder de la mente."
+    - "Pouvoir sp\xE9cial\_: \xC9limine une ligne de baies avec un laser\_!\nLes rochers, la neige et les plantes ne lui r\xE9sistent pas."
+    - "Habilidade Especial: Usa um canh\xE3o de laser para eliminar uma linha de frutuffles!\n\n Pedras, neve e plantas n\xE3o s\xE3o p\xE1reo para sua mente evolu\xEDda."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0412\u044B\u0441\u0442\u0440\u0435\u043B \u0438\u0437 \u043B\u0430\u0437\u0435\u0440\u043D\u043E\u0433\u043E \u043F\u0443\u0441\u043A\u043E\u0432\u0438\u043A\u0430 \u0438\u0441\u043F\u0430\u0440\u044F\u0435\u0442 \u0440\u044F\u0434 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438!\n\u0421\u0438\u043B\u0435 \u0440\u0430\u0437\u0443\u043C\u0430 \u043D\u0438\u043F\u043E\u0447\u0451\u043C \u043D\u0438 \u0441\u043D\u0435\u0433, \u043D\u0438 \u043A\u0430\u043C\u043D\u0438, \u043D\u0438 \u043B\u0438\u0430\u043D\u044B.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.brownpuffle_chargedetails_text
+    texts:
+    - "Charge with: Brown O\u2019Berries \n"
+    - "Laden mit: Braune O-Beeren \n"
+    - "Recargar con: puffitos caf\xE9"
+    - "Charger avec\_: Baies marrons \n"
+    - "Alimenta-se de: Frutuffles Marrons \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u041A\u043E\u0440\u0438\u0447\u043D\u0435\u0432\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.gold_puffle_name_text
+    texts:
+    - 'Gold Puffle
+
+'
+    - 'Goldener Puffle
+
+'
+    - Puffle dorado
+    - 'Puffle d''or
+
+'
+    - 'Puffle Dourado
+
+'
+    - "\u0417\u043E\u043B\u043E\u0442\u043E\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.gold_puffle_powerupdetails_text
+    texts:
+    - 'Power-Up: His jackhammer digs you out of a tight spot with extra moves or time!
+
+      This lucky puffle is keen to find other legendary puffles.
+
+'
+    - "Power-up: Sein Presslufthammer befreit dich mit Extraz\xFCgen oder -zeit, wenn du in der Klemme steckst!\nDieser gl\xFCckliche Puffle sucht eifrig nach anderen legend\xE4ren Puffles.\n"
+    - "Poder: \xA1su taladro te quita de un aprieto con movimientos o tiempo extra! A este puffle suertudo le gusta hallar otros puffles legendarios."
+    - "Pouvoir sp\xE9cial\_: Son marteau-piqueur te sort des situations d\xE9sesp\xE9r\xE9es en t'octroyant des d\xE9placements ou du temps suppl\xE9mentaires\_!\nCe puffle chanceux a le don de trouver d'autres puffles l\xE9gendaires.\n"
+    - "Habilidade Especial: Sua britadeira pode tirar voc\xEA de um aperto com jogadas ou tempo extra!\n Este puffle sortudo \xE9 famoso por encontrar puffles lend\xE1rios.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0412 \u0441\u043B\u043E\u0436\u043D\u043E\u0439 \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u0438 \u0435\u0433\u043E \u043E\u0442\u0431\u043E\u0439\u043D\u044B\u0439 \u043C\u043E\u043B\u043E\u0442\u043E\u043A \u0438\u0437-\u043F\u043E\u0434 \u0437\u0435\u043C\u043B\u0438 \u0434\u043E\u0441\u0442\u0430\u043D\u0435\u0442 \u0442\u0435\u0431\u0435 \u043B\u0438\u0448\u043D\u0438\u0435 \u0445\u043E\u0434\u044B \u0438\u043B\u0438 \u0432\u0440\u0435\u043C\u044F! \u042D\u0442\u043E\u0442 \u0432\u0435\u0437\u0443\u0447\u0438\u0439 \u043F\u0430\u0444\u043B \u043D\u0430\u0445\u043E\u0434\u0438\u0442 \u0434\u0440\u0443\u0433\u0438\u0445 \u043B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0445 \u043F\u0430\u0444\u043B\u043E\u0432."
+  - key: pw_puffleselect.assetspuffle_info_dialog.goldpuffle_chargedetails_text
+    texts:
+    - "Charge with: Gold O\u2019Berries \n"
+    - "Laden mit: Goldene O-Beeren \n"
+    - 'Recargar con: puffitos dorados'
+    - "Charger avec\_: Baies d'or \n"
+    - "Alimenta-se de: Frutuffles Dourados \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0417\u043E\u043B\u043E\u0442\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.green_puffle_name_text
+    texts:
+    - 'Green Puffle
+
+'
+    - "Gr\xFCner Puffle\n"
+    - Puffle verde
+    - 'Puffle vert
+
+'
+    - 'Puffle Verde
+
+'
+    - "\u0417\u0435\u043B\u0451\u043D\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.green_puffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Scrambles up the game board with a burst of energy!
+
+      This playful puffle runs circles around any challenge.
+
+'
+    - "Power-up: R\xE4umt das Spielbrett mit einem Energieblitz ab!\nDieser verspielte Puffle nimmt es mit Leichtigkeit mit jeder Herausforderung auf.\n"
+    - "Poder: \xA1revuelve todo el tablero con una explosi\xF3n de energ\xEDa! Este puffle juguet\xF3n le encuentra la vuelta a cualquier reto."
+    - "Pouvoir sp\xE9cial\_: Secoue le plateau avec une d\xE9charge d'\xE9nergie\_!\nAucun d\xE9fi ne r\xE9siste \xE0 ce puffle espi\xE8gle.\n"
+    - "Habilidade Especial: Embaralha o jogo com uma explos\xE3o de energia!\n Este puffle brincalh\xE3o encontra sorrindo a sa\xEDda para qualquer desafio.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0420\u0430\u0437\u0440\u044F\u0434 \u044D\u043D\u0435\u0440\u0433\u0438\u0438 \u043F\u0435\u0440\u0435\u043C\u0435\u0448\u0438\u0432\u0430\u0435\u0442 \u0432\u0441\u0451 \u0438\u0433\u0440\u043E\u0432\u043E\u0435 \u043F\u043E\u043B\u0435!\n\u042D\u0442\u043E\u0442 \u0438\u0433\u0440\u0438\u0432\u044B\u0439 \u043F\u0430\u0444\u043B \u043D\u0430\u0439\u0434\u0451\u0442 \u043E\u0431\u0445\u043E\u0434\u043D\u043E\u0439 \u043F\u0443\u0442\u044C \u043C\u0438\u043C\u043E \u043B\u044E\u0431\u043E\u0433\u043E \u043F\u0440\u0435\u043F\u044F\u0442\u0441\u0442\u0432\u0438\u044F.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.green_rabbitpuffle_name_text
+    texts:
+    - 'Green Rabbit Puffle
+
+'
+    - "Gr\xFCner Kaninchen-Puffle\n"
+    - Puffle conejo verde
+    - 'Puffle lapin vert
+
+'
+    - 'Puffle Coelho Verde
+
+'
+    - "\u0417\u0435\u043B\u0451\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u043A\u0440\u043E\u043B\u0438\u043A\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.green_rabbitpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Hops to a speedy shuffle of the game board!
+
+      This playful puffle jumps to any challenge.
+
+'
+    - "Power-up: H\xFCpft beim schnellen Mischen auf dem Spielbrett!\nDieser verspielte Puffle h\xFCpft zu jeder Herausforderung.\n"
+    - "Poder: \xA1mezcla el tablero de un r\xE1pido salto!\nEste puffle juguet\xF3n salta a la altura de cualquier reto."
+    - "Pouvoir sp\xE9cial\_: Bondit et secoue le plateau\_!\nCe puffle espi\xE8gle rel\xE8ve tous les d\xE9fis.\n"
+    - "Habilidade Especial: Salta para embaralhar rapidamente o jogo! \nEste puffle brincalh\xE3o pula facilmente por qualquer desafio.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0432\u043E\u0438\u043C\u0438 \u043F\u0440\u044B\u0436\u043A\u0430\u043C\u0438 \u043E\u043D \u043C\u043E\u0436\u0435\u0442 \u043F\u0435\u0440\u0435\u043C\u0435\u0448\u0430\u0442\u044C \u0432\u0441\u0435 \u044F\u0433\u043E\u0434\u044B \u043D\u0430 \u043F\u043E\u043B\u0435!\n\u042D\u0442\u043E\u0442 \u0438\u0433\u0440\u0438\u0432\u044B\u0439 \u043F\u0430\u0444\u043B \u0433\u043E\u0442\u043E\u0432 \u043A \u043B\u044E\u0431\u043E\u043C\u0443 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u044E.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.green_raccoonpuffle_name_text
+    texts:
+    - 'Green Raccoon Puffle
+
+'
+    - "Gr\xFCner Waschb\xE4r-Puffle\n"
+    - Puffle mapache verde
+    - 'Puffle raton laveur vert
+
+'
+    - 'Puffle Guaxinim Verde
+
+'
+    - "\u0417\u0435\u043B\u0451\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u0435\u043D\u043E\u0442\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.green_raccoonpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Scrambles the game board in a daring burst of speed!
+
+      This playful puffle runs circles around challenges.'
+    - "Power-up: R\xE4umt das Spielbrett mit einem mutigen Geschwindigkeitsschub ab!\nDieser verspielte Puffle nimmt es mit Leichtigkeit mit jeder Herausforderung auf."
+    - "Poder: \xA1revuelve todo el tablero a una velocidad explosiva! Este puffle juguet\xF3n le encuentra la vuelta a cualquier reto."
+    - "Pouvoir sp\xE9cial\_: Secoue le plateau avec un soudain gain de vitesse\_!\n\nAucun d\xE9fi ne r\xE9siste \xE0 ce puffle espi\xE8gle.\n"
+    - "Habilidade Especial: Embaralha o jogo com uma explos\xE3o corajosa de velocidade!\n Este puffle brincalh\xE3o corre com qualquer desafio."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0434\u0435\u043B\u0430\u0432 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u043D\u043E\u0439 \u0440\u044B\u0432\u043E\u043A, \u043E\u043D \u043F\u0435\u0440\u0435\u043C\u0435\u0448\u0438\u0432\u0430\u0435\u0442 \u044F\u0433\u043E\u0434\u044B \u043D\u0430 \u043F\u043E\u043B\u0435! \u042D\u0442\u043E\u0442 \u0438\u0433\u0440\u0438\u0432\u044B\u0439 \u043F\u0430\u0444\u043B \u043D\u0430\u0439\u0434\u0451\u0442 \u043E\u0431\u0445\u043E\u0434\u043D\u043E\u0439 \u043F\u0443\u0442\u044C \u043C\u0438\u043C\u043E \u043B\u044E\u0431\u043E\u0433\u043E \u043F\u0440\u0435\u043F\u044F\u0442\u0441\u0442\u0432\u0438\u044F."
+  - key: pw_puffleselect.assetspuffle_info_dialog.greenpuffle_chargedetails_text
+    texts:
+    - "Charge with: Green O\u2019Berries \n"
+    - "Laden mit: Gr\xFCne O-Beeren \n"
+    - 'Recargar con: puffitos verdes'
+    - "Charger avec\_: Baies vertes \n"
+    - "Alimenta-se de: Frutuffles Verdes \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0417\u0435\u043B\u0451\u043D\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.orange_catpuffle_name_text
+    texts:
+    - 'Orange Cat Puffle
+
+'
+    - 'Oranger Katzen-Puffle
+
+'
+    - Puffle gato naranja
+    - 'Puffle chat orange
+
+'
+    - 'Gatopuffle Laranja
+
+'
+    - "\u041E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u043A\u043E\u0442\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.orange_catpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Shuffles the board by playing in a Box Dimension portal!
+
+      Curious orange cat puffles love finding ways to help you win'
+    - 'Power-up: Mischt das Spielbrett, indem er in einem Eingang zur Schachtel-Dimension spielt!
+
+      Neugierige orange Katzen-Puffles finden immer Wege, dir beim Gewinnen zu helfen.'
+    - "Poder: \xA1mezcla el tablero con un portal a la Dimensi\xF3n caja! Al curioso puffle gato naranja le gusta buscar formas de ayudarte a ganar."
+    - "Pouvoir sp\xE9cial\_: Secoue le plateau avec un portail vers la Bo\xEEti\xE8me Dimension\_!\nLes puffles chats oranges sont curieux et ils adorent trouver des fa\xE7ons de t'aider \xE0 gagner."
+    - "Habilidade Especial: Embaralha o jogo ao brincar em um portal da Dimens\xE3o das Caixas!\n\n Os curiosos gatopuffles laranja adoram encontrar novas formas de ajudar voc\xEA a vencer."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0418\u0433\u0440\u0430\u044F \u0432 \u041A\u043E\u0440\u043E\u0431\u043E\u0447\u043D\u043E\u043C \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0438, \u044D\u0442\u043E\u0442 \u043F\u0430\u0444\u043B \u043F\u0435\u0440\u0435\u043C\u0435\u0448\u0438\u0432\u0430\u0435\u0442 \u044F\u0433\u043E\u0434\u044B \u043D\u0430 \u0434\u043E\u0441\u043A\u0435!\n\u041B\u044E\u0431\u043E\u043F\u044B\u0442\u043D\u044B\u0435 \u043E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0435 \u043F\u0430\u0444\u043B\u044B-\u043A\u043E\u0448\u043A\u0438 \u0438\u0449\u0443\u0442 \u043D\u043E\u0432\u044B\u0435 \u0441\u043F\u043E\u0441\u043E\u0431\u044B \u043F\u043E\u043C\u043E\u0447\u044C \u0442\u0435\u0431\u0435 \u0432\u044B\u0438\u0433\u0440\u0430\u0442\u044C."
+  - key: pw_puffleselect.assetspuffle_info_dialog.orange_puffle_name_text
+    texts:
+    - 'Orange Puffle
+
+'
+    - 'Oranger Puffle
+
+'
+    - Puffle naranja
+    - 'Puffle orange
+
+'
+    - 'Puffle Laranja
+
+'
+    - "\u041E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.orange_puffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Shuffles the board with a Box Dimension portal!
+
+      Curious orange puffles love searching for new puffle creatures.
+
+'
+    - 'Power-up: Mischt das Spielbrett mit einem Eingang zur Schachtel-Dimension!
+
+      Neugierige orange Puffles suchen liebend gerne nach neuen Puffle-Wesen.
+
+'
+    - "Poder: \xA1mezcla el tablero con un portal a la Dimensi\xF3n caja! El curioso puffle naranja adora buscar criaturas puffl\xEDsticas."
+    - "Pouvoir sp\xE9cial\_: Secoue le plateau avec un portail vers la Bo\xEEti\xE8me Dimension\_!\nLes puffles oranges sont curieux et ils adorent chercher d'autres puffles.\n"
+    - "Habilidade Especial: Embaralha o jogo com um portal da Dimens\xE3o das Caixas!\n\n Os curiosos puffles laranja adoram procurar por novos seres puff\xEDsticos.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041F\u0440\u0438 \u043F\u043E\u043C\u043E\u0449\u0438 \u043F\u043E\u0440\u0442\u0430\u043B\u0430 \u0432 \u041A\u043E\u0440\u043E\u0431\u043E\u0447\u043D\u043E\u0435 \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435 \u0432\u0441\u0435 \u044F\u0433\u043E\u0434\u044B \u043F\u0435\u0440\u0435\u043C\u0435\u0448\u0438\u0432\u0430\u044E\u0442\u0441\u044F! \u041B\u044E\u0431\u043E\u043F\u044B\u0442\u043D\u044B\u043C \u043E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u043C \u043F\u0430\u0444\u043B\u0430\u043C \u043D\u0440\u0430\u0432\u0438\u0442\u0441\u044F \u0438\u0441\u043A\u0430\u0442\u044C \u043D\u043E\u0432\u044B\u0445 \u0437\u0432\u0435\u0440\u0435\u0439-\u043F\u0430\u0444\u043B\u043E\u0432.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.orange_raccoonpuffle_name_text
+    texts:
+    - 'Orange Raccoon Puffle
+
+'
+    - "Oranger Waschb\xE4r-Puffle\n"
+    - Puffle mapache naranja
+    - 'Puffle raton laveur orange
+
+'
+    - 'Puffle Guaxinim Laranja
+
+'
+    - "\u041E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u0435\u043D\u043E\u0442\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.orange_raccoonpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Shuffles the game board with a Box Dimension portal!
+
+      The curious orange raccoon puffle loves a daring move.
+
+'
+    - "Power-up: Mischt das Spielbrett mit einem Eingang zur Schachtel-Dimension!\nDer neugierige orange Waschb\xE4r-Puffle geht gerne gewagt vor.\n"
+    - "Poder: \xA1mezcla el tablero con un portal a la Dimensi\xF3n caja! El curioso puffle mapache adora los movimientos osados."
+    - "Pouvoir sp\xE9cial\_: Secoue le plateau de jeu avec un portail vers la Bo\xEEti\xE8me Dimension !\nL'\xE9trange puffle raton laveur orange adore prendre des risques.\n"
+    - "Habilidade Especial: Embaralha o jogo com um portal da Dimens\xE3o das Caixas!\n O curioso puffle guaxinim laranja adora jogadas arriscadas.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041F\u0440\u0438 \u043F\u043E\u043C\u043E\u0449\u0438 \u043F\u043E\u0440\u0442\u0430\u043B\u0430 \u0432 \u041A\u043E\u0440\u043E\u0431\u043E\u0447\u043D\u043E\u0435 \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435 \u0432\u0441\u0435 \u044F\u0433\u043E\u0434\u044B \u043F\u0435\u0440\u0435\u043C\u0435\u0448\u0438\u0432\u0430\u044E\u0442\u0441\u044F! \u042D\u0442\u043E\u0442 \u043B\u044E\u0431\u043E\u043F\u044B\u0442\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u0435\u043D\u043E\u0442 \u043B\u044E\u0431\u0438\u0442 \u043F\u0440\u0438\u0434\u0443\u043C\u044B\u0432\u0430\u0442\u044C \u043D\u043E\u0432\u044B\u0435 \u043F\u0440\u0438\u0451\u043C\u044B.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.orangepuffle_chargedetails_text
+    texts:
+    - "Charge with: Orange O\u2019Berries \n"
+    - "Laden mit: Orange O-Beeren \n"
+    - 'Recargar con: puffitos naranjas'
+    - "Charger avec\_: Baies oranges \n"
+    - "Alimenta-se de: Frutuffles Laranja \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u041E\u0440\u0430\u043D\u0436\u0435\u0432\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_puffle_name_text
+    texts:
+    - 'Pink Puffle
+
+'
+    - 'Rosa Puffle
+
+'
+    - Puffle rosa
+    - 'Puffle rose
+
+'
+    - 'Puffle Rosa
+
+'
+    - "\u0420\u043E\u0437\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Pops 3 rows and columns of O\u2019berries all at once!\nCheers you to victory over the toughest challenges.\n"
+    - "Power-up: L\xE4sst gleichzeitig 3 Reihen und Spalten O-Beeren zerplatzen!\nFeuert dich zum Sieg \xFCber die h\xE4rtesten Herausforderungen an.\n"
+    - "Poder: \xA1hace estallar 3 filas y columnas de puffitos a la vez! Te alienta a ganar los retos m\xE1s dif\xEDciles."
+    - "Pouvoir sp\xE9cial\_: \xC9limine 3\_lignes et colonnes de baies en m\xEAme temps\_!\nT'encourage vers la victoire pendant les d\xE9fis les plus difficiles.\n"
+    - "Habilidade Especial: Destr\xF3i 3 linhas e colunas de frutuffles de uma s\xF3 vez!\n Com ele voc\xEA comemora vit\xF3rias mesmo nos desafios mais dif\xEDceis.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E \u0443\u0431\u0438\u0440\u0430\u0435\u0442 3 \u0440\u044F\u0434\u0430 \u0438 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434!\n\u041F\u043E\u043C\u043E\u0436\u0435\u0442 \u043F\u043E\u0431\u0435\u0434\u0438\u0442\u044C \u0434\u0430\u0436\u0435 \u0432 \u0441\u0430\u043C\u043E\u0439 \u0441\u043B\u043E\u0436\u043D\u043E\u0439 \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u0438.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_rabbitpuffle_name_text
+    texts:
+    - 'Pink Rabbit Puffle
+
+'
+    - 'Rosa Kaninchen-Puffle
+
+'
+    - Puffle conejo rosa
+    - 'Puffle lapin rose
+
+'
+    - Puffle Coelho Rosa
+    - "\u0420\u043E\u0437\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u043A\u0440\u043E\u043B\u0438\u043A\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_rabbitpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Cheerfully pops 3 rows and 3 columns of O\u2019berries at once!\nJumps at the chance to help you win challenges.\n"
+    - "Power-up: L\xE4sst gleichzeitig 3 Reihen und 3 Spalten O-Beeren zerplatzen!\nSpringt, wenn er die Chance hat, dir beim Gewinnen von Herausforderungen zu helfen."
+    - "Poder: \xA1hace estallar 3 filas y 3 columnas de puffitos alegremente! Pega saltos por ayudarte a ganar los retos."
+    - "Pouvoir sp\xE9cial\_: \xC9limine g\xE9n\xE9reusement 3\_lignes et 3\_colonnes de baies en m\xEAme temps\_!\nSaute sur l'occasion pour t'aider \xE0 gagner les d\xE9fis.\n"
+    - "Habilidade Especial: Elimina alegremente 3 linhas e 3 colunas de frutuffles de uma s\xF3 vez!\n Salta bem alto, levando junto sua pontua\xE7\xE3o.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0420\u0430\u0434\u043E\u0441\u0442\u043D\u043E \u0432\u0437\u0440\u044B\u0432\u0430\u0435\u0442 3 \u0440\u044F\u0434\u0430 \u0438 3 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434 \u043E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E!\n\u042D\u0442\u043E\u0442 \u043F\u0430\u0444\u043B \u043F\u0440\u044B\u0436\u043A\u0430\u043C\u0438 \u043F\u0440\u0438\u0431\u043B\u0438\u0436\u0430\u0435\u0442 \u0442\u0435\u0431\u044F \u043A \u043F\u043E\u0431\u0435\u0434\u0435.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_raccoonpuffle_name_text
+    texts:
+    - 'Pink Raccoon Puffle
+
+
+'
+    - "Rosa Waschb\xE4r-Puffle\n\n"
+    - Puffle mapache rosa
+    - 'Puffle raton laveur rose
+
+
+'
+    - 'Puffle Guaxinim Rosa
+
+
+'
+    - "\u0420\u043E\u0437\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u0435\u043D\u043E\u0442\n\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_raccoonpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Blasts 3 rows and 3 columns of O\u2019berries at once!\nKeeps you in the pink during the toughest challenges.\n"
+    - "Power-up: L\xE4sst gleichzeitig 3 Reihen und 3 Spalten O-Beeren zerplatzen!\nH\xE4lt dich bei den h\xE4rtesten Herausforderungen bei Laune._x000D"
+    - "Poder: \xA1hace estallar 3 filas y 3 columnas de puffitos a la vez! Este puffle pinta los retos m\xE1s dif\xEDciles color de rosa."
+    - "Pouvoir sp\xE9cial\_: \xC9limine 3\_lignes et 3\_colonnes de baies en m\xEAme temps\_!\nTe garde dans le rose pendant les d\xE9fis les plus durs.\n"
+    - "Habilidade Especial: Destr\xF3i 3 linhas e 3 colunas de frutuffles de uma s\xF3 vez!\nSeu mundo continua sendo um mar de rosas mesmo ap\xF3s os desafios mais dif\xEDceis."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0412\u0437\u0440\u044B\u0432\u0430\u0435\u0442 3 \u0440\u044F\u0434\u0430 \u0438 3 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434 \u043E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E!\n\u042D\u0442\u043E\u0442 \u043F\u0430\u0444\u043B \u0433\u043E\u0442\u043E\u0432 \u043F\u043E\u043C\u043E\u0447\u044C \u0434\u0430\u0436\u0435 \u0432 \u0441\u0430\u043C\u043E\u0439 \u0441\u043B\u043E\u0436\u043D\u043E\u0439 \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u0438.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_stegosauruspuffle_name_text
+    texts:
+    - 'Pink Stegosaurus Puffle
+
+'
+    - 'Rosa Stegosaurus-Puffle
+
+'
+    - Puffle estegosaurio rosa
+    - "Puffle st\xE9gosaure rose\n"
+    - Puffle Estegossauro Rosa
+    - "\u0420\u043E\u0437\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u0441\u0442\u0435\u0433\u043E\u0437\u0430\u0432\u0440\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pink_stegosauruspuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Pops 3 rows and columns of O\u2019berries all at once!\nCheers you to victory with a pink blast from the past.\n"
+    - "Power-up: L\xE4sst gleichzeitig 3 Reihen und Spalten O-Beeren zerplatzen!\nFeuert dich mit einem rosa Schuss aus der Vergangenheit zum Sieg an.\n"
+    - "Poder: \xA1hace estallar 3 filas y columnas de puffitos a la vez!  Te alienta a ganar los retos m\xE1s dif\xEDciles con una explosi\xF3n rosa."
+    - "Pouvoir sp\xE9cial\_: \xC9limine 3\_lignes et colonnes de baies en m\xEAme temps\_!\nT'encourage vers la victoire avec un coup de pouce rose du pass\xE9.\n"
+    - "Habilidade Especial: Destr\xF3i 3 linhas e colunas de frutuffles de uma s\xF3 vez! \nAproxima voc\xEA da vit\xF3ria com seu raio pr\xE9-hist\xF3rico que vai fazer hist\xF3ria.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E \u0443\u0431\u0438\u0440\u0430\u0435\u0442 3 \u0440\u044F\u0434\u0430 \u0438 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434!\n\u0420\u043E\u0437\u043E\u0432\u044B\u0439 \u0432\u0437\u0440\u044B\u0432 \u0438\u0437 \u043F\u0440\u043E\u0448\u043B\u043E\u0433\u043E \u043F\u043E\u043C\u043E\u0436\u0435\u0442 \u043F\u043E\u0431\u0435\u0434\u0438\u0442\u044C \u0434\u0430\u0436\u0435 \u0432 \u0441\u0430\u043C\u043E\u0439 \u0441\u043B\u043E\u0436\u043D\u043E\u0439 \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u0438.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.pinkpuffle_chargedetails_text
+    texts:
+    - "Charge with: Pink O\u2019Berries \n"
+    - "Laden mit: Rosa O-Beeren \n"
+    - 'Recargar con: puffitos rosas'
+    - "Charger avec\_: Baies roses \n"
+    - "Alimenta-se de: Frutuffles Rosa \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0420\u043E\u0437\u043E\u0432\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purple_deerpuffle_name_text
+    texts:
+    - 'Purple Deer Puffle
+
+'
+    - 'Lila Reh-Puffle
+
+'
+    - Puffle ciervo violeta
+    - 'Puffle cerf violet
+
+'
+    - 'Puffle Cervo Roxo
+
+'
+    - "\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u043E\u043B\u0435\u043D\u044C\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purple_deerpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Creates 3 powerful Blasters with disco deer force!
+
+      Purple deer puffles make any forest fabulous in a flash.'
+    - "Power-up: Erzeugt 3 m\xE4chtige Blaster mit Disco-Rehkraft!\nLila Reh-Puffles machen jeden Wald in k\xFCrzester Zeit fabelhaft."
+    - "Poder: \xA1crea 3 bayas poderosas con la fuerza de su baile disco! El puffle ciervo violeta hace que un bosque se vea fabuloso en un flash."
+    - "Pouvoir sp\xE9cial\_: Cr\xE9e 3\_puissantes Baies sp\xE9ciales avec la force du cerf disco\_!\nLes puffles cerfs violets rendent les for\xEAts fabuleuses en un instant."
+    - "Habilidade Especial: Forma 3 Frutuffles Especiais poderosos com a for\xE7a da sua dan\xE7a!\n Os puffles cervos roxos deixam qualquer floresta linda em um piscar de olhos."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041E\u043B\u0435\u043D\u044C\u044F \u0434\u0438\u0441\u043A\u043E-\u0441\u0438\u043B\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 3 \u043C\u043E\u0449\u043D\u044B\u0445 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044F!\n\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u043E\u043B\u0435\u043D\u044C \u0434\u0430\u0436\u0435 \u0432 \u043B\u0435\u0441\u0443 \u0433\u043E\u0442\u043E\u0432 \u0443\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u0434\u0438\u0441\u043A\u043E\u0442\u0435\u043A\u0443.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purple_puffle_name_text
+    texts:
+    - 'Purple Puffle
+
+'
+    - 'Lila Puffle
+
+'
+    - Puffle violeta
+    - 'Puffle Violet
+
+'
+    - 'Puffle Roxo
+
+'
+    - "\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purple_puffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Creates 3 powerful Blasters with flashy dance force!
+
+      Purple puffles make any forest fabulous.
+
+'
+    - "Power-up: Erzeugt 3 m\xE4chtige Blaster mit einer m\xE4chtigen Tanzkraft!\nLila Puffles machen jeden Wald zu einem m\xE4rchenhaften Ort.\n"
+    - 'Poder: crea 3 bayas poderosas con la fuerza de su baile! El violeta hace que cualquier bosque se vea fabuloso.'
+    - "Pouvoir sp\xE9cial\_: Cr\xE9e 3\_puissantes Baies sp\xE9ciales avec le pouvoir de la danse\_!\nLes puffles violets rendent les for\xEAts fabuleuses.\n"
+    - "Habilidade Especial: Forma 3 Frutuffles Especiais poderosos com uma animada dan\xE7a!\n\n Os puffles roxos deixam qualquer floresta linda.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0438\u043B\u0430 \u0442\u0430\u043D\u0446\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 3 \u043C\u043E\u0449\u043D\u044B\u0445 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044F!\n\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B \u0443\u0441\u0442\u0440\u043E\u0438\u0442 \u043F\u0440\u0430\u0437\u0434\u043D\u0438\u043A \u0432 \u043B\u044E\u0431\u043E\u043C \u043B\u0435\u0441\u0443.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purple_trexpuffle_name_text
+    texts:
+    - 'Purple T-Rex Puffle
+
+'
+    - 'Lila T-rex-Puffle
+
+'
+    - Puffle T-Rex negro
+    - 'Puffle tyrannosaure violet
+
+'
+    - 'Puffle T-Rex Roxo
+
+'
+    - "\u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0439 \u043F\u0430\u0444\u043B-\u0442\u0438\u0440\u0430\u043D\u043D\u043E\u0437\u0430\u0432\u0440\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purple_trexpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Creates 3 powerful Blasters with dino dance force!
+
+      Never tell this puffle that disco is prehistoric.
+
+'
+    - "Power-up: Erzeugt 3 m\xE4chtige Blaster mit Dino-Tanzkraft!\nSag diesem Puffle nie, dass Disco so was von pr\xE4historisch ist.\n"
+    - "Poder: \xA1crea 3 bayas poderosas con la fuerza de su dinobaile! Jam\xE1s le digas a este puffle que el baile disco pas\xF3 de moda."
+    - "Pouvoir sp\xE9cial\_: Cr\xE9e 3\_puissantes Baies sp\xE9ciales avec la force de la danse dino\_!\nNe dis jamais \xE0 ce puffle que le disco c'est pr\xE9historique.\n"
+    - "Habilidade Especial: Forma 3 Frutuffles Especiais poderosos com a for\xE7a da sua dan\xE7a!\n Nunca diga a este puffle que uma m\xFAsica \xE9 pr\xE9-hist\xF3rica.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0438\u043B\u0430 \u0434\u0438\u043D\u043E-\u0442\u0430\u043D\u0446\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 3 \u043C\u043E\u0449\u043D\u044B\u0445 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044F!\n\u041D\u0435 \u0433\u043E\u0432\u043E\u0440\u0438 \u044D\u0442\u043E\u043C\u0443 \u043F\u0430\u0444\u043B\u0443, \u0447\u0442\u043E \u0434\u0438\u0441\u043A\u043E \u2013 \u044D\u0442\u043E \u043A\u0430\u043C\u0435\u043D\u043D\u044B\u0439 \u0432\u0435\u043A.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.purplepuffle_chargedetails_text
+    texts:
+    - "Charge with: Purple O\u2019Berries \n"
+    - "Laden mit: Lila O-Beeren \n"
+    - 'Recargar con: puffitos violetas'
+    - "Charger avec\_: Baies violettes \n"
+    - "Alimenta-se de: Frutuffles Roxos \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.rainbow_puffle_name_text
+    texts:
+    - 'Rainbow Puffle
+
+'
+    - 'Regenbogen-Puffle
+
+'
+    - Puffle multicolor
+    - 'Puffle arc-en-ciel
+
+'
+    - 'Puffle Multicor
+
+'
+    - "\u0420\u0430\u0434\u0443\u0436\u043D\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.rainbow_puffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Creates 3 fantastic Blasters with sheer rainbow power!
+
+      Has a bright idea where to find the rare unicorn puffle.
+
+'
+    - 'Power-up: Erzeugt 3 fantastische Blaster mit schierer Regenbogenkraft!
+
+      Hat eine tolle Vorstellung davon, wo der seltene Einhorn-Puffle zu finden ist.
+
+'
+    - "Poder: \xA1crea 3 fant\xE1sticas Bayas poderosas con puro poder multicolor! \xA1Tiene ideas brillantes para hallar al extra\xF1o puffle unicornio!"
+    - "Pouvoir sp\xE9cial\_: Cr\xE9e 3\_fantastiques Baies sp\xE9ciales avec le pur pouvoir arc-en-ciel\_!\nA une id\xE9e claire d'o\xF9 se trouve le puffle licorne rare.\n"
+    - "Habilidade Especial: Forma 3 Frutuffles Especiais fant\xE1sticos com o poder puro de seu arco-\xEDris!\n\n Tem ideias brilhantes para encontrar o raro puffle unic\xF3rnio."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0438\u043B\u0430 \u0440\u0430\u0434\u0443\u0433\u0438 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 3 \u0443\u0434\u0438\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0445 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044F!\n\u042D\u0442\u043E\u0442 \u043F\u0430\u0444\u043B \u0437\u043D\u0430\u0435\u0442, \u0433\u0434\u0435 \u043C\u043E\u0436\u043D\u043E \u043E\u0442\u044B\u0441\u043A\u0430\u0442\u044C \u043F\u0430\u0444\u043B\u0430-\u0435\u0434\u0438\u043D\u043E\u0440\u043E\u0433\u0430.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.rainbowpuffle_chargedetails_text
+    texts:
+    - "Charge with: Rainbow O\u2019Berries \n"
+    - "Laden mit: Regenbogen-O-Beeren \n"
+    - 'Recargar con: puffitos multicolor'
+    - "Charger avec\_: Baies arc-en-ciel \n"
+    - "Alimenta-se de: Frutuffles Multicor \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0420\u0430\u0434\u0443\u0436\u043D\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_deerpuffle_name_text
+    texts:
+    - 'Red Deer Puffle
+
+
+'
+    - 'Roter Reh-Puffle
+
+
+'
+    - Puffle ciervo rojo
+    - 'Puffle cerf rouge
+
+
+'
+    - Puffle Cervo Vermelho
+    - "\u041A\u0440\u0430\u0441\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u043E\u043B\u0435\u043D\u044C\n\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_deerpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Cannon blast creates a powerful Blaster on the game board!
+
+      Red deer puffles love finding new places to explore.
+
+'
+    - "Power-up: Der Kanonenschuss erzeugt einen m\xE4chtigen Blaster auf dem Spielbrett!\nRote Reh-Puffles lieben es, neue Orte zum Erkunden zu finden.\n"
+    - "Poder: \xA1su ca\xF1\xF3n explosivo crea una baya poderosa en tu tablero! El puffle ciervo rojo adora descubrir lugares para explorar."
+    - "Pouvoir sp\xE9cial\_: Un tir de canon cr\xE9e une puissante Baie sp\xE9ciale sur le plateau de jeu\_!\nLes puffles cerf rouges adorent trouver de nouveaux endroits \xE0 explorer.\n"
+    - "Habilidade Especial: A explos\xE3o do canh\xE3o cria um Frutuffle Especial poderoso!\n Os puffles cervos vermehos adoram encontrar novos locais para explorar.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0412\u044B\u0441\u0442\u0440\u0435\u043B \u0438\u0437 \u043F\u0443\u0441\u043A\u043E\u0432\u0438\u043A\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 \u043D\u0430 \u0438\u0433\u0440\u043E\u0432\u043E\u043C \u043F\u043E\u043B\u0435 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C! \u041A\u0440\u0430\u0441\u043D\u044B\u0435 \u043F\u0430\u0444\u043B\u044B-\u043E\u043B\u0435\u043D\u0438 \u043B\u044E\u0431\u044F\u0442 \u0438\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u0442\u044C \u043D\u043E\u0432\u044B\u0435 \u043C\u0435\u0441\u0442\u0430.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_puffle_name_text
+    texts:
+    - 'Red Puffle
+
+'
+    - 'Roter Puffle
+
+'
+    - Puffle rojo
+    - 'Puffle rouge
+
+'
+    - 'Puffle Vermelho
+
+'
+    - "\u041A\u0440\u0430\u0441\u043D\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Boom! Creates a powerful Blaster on the board with a cannon. \nRed puffles love finding adventure out in the wilds.\n"
+    - "Power-up: Bumm! Erzeugt mit einer Kanone einen m\xE4chtigen Blaster auf dem Spielbrett. \nRote Puffles lieben es, Abenteuer in der Wildnis zu erleben.\n"
+    - "Poder: \xA1buum! Agrega una incre\xEDble Baya poderosa a tu tablero con un ca\xF1\xF3n. El puffle rojo adora vivir aventuras en zonas inexploradas."
+    - "Pouvoir sp\xE9cial\_: Boum ! Cr\xE9e une puissante Baie sp\xE9ciale sur le plateau avec un canon. \nLes puffles rouges adorent partir \xE0 l'aventure dans la nature.\n"
+    - "Habilidade Especial: Bum! Cria um Frutuffle Especial poderoso com um canh\xE3o. Os puffles vermelhos adoram sair pelo bosque selvagem em busca de aventuras."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0411\u0443\u043C! \u0412\u044B\u0441\u0442\u0440\u0435\u043B \u0438\u0437 \u043F\u0443\u0441\u043A\u043E\u0432\u0438\u043A\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 \u043D\u0430 \u043F\u043E\u043B\u0435 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C. \u041A\u0440\u0430\u0441\u043D\u044B\u0435 \u043F\u0430\u0444\u043B\u044B \u043E\u0431\u043E\u0436\u0430\u044E\u0442 \u043F\u0440\u0438\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u044F \u043D\u0430 \u043F\u0440\u0438\u0440\u043E\u0434\u0435.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_rabbitpuffle_name_text
+    texts:
+    - 'Red Rabbit Puffle
+
+'
+    - Roter Kaninchen-Puffle
+    - Puffle conejo rojo
+    - 'Puffle lapin rouge
+
+'
+    - 'Puffle Coelho Vermelho
+
+'
+    - "\u041A\u0440\u0430\u0441\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u043A\u0440\u043E\u043B\u0438\u043A\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_rabbitpuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Cannon blast creates a powerful Blaster on the game board!
+
+      Red rabbit puffles love hopping down a new path in the wilds.
+
+
+'
+    - "Power-up: Der Kanonenschuss erzeugt einen m\xE4chtigen Blaster auf dem Spielbrett!\nRote Kaninchen-Puffles lieben es, einen neuen Weg in die Wildnis zu hoppeln.\n\n"
+    - "Poder: \xA1su ca\xF1\xF3n explosivo crea una baya poderosa en tu tablero! El puffle conejo rojo adora descubrir lugares para explorar."
+    - "Pouvoir sp\xE9cial\_: Un tir de canon cr\xE9e une puissante Baie sp\xE9ciale sur le plateau de jeu\_!\nLes puffles lapins rouges adorent trouver de nouveaux chemins dans la nature.\n"
+    - "Habilidade Especial: A explos\xE3o de seu canh\xE3o cria um Frutuffle Especial poderoso!\n Os puffles coelhos vermelhos adoram saltar por entre as trilhas do bosque selvagem."
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0412\u044B\u0441\u0442\u0440\u0435\u043B \u0438\u0437 \u043F\u0443\u0441\u043A\u043E\u0432\u0438\u043A\u0430 \u0441\u043E\u0437\u0434\u0430\u0451\u0442 \u043D\u0430 \u0438\u0433\u0440\u043E\u0432\u043E\u043C \u043F\u043E\u043B\u0435 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C! \u041A\u0440\u0430\u0441\u043D\u044B\u0435 \u043F\u0430\u0444\u043B\u044B-\u043A\u0440\u043E\u043B\u0438\u043A\u0438 \u043B\u044E\u0431\u044F\u0442 \u0441\u043A\u0430\u043A\u0430\u0442\u044C \u043F\u043E \u043D\u0435\u0438\u0437\u0432\u0435\u0434\u0430\u043D\u043D\u044B\u043C \u0442\u0440\u043E\u043F\u0438\u043D\u043A\u0430\u043C.\n\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_triceratopspuffle_name_text
+    texts:
+    - 'Red Triceratops Puffle
+
+'
+    - 'Roter Triceratops-Puffle
+
+'
+    - Puffle triceratops rojo
+    - "Puffle tric\xE9ratops rouge\n"
+    - "Puffle Tricer\xE1topo Vermelho\n"
+    - "\u041A\u0440\u0430\u0441\u043D\u044B\u0439 \u043F\u0430\u0444\u043B-\u0442\u0440\u0438\u0446\u0435\u0440\u0430\u0442\u043E\u043F\u0441\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.red_triceratopspuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Creates a powerful Blaster with a cannon blast from the past!\nLikes to charge at red O\u2019berries\u2026 when he\u2019s not eating them.\n"
+    - "Power-up: Erzeugt einen m\xE4chtigen Blaster mit einem Kanonenschuss aus der Vergangenheit!\nGeht gerne auf rote O-Beeren los ... wenn er sie nicht gerade isst.\n"
+    - "Poder: \xA1dispara una Baya poderosa con un ca\xF1\xF3n antiguo! Le encanta atacar puffitos silvestres rojos... cuando no se los come."
+    - "Pouvoir sp\xE9cial\_: Cr\xE9e une puissante Baie sp\xE9ciale avec un tir de canon du pass\xE9\_!\nAime se charger avec des baies rouges\u2026 quand il ne les mange pas.\n\n"
+    - "Habilidade Especial: Forma um Frutuffle Especial poderoso com um estouro de canh\xE3o do passado!\n\n Gosta de carregar as energias com frutuffles vermelhos\u2026 quando come todos.\n\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0412\u0437\u0440\u044B\u0432 \u0438\u0437 \u043F\u0440\u043E\u0448\u043B\u043E\u0433\u043E \u0441\u043E\u0437\u0434\u0430\u0451\u0442 \u043C\u043E\u0449\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C!\n\u042D\u0442\u043E\u0442 \u043F\u0430\u0444\u043B \u043D\u0430\u043F\u0430\u0434\u0430\u0435\u0442 \u043D\u0430 \u043A\u0440\u0430\u0441\u043D\u0443\u044E \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0443... \u043D\u043E \u0435\u0441\u0442\u044C \u0435\u0451 \u043D\u0435 \u043B\u044E\u0431\u0438\u0442.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.redpuffle_chargedetails_text
+    texts:
+    - "Charge with: Red O\u2019Berries \n"
+    - "Laden mit: Rote O-Beeren \n"
+    - 'Recargar con: puffitos rojos'
+    - "Charger avec\_: Baies rouges \n"
+    - "Alimenta-se de: Frutuffles Vermelhos \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u041A\u0440\u0430\u0441\u043D\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.white_puffle_name_text
+    texts:
+    - 'White Puffle
+
+'
+    - "Wei\xDFer Puffle\n"
+    - Puffle blanco
+    - 'Puffle blanc
+
+'
+    - 'Puffle Branco
+
+'
+    - "\u0411\u0435\u043B\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.white_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Wipes out 3 rows and columns of O\u2019berries all at once!\nDon\u2019t underestimate this little puffle\u2019s power.\n"
+    - "Power-up: Entfernt gleichzeitig 3 Reihen und Spalten O-Beeren!\nUntersch\xE4tze nicht die Kraft dieses kleinen Puffles.\n"
+    - "Poder: \xA1hace volar 3 filas y 3 columnas de puffitos a la vez! No subestimes el poder de este peque\xF1ito puffle."
+    - "Pouvoir sp\xE9cial\_: \xC9limine 3\_lignes et colonnes de baies en m\xEAme temps\_!\nNe sous-estime pas le pouvoir de ce petit puffle.\n"
+    - "Habilidade Especial: Elimina 3 linhas e colunas de frutuffles de uma s\xF3 vez!\n N\xE3o subestime os poderes desse pequeno puffle.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0423\u0431\u0438\u0440\u0430\u0435\u0442 3 \u0440\u044F\u0434\u0430 \u0438 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434 \u043E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E!\n\u041D\u0435 \u0441\u0442\u043E\u0438\u0442 \u043D\u0435\u0434\u043E\u043E\u0446\u0435\u043D\u0438\u0432\u0430\u0442\u044C \u043C\u043E\u0449\u044C \u044D\u0442\u043E\u0433\u043E \u043C\u0430\u043B\u044B\u0448\u0430-\u043F\u0430\u0444\u043B\u0430.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.white_rabbitpuffle_name_text
+    texts:
+    - 'White Rabbit Puffle
+
+'
+    - "Wei\xDFer Kaninchen-Puffle\n"
+    - Puffle conejo blanco
+    - 'Puffle lapin blanc
+
+'
+    - 'Puffle Coelho Branco
+
+'
+    - "\u0411\u0435\u043B\u044B\u0439 \u043F\u0430\u0444\u043B-\u043A\u0440\u043E\u043B\u0438\u043A\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.white_rabbitpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Wipes out 3 rows and 3 columns of O\u2019berries at once!\nThis bunny\u2019s power-up is a blast!\n"
+    - 'Power-up: Entfernt gleichzeitig 3 Reihen und 3 Spalten O-Beeren!
+
+      Das Power-up dieses Kaninchens ist der Knaller!
+
+'
+    - "Poder: \xA1hace volar 3 filas y 3 columnas de puffitos a la vez! \xA1El poder de este conejito es explosivo!"
+    - "Pouvoir sp\xE9cial\_: \xC9limine 3\_lignes et 3\_colonnes de baies en m\xEAme temps\_!\nCe pouvoir sp\xE9cial de lapin d\xE9m\xE9nage\_!\n"
+    - "Habilidade Especial: Destr\xF3i 3 linhas e 3 colunas de frutuffles de uma s\xF3 vez! \nA habilidade deste coelhinho \xE9 uma nevasca!\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0423\u0431\u0438\u0440\u0430\u0435\u0442 3 \u0440\u044F\u0434\u0430 \u0438 3 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434 \u043E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E!\n\u0423\u0441\u0438\u043B\u0438\u0442\u0435\u043B\u044C \u044D\u0442\u043E\u0433\u043E \u043A\u0440\u043E\u043B\u0438\u043A\u0430 \u043E\u0431\u043B\u0430\u0434\u0430\u0435\u0442 \u0432\u0437\u0440\u044B\u0432\u043D\u043E\u0439 \u0441\u0438\u043B\u043E\u0439!\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.white_snowpuffle_name_text
+    texts:
+    - Snowman
+    - 'Schneemann '
+    - "Mu\xF1eco de nieve "
+    - Bonhomme de Neige
+    - 'Boneco de Neve '
+    - "\u0421\u043D\u0435\u0433\u043E\u0432\u0438\u043A "
+  - key: pw_puffleselect.assetspuffle_info_dialog.white_snowpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Whips up a wintry wind to pop 3 rows and columns of O\u2019berries at once!\nThis puffle\u2019s power-up is way too cool.\n"
+    - 'Power-up: Erzeugt einen Winterwind und zerplatzt damit gleichzeitig 3 Reihen und Spalten O-Beeren!
+
+      Das Power-up dieses Puffles ist absolut cool.
+
+'
+    - "Poder: \xA1sopla un viento fr\xEDo que estalla 3 filas y columnas de puffitos a la vez! El poder de este puffle te dejar\xE1 helado."
+    - "Pouvoir sp\xE9cial\_: D\xE9cha\xEEne un vent d'hiver pour \xE9liminer 3\_lignes et colonnes de baies en m\xEAme temps\_!\nLe pouvoir de ce puffle fait froid dans le dos.\n"
+    - "Habilidade Especial: Sopra um vento gelado para eliminar 3 linhas e colunas de frutuffles de uma s\xF3 vez!\n Com o poder deste puffle voc\xEA pode ficar frio.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0421\u0443\u0440\u043E\u0432\u044B\u0435 \u0437\u0438\u043C\u043D\u0438\u0435 \u0432\u0435\u0442\u0440\u0430 \u0443\u0431\u0438\u0440\u0430\u044E\u0442 3 \u0440\u044F\u0434\u0430 \u0438 \u0441\u0442\u043E\u043B\u0431\u0446\u0430 \u044F\u0433\u043E\u0434 \u043E\u0434\u043D\u043E\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E!\n\u041E\u0442 \u0441\u0438\u043B\u044B \u044D\u0442\u043E\u0433\u043E \u043F\u0430\u0444\u043B\u0430 \u043C\u043E\u0433\u0443\u0442 \u043F\u043E\u0439\u0442\u0438 \u043C\u0443\u0440\u0430\u0448\u043A\u0438 \u043F\u043E \u043A\u043E\u0436\u0435.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.whitepuffle_chargedetails_text
+    texts:
+    - "Charge with: White O\u2019Berries "
+    - "Laden mit: Wei\xDFe O-Beeren "
+    - 'Recargar con: puffitos blancos '
+    - "Charger avec\_: Baies blanches "
+    - 'Alimenta-se de: Frutuffles Brancos '
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0411\u0435\u043B\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 "
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellow_puffle_name_text
+    texts:
+    - 'Yellow Puffle
+
+'
+    - 'Gelber Puffle
+
+'
+    - Puffle amarillo
+    - 'Puffle jaune
+
+'
+    - 'Puffle Amarelo
+
+'
+    - "\u0416\u0451\u043B\u0442\u044B\u0439 \u043F\u0430\u0444\u043B\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellow_puffle_powerupdetails_text
+    texts:
+    - "Power-Up: Paints up extra moves or time when you\u2019re in a tight spot!\nYellow puffles bring creative solutions to any challenge.\n"
+    - "Power-up: Bringt dir Extraz\xFCge oder -zeit, wenn du in der Klemme steckst!\nGelbe Puffles finden kreative L\xF6sungen f\xFCr jede Herausforderung.\n"
+    - "Poder: \xA1pinta movimientos o tiempo extra cuando est\xE1s en aprietos! El puffle amarillo tiene soluciones creativas para cualquier reto."
+    - "Pouvoir sp\xE9cial\_: Ajoute des d\xE9placements ou du temps suppl\xE9mentaires quand tu es en mauvaise posture\_!\nLes puffles jaunes apportent des solutions cr\xE9atives \xE0 tous les d\xE9fis.\n"
+    - "Habilidade Especial: Desenha mais jogadas ou mais tempo quando voc\xEA est\xE1 em uma situa\xE7\xE3o complicada!\n\n Os puffles amarelos trazem solu\xE7\xF5es criativas a qualquer desafio.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041A\u043E\u0433\u0434\u0430 \u0442\u044B \u0432 \u0437\u0430\u0442\u0440\u0443\u0434\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u043C \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0438, \u044D\u0442\u043E\u0442 \u043F\u0430\u0444\u043B \u0441\u043C\u043E\u0436\u0435\u0442 \u043D\u0430\u0440\u0438\u0441\u043E\u0432\u0430\u0442\u044C \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0435 \u0432\u0440\u0435\u043C\u044F \u0438\u043B\u0438 \u0445\u043E\u0434\u044B.\n\u0416\u0451\u043B\u0442\u044B\u0435 \u043F\u0430\u0444\u043B\u044B \u0442\u0432\u043E\u0440\u0447\u0435\u0441\u043A\u0438 \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0442 \u043A \u043B\u044E\u0431\u043E\u0439 \u0437\u0430\u0434\u0430\u0447\u0435.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellow_stegosauruspuffle_name_text
+    texts:
+    - 'Yellow Stegosaurus Puffle
+
+'
+    - 'Gelber Stegosaurus-Puffle
+
+'
+    - Puffle estegosaurio amarillo
+    - "Puffle st\xE9gosaure jaune\n"
+    - 'Puffle Estegossauro Amarelo
+
+'
+    - "\u0416\u0451\u043B\u0442\u044B\u0439 \u043F\u0430\u0444\u043B-\u0441\u0442\u0435\u0433\u043E\u0437\u0430\u0432\u0440\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellow_stegosauruspuffle_powerupdetails_text
+    texts:
+    - 'Power-Up: Turns back the clock with extra time or moves to help you win!
+
+      Yellow stegosaurus puffles make the hardest challenge ancient history.
+
+'
+    - "Power-up: Dreht die Uhr zur\xFCck und sorgt so f\xFCr Extrazeit oder -z\xFCge, um dir beim Gewinnen zu helfen!\nMit gelben Stegosaurus-Puffles ist die h\xE4rteste Herausforderung Vergangenheit.\n"
+    - "Poder: \xA1da vuelta el reloj con tiempo o movimientos extra para que ganes! Con el puffle estegosaurio amarillo el reto m\xE1s dif\xEDcil pasa a la historia."
+    - "Pouvoir sp\xE9cial\_: Ajoute du temps ou des d\xE9placements suppl\xE9mentaires pour t'aider \xE0 gagner\_!\nLes puffles st\xE9gosaures jaunes font des d\xE9fis les plus durs de l'histoire ancienne.\n"
+    - "Habilidade Especial: Atrasa o rel\xF3gio, trazendo de volta tempo ou jogadas extras para ajudar voc\xEA a vencer!\n Os puffles estegossauros amarelos transformam o desafio mais dif\xEDcil em coisa do passado.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u041E\u0431\u0440\u0430\u0442\u0438\u0432 \u0445\u043E\u0434 \u0447\u0430\u0441\u043E\u0432 \u0432\u0441\u043F\u044F\u0442\u044C, \u043E\u043D \u0434\u0430\u0451\u0442 \u0442\u0435\u0431\u0435 \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0435 \u0445\u043E\u0434\u044B \u0438\u043B\u0438 \u0432\u0440\u0435\u043C\u044F!\n\u0416\u0451\u043B\u0442\u044B\u0439 \u043F\u0430\u0444\u043B-\u0441\u0442\u0435\u0433\u043E\u0437\u0430\u0432\u0440 \u043F\u043E\u043C\u043E\u0436\u0435\u0442 \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0432 \u043F\u0440\u043E\u0448\u043B\u043E\u043C \u0434\u0430\u0436\u0435 \u0441\u0430\u043C\u044B\u0435 \u0441\u043B\u043E\u0436\u043D\u044B\u0435 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u044F.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellow_unicornpuffle_name_text
+    texts:
+    - 'Yellow Unicorn Puffle
+
+'
+    - 'Gelber Einhorn-Puffle
+
+'
+    - Puffle unicornio amarillo
+    - 'Puffle licorne jaune
+
+'
+    - "Puffle Unic\xF3rnio Amarelo"
+    - "\u0416\u0451\u043B\u0442\u044B\u0439 \u043F\u0430\u0444\u043B-\u0435\u0434\u0438\u043D\u043E\u0440\u043E\u0433\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellow_unicornpuffle_powerupdetails_text
+    texts:
+    - "Power-Up: Gracefully grants you bonus amounts of moves, time, and points!\nThe yellow unicorn\u2019s creativity in a challenge is pure magic.\n"
+    - "Power-up: Verleiht dir elegant Boni in Form von Z\xFCgen, Zeit und Punkten!\nDie Kreativit\xE4t des gelben Einhorns bei Herausforderungen ist zauberhaft.\n"
+    - "Poder: \xA1con mucha gracia te da movimientos, tiempos y puntos extra! En cualquier reto, la creatividad del puffle unicornio amarillo es magia pura."
+    - "Pouvoir sp\xE9cial\_: T'octroie g\xE9n\xE9reusement des d\xE9placements, du temps et des points suppl\xE9mentaires\_!\nLa cr\xE9ativit\xE9 de la licorne jaune n'a pas son pareil pour surmonter un d\xE9fi.\n"
+    - "Habilidade Especial: Graciosamente d\xE1 a voc\xEA uma quantidade extra de jogadas, tempo e pontos!\n A criatividade do puffle unic\xF3rnio amarelo nos desafios \xE9 pura magia.\n"
+    - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u0435: \u0422\u044B \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0448\u044C \u0449\u0435\u0434\u0440\u044B\u0439 \u0434\u0430\u0440 \u0438\u0437 \u0445\u043E\u0434\u043E\u0432, \u0432\u0440\u0435\u043C\u0435\u043D\u0438 \u0438 \u043E\u0447\u043A\u043E\u0432!\n\u0412\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u0436\u0451\u043B\u0442\u043E\u0433\u043E \u0435\u0434\u0438\u043D\u043E\u0440\u043E\u0433\u0430 \u2013 \u043D\u0430\u0441\u0442\u043E\u044F\u0449\u0435\u0435 \u0432\u043E\u043B\u0448\u0435\u0431\u0441\u0442\u0432\u043E.\n"
+  - key: pw_puffleselect.assetspuffle_info_dialog.yellowpuffle_chargedetails_text
+    texts:
+    - "Charge with: Yellow O\u2019Berries \n"
+    - "Laden mit: Gelbe O-Beeren \n"
+    - 'Recargar con: puffitos amarillos'
+    - "Charger avec\_: Baies jaunes \n"
+    - "Alimenta-se de: Frutuffles Amarelos \n"
+    - "\u0417\u0430\u0440\u044F\u0434\u043A\u0430: \u0416\u0451\u043B\u0442\u0430\u044F \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0430 \n"
+  - key: pw_puffleselect.stage.header_mycollection_text
+    texts:
+    - My Puffles
+    - Meine Puffles
+    - Mis puffles
+    - Mes puffles
+    - Meus Puffles
+    - "\u041C\u043E\u0438 \u043F\u0430\u0444\u043B\u044B"
+  - key: pw_puffleselect.stage.instruction_text
+    texts:
+    - Drag a puffle to a platform!
+    - Ziehe einen Puffle auf eine Plattform!
+    - "\xA1Arrastra a tu puffle hacia la plataforma!"
+    - "Fais glisser ton puffle vers une plateforme\_!"
+    - "Arraste seu puffle at\xE9 a plataforma!"
+    - "\u041F\u0435\u0440\u0435\u0442\u0430\u0449\u0438 \u043F\u0430\u0444\u043B\u0430 \u043D\u0430 \u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u0443!"
+  - key: pw_settings.stage.copyrightdisney_text
+    texts:
+    - "\xA9 Disney"
+    - "\xA9 Disney"
+    - "\xA9 Disney"
+    - "\xA9 Disney"
+    - "\xA9 Disney"
+    - "\xA9 Disney"
+  - key: pw_settings.stage.created_produced_text
+    texts:
+    - Created and Produced by
+    - 'Erstellt und produziert von:'
+    - "Creaci\xF3n y producci\xF3n"
+    - "Cr\xE9\xE9 et produit par"
+    - Criado e Produzido por
+    - "\u0418\u0434\u0435\u044F \u0438 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430: "
+  - key: pw_settings.stage.howtoplay_text
+    texts:
+    - How To Play
+    - Anleitung
+    - "C\xF3mo jugar"
+    - Comment jouer
+    - Como Jogar
+    - "\u041A\u0430\u043A \u0438\u0433\u0440\u0430\u0442\u044C"
+  - key: pw_settings.stage.music_text
+    texts:
+    - Music
+    - Musik
+    - "M\xFAsica"
+    - Musique
+    - "M\xFAsica"
+    - "\u041C\u0443\u0437\u044B\u043A\u0430"
+  - key: pw_settings.stage.publishedby_text
+    texts:
+    - Published by
+    - "Ver\xF6ffentlicht von:"
+    - Publicado por
+    - "Publi\xE9 par"
+    - Publicado por
+    - "\u0418\u0437\u0434\u0430\u043D\u0438\u0435:"
+  - key: pw_settings.stage.sounds_text
+    texts:
+    - Sounds
+    - Sounds
+    - Sonidos
+    - Sons
+    - Sons
+    - "\u0417\u0432\u0443\u043A\u0438"
+  - key: pw_settings.stage.version_text
+    texts:
+    - Version #version#
+    - Version #version#
+    - "Versi\xF3n #version#"
+    - Version #version#
+    - "Vers\xE3o #version#"
+    - "\u0412\u0435\u0440\u0441\u0438\u044F #version#"
+  - key: pw_settings.stage.welcome_title_text
+    texts:
+    - Settings
+    - Einstellungen
+    - Ajustes
+    - "R\xE9glages"
+    - "Configura\xE7\xF5es"
+    - "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+  - key: pw_settings.stage.ylw_btn_off_text
+    texts:
+    - Off
+    - Aus
+    - Apagado
+    - Non
+    - Desativado
+    - "\u0412\u044B\u043A\u043B"
+  - key: pw_settings.stage.ylw_btn_on_text
+    texts:
+    - On
+    - An
+    - Encendido
+    - Oui
+    - Ativado
+    - "\u0412\u043A\u043B"
+  - key: pw_tutorial.basic_match_hint
+    texts:
+    - Swipe to match 3 berries of the same color to pop them!
+    - Streiche, um 3 Beeren derselben Farbe zusammenzubringen und sie platzen zu lassen!
+    - "\xA1Arrastra las bayas para que coincidan 3 iguales y exploten!"
+    - "Balaie l'\xE9cran pour combiner 3 baies de la m\xEAme couleur et les \xE9liminer !"
+    - Arraste para combinar 3 frutuffles da mesma cor e explodi-los!
+    - "\u041F\u0440\u043E\u0432\u0435\u0434\u0438 \u0438 \u0441\u043E\u0431\u0435\u0440\u0438 3 \u044F\u0433\u043E\u0434\u044B \u043E\u0434\u043D\u043E\u0433\u043E \u0446\u0432\u0435\u0442\u0430, \u0447\u0442\u043E\u0431\u044B \u0443\u0431\u0440\u0430\u0442\u044C \u0438\u0445!"
+  - key: pw_tutorial.berry_blaster
+    texts:
+    - Match the spinning Berry Blaster to blast a row!
+    - Bringe den drehenden Beeren-Blaster zusammen, um eine Reihe zu sprengen!
+    - "\xA1Haz coincidir la Estallabayas que gira para explotar una fila!"
+    - "Combine la Baie Explosive pour \xE9liminer une ligne !"
+    - "Use o SuperFrutuffle girat\xF3rio para destruir uma linha!"
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E \u0441 \u044F\u0433\u043E\u0434\u043D\u044B\u043C \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0435\u043C, \u0447\u0442\u043E\u0431\u044B \u0443\u0431\u0440\u0430\u0442\u044C \u0446\u0435\u043B\u044B\u0439 \u0440\u044F\u0434."
+  - key: pw_tutorial.combine_blasters
+    texts:
+    - Combine Blasters for crazy effects!
+    - "Kombiniere Blaster f\xFCr verr\xFCckte Effekte!"
+    - "\xA1Combina las Bayas con poder para ver efectos locos!"
+    - "Combine les baies sp\xE9ciales pour des effets surprenants !"
+    - Combine frutuffles especiais para criar efeitos malucos!
+    - "\u041A\u043E\u043C\u0431\u0438\u043D\u0438\u0440\u0443\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0438 \u0434\u043B\u044F \u043F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u044F \u0443\u0434\u0438\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0445 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u043E\u0432!"
+  - key: pw_tutorial.feed_puffle
+    texts:
+    - Feeding your puffle fills up its charge meter.
+    - "Das F\xFCttern deines Puffles f\xFCllt seine Ladungsanzeige."
+    - "\xA1Si alimentas a tu puffle recargas sus pilas!"
+    - "En nourrissant ton puffle, tu recharges sa barre d'\xE9nergie."
+    - "Para carregar a energia do puffle \xE9 preciso aliment\xE1-lo."
+    - "\u041A\u043E\u0433\u0434\u0430 \u0442\u044B \u043A\u043E\u0440\u043C\u0438\u0448\u044C \u043F\u0430\u0444\u043B\u0430, \u0448\u043A\u0430\u043B\u0430 \u0435\u0433\u043E \u0437\u0430\u0440\u044F\u0434\u0430 \u0437\u0430\u043F\u043E\u043B\u043D\u044F\u0435\u0442\u0441\u044F."
+  - key: pw_tutorial.finish_level
+    texts:
+    - Keep making matches until you run out of moves!
+    - "Bringe weiterhin Paarungen zusammen, bis dir die Z\xFCge ausgehen!"
+    - "\xA1Sigue jugando hasta quedarte sin movimientos!"
+    - "Continue jusqu'\xE0 ce qu'il n'y ait plus de d\xE9placements possibles !"
+    - "Continue fazendo combina\xE7\xF5es at\xE9 que n\xE3o haja mais movimentos poss\xEDveis!"
+    - "\u0421\u043E\u0431\u0438\u0440\u0430\u0439 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u0438, \u043F\u043E\u043A\u0430 \u043D\u0435 \u043A\u043E\u043D\u0447\u0430\u0442\u0441\u044F \u0445\u043E\u0434\u044B!"
+  - key: pw_tutorial.fully_charge_puffle
+    texts:
+    - ' Swipe one more time to fully charge your puffle.'
+    - ' Streiche noch einmal, um deinen Puffle komplett aufzuladen.'
+    - ' Arrastra otra vez para recargar a tu puffle por completo.'
+    - "Combine des baies encore une fois  pour recharger compl\xE8tement ton puffle."
+    - "Fa\xE7a mais uma combina\xE7\xE3o para carregar toda a energia do seu puffle."
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 \u0435\u0449\u0451 \u043E\u0434\u043D\u0443 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E, \u0447\u0442\u043E\u0431\u044B \u043D\u0430\u0431\u0440\u0430\u0442\u044C \u043F\u043E\u043B\u043D\u044B\u0439 \u0437\u0430\u0440\u044F\u0434."
+  - key: pw_tutorial.l_t_match
+    texts:
+    - Make L or T shaped matches to create Zap Blasters!
+    - Bringe die Beeren in L- oder T-Form zusammen, um Strom-Blaster zu erzeugen!
+    - "\xA1Forma una L o T para crear una Megaexplosi\xF3n!"
+    - Aligne les baies en forme de L ou de T pour obtenir une Baie Foudroyante !
+    - "Fa\xE7a combina\xE7\xF5es em forma de L ou T para formar um MegaFrutuffle!"
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E \u0432 \u0432\u0438\u0434\u0435 L \u0438\u043B\u0438 T, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u0432\u0437\u0440\u044B\u0432\u043D\u043E\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C!"
+  - key: pw_tutorial.match_4
+    texts:
+    - Match 4 to make a spinning Berry Blaster!
+    - Bringe 4 zusammen, um einen drehenden Beeren-Blaster zu erzeugen!
+    - "\xA1Haz coincidir 4 para crear una Estallabayas giratoria!"
+    - Aligne 4 baies pour obtenir une Baie Explosive !
+    - "Combine 4 para formar um SuperFrutuffle girat\xF3rio!"
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 4 \u044F\u0433\u043E\u0434\u044B, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u044F\u0433\u043E\u0434\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C!"
+  - key: pw_tutorial.match_5
+    texts:
+    - Match 5 to make a Super Blaster.
+    - Bringe 5 zusammen, um einen Super-Blaster zu erzeugen.
+    - "Haz coincidir 5 para crear una Explosi\xF3n de color."
+    - Aligne 5 baies pour obtenir une Super Baie.
+    - Combine 5 para formar um MasterFrutuffle.
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 5 \u044F\u0433\u043E\u0434, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0441\u044F \u0441\u0443\u043F\u0435\u0440-\u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044C!"
+  - key: pw_tutorial.match_blue_berries
+    texts:
+    - Match blue berries to feed your blue puffle.
+    - "Bringe blaue Beeren zusammen, um deinen blauen Puffle zu f\xFCttern."
+    - Haz coincidir las bayas celestes para tu puffle.
+    - Combine des baies bleues pour nourrir ton puffle bleu.
+    - Combine frutuffles azuis para alimentar seu puffle azul.
+    - "\u0421\u043E\u0431\u0438\u0440\u0430\u0439 \u0441\u0438\u043D\u0438\u0435 \u044F\u0433\u043E\u0434\u044B, \u0447\u0442\u043E\u0431\u044B \u043D\u0430\u043A\u043E\u0440\u043C\u0438\u0442\u044C \u0441\u0438\u043D\u0435\u0433\u043E \u043F\u0430\u0444\u043B\u0430."
+  - key: pw_tutorial.obstacles
+    texts:
+    - Make matches to clear away snow, rocks, and vines!
+    - Erstelle Paarungen, um Schnee, Felsen und Lianen zu entfernen!
+    - Haz combinaciones para eliminar la nieve, las piedras y las enredaderas.
+    - "Combine les baies pour \xE9liminer la neige, les rochers et les plantes !"
+    - "Fa\xE7a combina\xE7\xF5es para liberar neve, rochas e videiras!"
+    - "\u0421\u043E\u0431\u0438\u0440\u0430\u0439 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u0438, \u0447\u0442\u043E\u0431\u044B \u0443\u0431\u0440\u0430\u0442\u044C \u0441\u043D\u0435\u0433, \u043A\u0430\u043C\u043D\u0438 \u0438 \u043B\u0438\u0430\u043D\u044B!"
+  - key: pw_tutorial.puffle_power_up_reminder
+    texts:
+    - Your puffle is charged up! Tap the puffle to launch a power-up!
+    - Dein Puffle ist aufgeladen! Tippe auf den Puffle, um ein Power-up zu starten!
+    - "\xA1Tu puffle est\xE1 recargado! \xA1Toca el puffle para activar un poder especial!"
+    - "Ton puffle est recharg\xE9 ! Touche le puffle pour utiliser son pouvoir !"
+    - "O seu puffle est\xE1 carregado! Toque no puffle para iniciar um aprimoramento!"
+    - "\u0422\u0432\u043E\u0439 \u043F\u0430\u0444\u043B \u0437\u0430\u0440\u044F\u0436\u0435\u043D! \u041A\u043E\u0441\u043D\u0438\u0441\u044C \u043F\u0430\u0444\u043B\u0430, \u0447\u0442\u043E\u0431\u044B \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0443\u0441\u0438\u043B\u0435\u043D\u0438\u0435!"
+  - key: pw_tutorial.puffle_tip_1
+    texts:
+    - Puffles are a big help. Here's a blue puffle just for you!
+    - "Puffles sind eine gro\xDFe Hilfe. Hier hast du einen blauen Puffle ganz f\xFCr dich alleine!"
+    - "Los puffles te ayudan mucho. \xA1Aqu\xED tengo uno celeste justo para ti!"
+    - Les puffles peuvent t'aider. Voici un puffle bleu rien que pour toi !
+    - "Os puffles podem ajudar muito. Este puffle azul \xE9 especial para voc\xEA!"
+    - "\u0422\u0435\u0431\u0435 \u043C\u043E\u0433\u0443\u0442 \u043F\u043E\u043C\u043E\u0447\u044C \u043F\u0430\u0444\u043B\u044B. \u0412\u043E\u0442 \u0442\u0435\u0431\u0435 \u0441\u0438\u043D\u0438\u0439 \u043F\u0430\u0444\u043B."
+  - key: pw_tutorial.super_blaster
+    texts:
+    - Swap the Super Blaster with a berry for a cool effect!
+    - Tausche den Super-Blaster gegen eine Beere und es gibt einen coolen Effekt!
+    - "\xA1Intercambia Explosi\xF3n de color por una baya y ver\xE1s un efecto genial!"
+    - 'Combine la Super Baie avec une autre baie pour un super effet ! '
+    - Troque o MasterFrutuffle por um frutuffle para criar um efeito legal!
+    - "\u041F\u0440\u043E\u0432\u0435\u0434\u0438 \u043F\u043E \u0441\u0443\u043F\u0435\u0440-\u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u044E \u0432\u043C\u0435\u0441\u0442\u0435 \u0441 \u044F\u0433\u043E\u0434\u043E\u0439 \u0434\u043B\u044F \u043F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u044F \u0432\u043F\u0435\u0447\u0430\u0442\u043B\u044F\u044E\u0449\u0435\u0433\u043E \u0441\u043F\u0435\u0446\u044D\u0444\u0444\u0435\u043A\u0442\u0430."
+  - key: pw_tutorial.swipe_again
+    texts:
+    - Great! Swipe again to make another match.
+    - Super! Streiche nochmals, um weitere Paarungen zusammenzubringen.
+    - "\xA1Genial! Arrastra otra vez para crear otra coincidencia."
+    - "Tr\xE8s bien ! Combine d'autres baies."
+    - "\xD3timo! Arraste novamente para fazer outra combina\xE7\xE3o."
+    - "\u0412\u0435\u043B\u0438\u043A\u043E\u043B\u0435\u043F\u043D\u043E! \u041F\u0440\u043E\u0432\u0435\u0434\u0438 \u0441\u043D\u043E\u0432\u0430, \u0447\u0442\u043E\u0431\u044B \u0441\u043E\u0431\u0440\u0430\u0442\u044C \u0435\u0449\u0451 \u043E\u0434\u043D\u0443 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E."
+  - key: pw_tutorial.use_puffle
+    texts:
+    - Tap your puffle to use their special power-up ability!
+    - Tippe auf deinen Puffle, um sein spezielles Power-up zu verwenden!
+    - "\xA1Toca a tu puffle para usar su poder especial!"
+    - "Touche ton puffle pour utiliser son pouvoir sp\xE9cial !"
+    - Toque em um puffle para usar sua habilidade especial!
+    - "\u041A\u043E\u0441\u043D\u0438\u0441\u044C \u043F\u0430\u0444\u043B\u0430, \u0447\u0442\u043E\u0431\u044B \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0435\u0433\u043E \u043E\u0441\u043E\u0431\u044B\u0435 \u0441\u043F\u043E\u0441\u043E\u0431\u043D\u043E\u0441\u0442\u0438."
+  - key: pw_tutorial.zap_blaster
+    texts:
+    - Match the Zap Blaster to zap lots of berries!
+    - Bringe die Strom-Blaster zusammen, um Mengen von Beeren unter Strom zu setzen!
+    - "\xA1Haz coincidir Megaexplosi\xF3n para estallar muchas bayas!"
+    - Combine la Baie Foudroyante pour supprimer plein de baies !
+    - "Use o MegaFrutuffle para explodir v\xE1rios frutuffles!"
+    - "\u0421\u043E\u0431\u0435\u0440\u0438 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E \u0441\u043E \u0432\u0437\u0440\u044B\u0432\u043D\u044B\u043C \u0440\u0430\u0437\u0440\u0443\u0448\u0438\u0442\u0435\u043B\u0435\u043C, \u0447\u0442\u043E\u0431\u044B \u0443\u0431\u0440\u0430\u0442\u044C \u043C\u043D\u043E\u0436\u0435\u0441\u0442\u0432\u043E \u044F\u0433\u043E\u0434."
+  - key: pw_win_condition.stage.loose_berries_explain_text
+    texts:
+    - 'Try to clear all the needed O''berries next time.
+
+
+'
+    - "Versuche beim n\xE4chsten Mal, alle erforderlichen\nO-Beeren abzur\xE4umen."
+    - "Intenta eliminar a todos los puffitos silvestres \nque sea necesario la pr\xF3xima vez."
+    - "La prochaine fois, essaie de d\xE9truire toutes les baies dont tu as besoin."
+    - "Da pr\xF3xima vez, remova todos os puffitos."
+    - "\u041F\u043E\u043F\u0440\u043E\u0431\u0443\u0439 \u0432 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439 \u0440\u0430\u0437 \u0443\u0431\u0440\u0430\u0442\u044C \u0432\u0441\u044E \u043D\u0443\u0436\u043D\u0443\u044E \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0443."
+  - key: pw_win_condition.stage.loose_ice_explain_text
+    texts:
+    - You did not clear all the snow.
+    - "Du hast nicht den ganzen Schnee abger\xE4umt."
+    - No te deshiciste de toda la nieve.
+    - "Tu n'as pas supprim\xE9 toute la neige."
+    - "Voc\xEA n\xE3o removeu toda a neve."
+    - "\u0422\u0435\u0431\u0435 \u043D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0443\u0431\u0440\u0430\u0442\u044C \u0432\u0435\u0441\u044C \u0441\u043D\u0435\u0433."
+  - key: pw_win_condition.stage.loose_score_explain_text
+    texts:
+    - Your score is not high enough.
+    - Du hast nicht genug Punkte.
+    - No tienes suficientes puntos.
+    - "Tu n'as pas gagn\xE9 assez de points."
+    - "Voc\xEA n\xE3o fez pontos suficientes."
+    - "\u0423 \u0442\u0435\u0431\u044F \u043D\u0435\u0434\u043E\u0441\u0442\u0430\u0442\u043E\u0447\u043D\u043E \u043E\u0447\u043A\u043E\u0432."
+  - key: pw_win_condition.stage.loose_tryagain_header_text
+    texts:
+    - Try Again!
+    - Versuch's nochmal!
+    - "\xA1Intenta otra vez!"
+    - "Essaie \xE0 nouveau !"
+    - Tente Novamente!
+    - "\u041F\u043E\u043F\u0440\u043E\u0431\u0443\u0439 \u0435\u0449\u0451 \u0440\u0430\u0437!"
+  - key: pw_win_condition.stage.win_contratulations_header_text
+    texts:
+    - Congratulations!
+    - "Gl\xFCckwunsch!"
+    - "\xA1Felicitaciones!"
+    - "F\xE9licitations !"
+    - "Parab\xE9ns!"
+    - "\u041F\u043E\u0437\u0434\u0440\u0430\u0432\u043B\u044F\u0435\u043C!"
+  - key: pw_win_condition.stage.win_greatjob_header_text
+    texts:
+    - Great Job!
+    - Toll gemacht!
+    - "\xA1Buen trabajo!"
+    - Excellent !
+    - Bom Trabalho!
+    - "\u0417\u0434\u043E\u0440\u043E\u0432\u043E \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u043E\u0441\u044C!"
+  - key: pw_win_condition.stage.win_welldone_header_text
+    texts:
+    - Well Done!
+    - Gut gemacht!
+    - "\xA1Bien hecho!"
+    - "Bien jou\xE9 !"
+    - Muito bem!
+    - "\u041E\u0442\u043B\u0438\u0447\u043D\u043E!"
+  - key: game.language
+    texts:
+    - Language
+    - Sprache
+    - Idioma
+    - Langue
+    - Idioma
+    - "\u042F\u0437\u044B\u043A"
+  - key: game.reset
+    texts:
+    - Reset Progress
+    - "Fortschritt l\xF6schen"
+    - Borrar progreso
+    - Effacer la progression
+    - Apagar progresso
+    - "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441"
+  - key: game.reset_question
+    texts:
+    - Start over? All your stars, scores and unlocked levels will be lost.
+    - Neu anfangen? Alle Sterne, Punkte und freigeschalteten Level gehen verloren.
+    - "\xBFEmpezar de cero? Perder\xE1s todas las estrellas, los puntos y los niveles desbloqueados."
+    - "Recommencer \xE0 z\xE9ro ? Tu perdras toutes tes \xE9toiles, tes scores et tes niveaux d\xE9bloqu\xE9s."
+    - "Come\xE7ar do zero? Voc\xEA perder\xE1 todas as estrelas, pontos e n\xEDveis desbloqueados."
+    - "\u041D\u0430\u0447\u0430\u0442\u044C \u0437\u0430\u043D\u043E\u0432\u043E? \u0412\u0441\u0435 \u0437\u0432\u0451\u0437\u0434\u044B, \u043E\u0447\u043A\u0438 \u0438 \u043E\u0442\u043A\u0440\u044B\u0442\u044B\u0435 \u0443\u0440\u043E\u0432\u043D\u0438 \u0431\u0443\u0434\u0443\u0442 \u043F\u043E\u0442\u0435\u0440\u044F\u043D\u044B."
+  - key: game.quit
+    texts:
+    - Quit
+    - Beenden
+    - Salir
+    - Quitter
+    - Sair
+    - "\u0412\u044B\u0445\u043E\u0434"

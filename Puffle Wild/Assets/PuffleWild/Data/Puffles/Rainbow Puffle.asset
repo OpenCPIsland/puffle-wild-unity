@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ebba5aae1049901f04efd29cc16bac, type: 3}
+  m_Name: Rainbow Puffle
+  m_EditorClassIdentifier: 
+  id: 10
+  nameKey: pw_puffleselect.assetspuffle_info_dialog.rainbow_puffle_name_text
+  powerKey: pw_puffleselect.assetspuffle_info_dialog.rainbow_puffle_powerupdetails_text
+  chargeKey: pw_puffleselect.assetspuffle_info_dialog.rainbowpuffle_chargedetails_text
+  eats: 11
+  berriesToCharge: 20
+  power: 4
+  prefab: {fileID: 5942423819633873435, guid: db134518975bb2d939ef286298ecf666, type: 3}
+  portrait: {fileID: 21300000, guid: 0305b8987144499356f077f43077c7d9, type: 3}
+  icon: {fileID: 21300000, guid: ed9c6f92c4534afd464b560eec8d82d9, type: 3}
+  selectedIcon: {fileID: 21300000, guid: 225fae5559c301b55aaf20d7b7e2a553, type: 3}
+  lockedIcon: {fileID: 21300000, guid: f0edc0412de553a093cc2a6e25e30dc7, type: 3}
+  chargedMaterial: {fileID: 0}
+  powerText: {fileID: 21300000, guid: 4454c83e54df4e8cbc7d9f9e84fd8517, type: 3}
+  gunHead: 
+  gunMuzzle: 
+  sweepBone: 
+  counterSpot: {x: 0, y: 0}
+  gridEffect: {fileID: 2118325325676290745, guid: a50dc105b63515f1f522e38c6d1f3827, type: 3}
+  idle:
+    segments:
+    - clip: {fileID: 7400000, guid: fb490d1de3abf71aedc0afc942e4d80f, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  blink:
+    segments:
+    - clip: {fileID: 7400000, guid: a89622ed1e768c661d7688751b939c2f, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  lookAround:
+    segments:
+    - clip: {fileID: 7400000, guid: fb96cbaa9b0e8815f74992316a083214, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  idleToEat:
+    segments:
+    - clip: {fileID: 7400000, guid: b7e4c942631ca8912190a17626c02ec3, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  eat:
+    segments:
+    - clip: {fileID: 7400000, guid: 056827a70f0694eb80e5fe6dd7107ab2, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  eatToIdle:
+    segments:
+    - clip: {fileID: 7400000, guid: e213e8ba119178e3e3991f7780d9b0d8, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  idleToCharged:
+    segments:
+    - clip: {fileID: 7400000, guid: aee1f1f9ba36e6532a954c1813cbf719, type: 2}
+      loop: 0
+      hideAt: -1
+      props:
+      - prefab: {fileID: 6961364737862621343, guid: f32421626a27a00cab6329c76edf4ad1, type: 3}
+        clip: {fileID: 7400000, guid: 61d43da0be84b739ee119094faecf7a6, type: 2}
+        visibleFrom: 0
+      - prefab: {fileID: 1144915707964226393, guid: 4843cc68e0a087aa1657b3e4a4f105b6, type: 3}
+        clip: {fileID: 7400000, guid: 1eeb3173e5fb1b3759178337fa4a4a30, type: 2}
+        visibleFrom: 0
+  charged:
+    segments:
+    - clip: {fileID: 7400000, guid: 8dc6ef040fa58b864fbaf66484fb6800, type: 2}
+      loop: 1
+      hideAt: -1
+      props:
+      - prefab: {fileID: 6961364737862621343, guid: f32421626a27a00cab6329c76edf4ad1, type: 3}
+        clip: {fileID: 7400000, guid: 0ad28fafaf416897512bbcb1735c3ede, type: 2}
+        visibleFrom: 0
+  powerStart:
+    segments:
+    - clip: {fileID: 7400000, guid: ddf9a77a5f25bd631524532e3908d695, type: 2}
+      loop: 0
+      hideAt: -1
+      props:
+      - prefab: {fileID: 6961364737862621343, guid: f32421626a27a00cab6329c76edf4ad1, type: 3}
+        clip: {fileID: 7400000, guid: 7a884cbc1e4e078dde42bc39b394ec6b, type: 2}
+        visibleFrom: 0
+      - prefab: {fileID: 1144915707964226393, guid: 4843cc68e0a087aa1657b3e4a4f105b6, type: 3}
+        clip: {fileID: 7400000, guid: f1f9b72716ff9266adbd7a217f8e4aff, type: 2}
+        visibleFrom: 0
+    - clip: {fileID: 7400000, guid: cd9b54aca324d998cf2c70f08e3f7b09, type: 2}
+      loop: 0
+      hideAt: -1
+      props: []
+  powerAction:
+    segments: []
+  powerEnd:
+    segments: []
+  win:
+    segments:
+    - clip: {fileID: 7400000, guid: 9c9ad09ee9dda22ecb83030983028031, type: 2}
+      loop: 1
+      hideAt: -1
+      props: []
+  lose:
+    segments:
+    - clip: {fileID: 7400000, guid: 0f58330b85c37e5aebed2aec71e3f6ac, type: 2}
+      loop: 1
+      hideAt: -1
+      props: []
+  chargedSound: {fileID: 8300000, guid: c83178824b79fe496938b21ff98c0c3c, type: 3}
+  chargedLoop: {fileID: 8300000, guid: 72e7858177ae8e77c36244d7bc586380, type: 3}
+  powerSound: {fileID: 8300000, guid: 90ffdad3fd43630f47b442d899ca0a99, type: 3}

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Web Boost
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 2430000000000000001}
+  m_Snapshots:
+  - {fileID: 2450000000000000001}
+  m_StartSnapshot: {fileID: 2450000000000000001}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters:
+  - guid: 182b83505e4bb2256d317fc06125fbc5
+    name: Boost
+  m_AudioMixerGroupViews:
+  - guids:
+    - 51b52bd17fca3f3555b59f1041fa0839
+    name: View
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 2450000000000000001}
+--- !u!243 &2430000000000000001
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 51b52bd17fca3f3555b59f1041fa0839
+  m_Children: []
+  m_Volume: 182b83505e4bb2256d317fc06125fbc5
+  m_Pitch: 46a1975a06c62a5ee9165d1a42a56ddd
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 2440000000000000001}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &2440000000000000001
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: f85ba59cbfe8d8ba30d5b8123588a595
+  m_EffectName: Attenuation
+  m_MixLevel: 6139c6eb30779f631c82c4818c512ce9
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &2450000000000000001
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snapshot
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: 205b2431af4fded6ab5b2a6b78072242
+  m_FloatValues:
+    182b83505e4bb2256d317fc06125fbc5: 7.96
+  m_TransitionOverrides: {}

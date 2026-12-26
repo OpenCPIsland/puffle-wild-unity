@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d85a5567a86a1f31541ad575a5406e4, type: 3}
+  m_Name: Berry Rainbow
+  m_EditorClassIdentifier: 
+  color: 11
+  prefab: {fileID: 5518996253137466647, guid: 784db3e6bdfa1f26a4be96329ac2f131, type: 3}
+  splat: {fileID: 5241287334159154677, guid: 005d231a4f9e7ebae3eb97fc46e3cd31, type: 3}
+  globule: {fileID: 5547909117160930721, guid: 30e9f3664ad4f3c36f11717fad01e47e, type: 3}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  icon: {fileID: 21300000, guid: 61303e0a9e58e18b0985139f13814b68, type: 3}

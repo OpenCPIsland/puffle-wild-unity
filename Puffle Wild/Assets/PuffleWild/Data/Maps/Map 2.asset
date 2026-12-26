@@ -1,0 +1,444 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 597af43e9c968d6b489bbad1dc3e8e54, type: 3}
+  m_Name: Map 2
+  m_EditorClassIdentifier: 
+  zone: 2
+  nameKey: pw_levelstart.stage.header_wildwoods_text
+  size: {x: 1210, y: 2302}
+  pictures:
+  - sprite: {fileID: 21300000, guid: 4f10e1c41e2ccaf860489b83d13978da, type: 3}
+    position: {x: 0, y: 0}
+    size: {x: 1210, y: 1152}
+    inFront: 0
+  - sprite: {fileID: 21300000, guid: ecc72239e430fb301732c6a226448321, type: 3}
+    position: {x: 0, y: 1150}
+    size: {x: 1210, y: 1152}
+    inFront: 0
+  nodes:
+  - kind: 2
+    level: {fileID: 0}
+    leadsToZone: 1
+    position: {x: 186.2, y: 2210.6}
+    rotation: -3
+    links: 01000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 5d6d287a8a67a3100cdf4a8f6f210e17, type: 2}
+    leadsToZone: 0
+    position: {x: 172.2, y: 2111.6}
+    rotation: 0
+    links: 0200000000000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 603f85feeda5c62bbb007de48bf5f4ed, type: 2}
+    leadsToZone: 0
+    position: {x: 284, y: 1991}
+    rotation: 0
+    links: 0300000001000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: c058de77ca64ba7dc164727181bf4d6d, type: 2}
+    leadsToZone: 0
+    position: {x: 374.2, y: 1909.6}
+    rotation: 0
+    links: 0200000004000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 7fea0b438c7c3f94094094c07451639a, type: 2}
+    leadsToZone: 0
+    position: {x: 463.2, y: 1834.6}
+    rotation: 0
+    links: 030000000500000007000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: f48c913dd614603237ceadc7dd3ae033, type: 2}
+    leadsToZone: 0
+    position: {x: 597.2, y: 1948.6}
+    rotation: 0
+    links: 0400000006000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: d5683d0de2c609cd033201404a85af1b, type: 2}
+    leadsToZone: 0
+    position: {x: 767.2, y: 2039.6}
+    rotation: 0
+    links: 050000001c000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: eaab38399d11999094f1646f9079df03, type: 2}
+    leadsToZone: 0
+    position: {x: 553.2, y: 1730.6}
+    rotation: 0
+    links: 0800000004000000i
+    path:
+    - {x: 590.2, y: 1659}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: fe9f8b3ca37080fc70cf54715a38c81b, type: 2}
+    leadsToZone: 0
+    position: {x: 580.8, y: 1585.55}
+    rotation: 0
+    links: 07000000090000000a000000i
+    path:
+    - {x: 590.2, y: 1659}
+    - {x: 0, y: 0}
+    - {x: 471, y: 1492}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: f8885fff651ec183ab8fc6b7777ea972, type: 2}
+    leadsToZone: 0
+    position: {x: 366.8, y: 1494.55}
+    rotation: 0
+    links: 080000001d000000i
+    path:
+    - {x: 471, y: 1492}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: ec87c5de1bad2c77ff633724cfbbb757, type: 2}
+    leadsToZone: 0
+    position: {x: 731.8, y: 1492.55}
+    rotation: 0
+    links: 080000000b000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: c889861e2973fd8c1e38e30ba9e95562, type: 2}
+    leadsToZone: 0
+    position: {x: 844.8, y: 1393.89}
+    rotation: 0
+    links: 0a0000000c000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 840, y: 1294}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 461cc1e4a9caf8a7a5a5ec335d2208d4, type: 2}
+    leadsToZone: 0
+    position: {x: 779.8, y: 1211.89}
+    rotation: 0
+    links: 0b0000000d00000011000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 707, y: 1113}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: e4de42ec239c34edde11c528bcbe99ae, type: 2}
+    leadsToZone: 0
+    position: {x: 883.8, y: 1088.89}
+    rotation: 0
+    links: 0c0000000e000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 968.8, y: 1049}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: b8c164c5eee3a28dc559de2651c0eb84, type: 2}
+    leadsToZone: 0
+    position: {x: 997.8, y: 929.442}
+    rotation: 0
+    links: 0d0000000f000000i
+    path:
+    - {x: 968.8, y: 1049}
+    - {x: 0, y: 0}
+    - {x: 1047, y: 837}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 7153f4a6702f7c9edc5d12d5ba817f4f, type: 2}
+    leadsToZone: 0
+    position: {x: 1011.8, y: 757.771}
+    rotation: 0
+    links: 0e00000010000000i
+    path:
+    - {x: 1047, y: 837}
+    - {x: 0, y: 0}
+    - {x: 971.8, y: 673}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 49702d4d7625170c6b0c1a4b912460f9, type: 2}
+    leadsToZone: 0
+    position: {x: 880.8, y: 608.937}
+    rotation: 0
+    links: 0f0000001e000000i
+    path:
+    - {x: 971.8, y: 673}
+    - {x: 0, y: 0}
+    - {x: 880, y: 512}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: e174368d973aa0bb477cc64271f03ca7, type: 2}
+    leadsToZone: 0
+    position: {x: 596.8, y: 1098.31}
+    rotation: 0
+    links: 120000000c000000i
+    path:
+    - {x: 496, y: 1053}
+    - {x: 0, y: 0}
+    - {x: 707, y: 1113}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 6073d4c140fe23c86a9cd80c114929b0, type: 2}
+    leadsToZone: 0
+    position: {x: 392.8, y: 1104.31}
+    rotation: 0
+    links: 1100000013000000i
+    path:
+    - {x: 496, y: 1053}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: b2c3896c8af94f637902c1da3e07d222, type: 2}
+    leadsToZone: 0
+    position: {x: 232.8, y: 1149.31}
+    rotation: 0
+    links: 12000000140000001f000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: a864e5e6545a986bbcc37b68d5af47b9, type: 2}
+    leadsToZone: 0
+    position: {x: 263.8, y: 947.271}
+    rotation: 0
+    links: 1300000015000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 314, y: 837}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 4d65720123d1bd1aafe9b1f678150294, type: 2}
+    leadsToZone: 0
+    position: {x: 406.8, y: 819.318}
+    rotation: 0
+    links: 1400000016000000i
+    path:
+    - {x: 314, y: 837}
+    - {x: 0, y: 0}
+    - {x: 496.2, y: 786}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 678aeca9889bfd3c7437cfaf6f2ab4c6, type: 2}
+    leadsToZone: 0
+    position: {x: 553.8, y: 716.318}
+    rotation: 0
+    links: 1500000017000000i
+    path:
+    - {x: 496.2, y: 786}
+    - {x: 0, y: 0}
+    - {x: 569.2, y: 621}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 9ab71869e0554c5aa93d5237d4cdae11, type: 2}
+    leadsToZone: 0
+    position: {x: 519.973, y: 564.898}
+    rotation: 0
+    links: 16000000180000001a000000i
+    path:
+    - {x: 569.2, y: 621}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 465.2, y: 488}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 0a176a3f3ed0dd1e0cda093e70177816, type: 2}
+    leadsToZone: 0
+    position: {x: 374.973, y: 526.898}
+    rotation: 0
+    links: 1700000019000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 310, y: 516}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: a366a2a43c9b7a366455ddbd29bd173a, type: 2}
+    leadsToZone: 0
+    position: {x: 249.2, y: 556.312}
+    rotation: 0
+    links: 1800000020000000i
+    path:
+    - {x: 310, y: 516}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 122dad3ba9bad02ed3757d97468df9c5, type: 2}
+    leadsToZone: 0
+    position: {x: 476.973, y: 446.898}
+    rotation: 0
+    links: 1b00000017000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 465.2, y: 488}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: f7c987f7e06b9aad9c53e63774075777, type: 2}
+    leadsToZone: 0
+    position: {x: 466.973, y: 346.898}
+    rotation: 0
+    links: 210000001a000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 377eea02e07826329309066ad3b4a9b1, type: 2}
+    leadsToZone: 0
+    position: {x: 917.2, y: 2130.6}
+    rotation: 0
+    links: 06000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 95727c47717faa1129d30b42166ef599, type: 2}
+    leadsToZone: 0
+    position: {x: 203.2, y: 1478.1}
+    rotation: 0
+    links: 09000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: cc40fa4a410a8966e19164407dfd9162, type: 2}
+    leadsToZone: 0
+    position: {x: 810.8, y: 448.302}
+    rotation: 0
+    links: 10000000i
+    path:
+    - {x: 880, y: 512}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: c0b417c3782b76d23ab9a3356b4fcff4, type: 2}
+    leadsToZone: 0
+    position: {x: 217.2, y: 1292.21}
+    rotation: 0
+    links: 13000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: 75ea8dde2b613ed7932eb620b08e3a54, type: 2}
+    leadsToZone: 0
+    position: {x: 105.2, y: 611.993}
+    rotation: 0
+    links: 19000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  - kind: 0
+    level: {fileID: 11400000, guid: cfd54be91d915801da214b1c9021702a, type: 2}
+    leadsToZone: 0
+    position: {x: 517.2, y: 247.84}
+    rotation: 0
+    links: 1b000000i
+    path:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+  mapMusic: {fileID: 8300000, guid: 104036496abba607743197f987d7b9f3, type: 3}
+  levelMusic: {fileID: 8300000, guid: a3f60ee92c2ce137182b8ef2b5f8d1f2, type: 3}
+  glow: {fileID: 21300000, guid: 8824484c31f26dc87592a2ad481716be, type: 3}
+  glows:
+  - position: {x: 749, y: 1810}
+    scale: 0.5
+  - position: {x: 877, y: 1704}
+    scale: 0.5
+  - position: {x: 1083, y: 1310}
+    scale: 0.5
+  - position: {x: 79, y: 2128}
+    scale: 0.5
+  - position: {x: 464, y: 1707}
+    scale: 0.5
+  - position: {x: 164, y: 1611}
+    scale: 0.5
+  - position: {x: 504, y: 1343}
+    scale: 0.5
+  - position: {x: 95, y: 1432}
+    scale: 0.5
+  - position: {x: 222, y: 1395}
+    scale: 0.5
+  - position: {x: 392, y: 1413}
+    scale: 0.5
+  - position: {x: 579, y: 1480}
+    scale: 0.5
+  - position: {x: 58, y: 593}
+    scale: 0.5
+  - position: {x: 113, y: 531}
+    scale: 0.5
+  - position: {x: 500, y: 178}
+    scale: 1
+  - position: {x: 730, y: 203}
+    scale: 1
+  - position: {x: 589, y: 379}
+    scale: 0.75
+  - position: {x: 590, y: 448}
+    scale: 0.75
+  - position: {x: 585, y: 516}
+    scale: 0.75
+  - position: {x: 783, y: 391}
+    scale: 0.5
+  - position: {x: 947, y: 343}
+    scale: 0.5
+  - position: {x: 993, y: 534}
+    scale: 0.5
+  sounds: []

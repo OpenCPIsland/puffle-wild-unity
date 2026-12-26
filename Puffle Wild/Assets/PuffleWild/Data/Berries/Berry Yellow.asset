@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d85a5567a86a1f31541ad575a5406e4, type: 3}
+  m_Name: Berry Yellow
+  m_EditorClassIdentifier: 
+  color: 5
+  prefab: {fileID: 3479797119249548821, guid: f55d6bbdd0d03b7376254e70dceb24c5, type: 3}
+  splat: {fileID: 1192482857020244825, guid: fdcfc683a263f223fb99489b1871872e, type: 3}
+  globule: {fileID: 4452312298719860491, guid: 4cdb25f6dc1726890a4a588655864aba, type: 3}
+  barColor: {r: 1, g: 0.823529, b: 0.109804, a: 1}
+  icon: {fileID: 21300000, guid: deeeb786080557f72b47eefa0018ffc3, type: 3}

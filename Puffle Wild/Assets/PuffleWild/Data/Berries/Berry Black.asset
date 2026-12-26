@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d85a5567a86a1f31541ad575a5406e4, type: 3}
+  m_Name: Berry Black
+  m_EditorClassIdentifier: 
+  color: 3
+  prefab: {fileID: 878184145811714007, guid: ce0b697eaf3f98da4da787855528d756, type: 3}
+  splat: {fileID: 3054187597232034535, guid: 0f4eeb8986592f01d6b399555c17fa79, type: 3}
+  globule: {fileID: 5523456757627811809, guid: 0b43974aadb8e82f508f6d877b95c994, type: 3}
+  barColor: {r: 0.227451, g: 0.227451, b: 0.27451, a: 1}
+  icon: {fileID: 21300000, guid: 3ec5da61b4f329b2be42040315e0c863, type: 3}

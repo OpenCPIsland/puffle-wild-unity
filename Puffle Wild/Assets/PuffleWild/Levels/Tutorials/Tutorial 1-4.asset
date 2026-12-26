@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8868a454593250796d7d6312bb4a3c13, type: 3}
+  m_Name: Tutorial 1-4
+  m_EditorClassIdentifier: 
+  steps:
+  - action: 8
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 0
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 5
+    textKey: pw_tutorial.combine_blasters
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 7
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 1, y: 0}
+    highlight: []
+  - action: 6
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 2
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 5
+    textKey: pw_tutorial.match_5
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 7
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 5, y: 2}
+    to: {x: 5, y: 3}
+    highlight:
+    - {x: 5, y: 2}
+    - {x: 3, y: 3}
+    - {x: 4, y: 3}
+    - {x: 6, y: 3}
+    - {x: 7, y: 3}
+  - action: 6
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 2
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 5
+    textKey: pw_tutorial.super_blaster
+    pose: 4
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 7
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 5, y: 3}
+    to: {x: 5, y: 4}
+    highlight: []
+  - action: 6
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 2
+    textKey: 
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []
+  - action: 5
+    textKey: pw_tutorial.finish_level
+    pose: 0
+    amount: 0
+    puffleId: 0
+    from: {x: 0, y: 0}
+    to: {x: 0, y: 0}
+    highlight: []

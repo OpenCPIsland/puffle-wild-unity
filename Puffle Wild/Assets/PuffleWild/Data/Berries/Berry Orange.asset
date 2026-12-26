@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d85a5567a86a1f31541ad575a5406e4, type: 3}
+  m_Name: Berry Orange
+  m_EditorClassIdentifier: 
+  color: 10
+  prefab: {fileID: 8178158819578483079, guid: d1cf9848bfa6be891338f85a2712c97b, type: 3}
+  splat: {fileID: 3621157416269847299, guid: ad5dbbd75d45959a321a09c71435df74, type: 3}
+  globule: {fileID: 5294924960325033353, guid: c516a9a3149cd0e320800abed55a0f5d, type: 3}
+  barColor: {r: 1, g: 0.541176, b: 0.109804, a: 1}
+  icon: {fileID: 21300000, guid: 791b018f1ef4210eca1600f00f3e41e0, type: 3}
