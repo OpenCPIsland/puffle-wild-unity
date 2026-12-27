@@ -13,6 +13,7 @@ namespace PuffleWild
         float target = 1f;
         float now = 1f;
         bool chosen;
+        static bool steering;
 
         void Awake()
         {
@@ -29,6 +30,7 @@ namespace PuffleWild
 
         public void OnPointerDown(PointerEventData e)
         {
+            steering = false;
             target = 0.92f;
         }
 
@@ -39,7 +41,8 @@ namespace PuffleWild
 
         public void OnSelect(BaseEventData e)
         {
-            chosen = !(e is PointerEventData);
+            if (e is AxisEventData) steering = true;
+            chosen = steering && !(e is PointerEventData);
         }
 
         public void OnDeselect(BaseEventData e)
@@ -49,7 +52,7 @@ namespace PuffleWild
 
         void Update()
         {
-            float goal = target * (chosen ? 1.08f + 0.03f * Mathf.Sin(Time.unscaledTime * 6f) : 1f);
+            float goal = target * (chosen ? 1.08f : 1f);
             now = Mathf.MoveTowards(now, goal, Time.unscaledDeltaTime * 2f);
             face.localScale = new Vector3(now, now, 1f);
         }
