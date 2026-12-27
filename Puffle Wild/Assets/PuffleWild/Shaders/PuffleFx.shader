@@ -8,6 +8,7 @@ Shader "Puffle Wild/Effect"
         _Specular ("Shine Color (A = Sharpness)", Vector) = (0,0,0,8)
         _LightFrom ("Light Comes From", Vector) = (0.4,0.1,-0.9,0)
         [HideInInspector] _Cull ("Cull", Float) = 0
+        [Toggle] _ZWrite ("Solid (Writes Depth)", Float) = 0
         [Toggle] _Lit ("Use Toon Ramp", Float) = 0
     }
     SubShader
@@ -17,7 +18,7 @@ Shader "Puffle Wild/Effect"
         {
             Tags { "LightMode"="UniversalForward" }
             Cull [_Cull]
-            ZWrite Off
+            ZWrite [_ZWrite]
             Blend SrcAlpha OneMinusSrcAlpha
             HLSLPROGRAM
             #pragma vertex Vert
@@ -35,6 +36,7 @@ Shader "Puffle Wild/Effect"
             float4 _LightFrom;
             float _Cull;
             float _Lit;
+            float _ZWrite;
             CBUFFER_END
             struct Attributes { float4 position : POSITION; float3 normal : NORMAL; float2 uv : TEXCOORD0; UNITY_VERTEX_INPUT_INSTANCE_ID };
             struct Varyings { float4 position : SV_POSITION; float2 uv : TEXCOORD0; float3 normal : TEXCOORD1; UNITY_VERTEX_INPUT_INSTANCE_ID UNITY_VERTEX_OUTPUT_STEREO };
