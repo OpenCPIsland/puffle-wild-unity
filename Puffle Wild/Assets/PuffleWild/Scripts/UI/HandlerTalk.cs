@@ -27,11 +27,25 @@ namespace PuffleWild
         }
 
         [Serializable]
+        class Place
+        {
+            public RectTransform piece;
+            public Vector2 position;
+            public Vector2 size;
+            [NonSerialized] public Vector2 homePosition;
+            [NonSerialized] public Vector2 homeSize;
+        }
+
+        [Serializable]
         class Pose
         {
             public HandlerPose pose;
             public GameObject root;
             public Part[] parts;
+            [Header("Own speech bubble layout")]
+            public Place[] places;
+            public float textSize;
+            public float width;
         }
 
         [SerializeField] RectTransform mover;
@@ -42,10 +56,14 @@ namespace PuffleWild
         [SerializeField] Button closeButton;
         [SerializeField] CanvasGroup closeLook;
         [SerializeField] Button tapCatcher;
+        [SerializeField] Button silenceBox;
+        [SerializeField] GameObject silenceTick;
 
         RectTransform area;
         float closeHeight;
+        float textSize;
         bool ready;
+        Action<bool> silence;
 
         public bool IsOpen { get; private set; }
         public bool IsShowing => gameObject.activeSelf;
@@ -57,13 +75,30 @@ namespace PuffleWild
             ready = true;
             area = (RectTransform)transform;
             closeHeight = ((RectTransform)closeButton.transform).anchoredPosition.y;
+            textSize = words.fontSize;
             foreach (Pose p in poses)
+            {
                 foreach (Part t in p.parts) t.home = t.piece.anchoredPosition;
+                foreach (Place t in p.places)
+                {
+                    t.homePosition = t.piece.anchoredPosition;
+                    t.homeSize = t.piece.sizeDelta;
+                }
+            }
             closeButton.onClick.AddListener(Close);
             tapCatcher.onClick.AddListener(Close);
+            if (silenceBox != null) silenceBox.onClick.AddListener(ToggleSilence);
         }
 
-        public void Open(HandlerPose pose, string text, bool needsTap)
+        void ToggleSilence()
+        {
+            if (!IsOpen) return;
+            silenceTick.SetActive(!silenceTick.activeSelf);
+            silence?.Invoke(silenceTick.activeSelf);
+            if (WaitsForTap) tapCatcher.Select();
+        }
+
+        public void Open(HandlerPose pose, string text, bool needsTap, Action<bool> onSilence = null)
         {
             Prepare();
             gameObject.SetActive(true);
@@ -71,11 +106,13 @@ namespace PuffleWild
             IsOpen = true;
             mover.anchoredPosition = Vector2.zero;
             words.text = text.Trim();
-            words.ForceMeshUpdate();
-            float cut = BubbleHeight * 0.06f * Mathf.Max(0, BubbleLines + 1 - words.textInfo.lineCount);
-            bubble.sizeDelta = new Vector2(bubble.sizeDelta.x, BubbleHeight - cut);
-            RectTransform x = (RectTransform)closeButton.transform;
-            x.anchoredPosition = new Vector2(x.anchoredPosition.x, closeHeight - cut * 0.5f);
+            silence = onSilence;
+            if (silenceBox != null)
+            {
+                silenceBox.gameObject.SetActive(onSilence != null);
+                silenceTick.SetActive(false);
+            }
+            Arrange(Array.Find(poses, p => p.pose == pose));
             closeButton.gameObject.SetActive(false);
             tapCatcher.gameObject.SetActive(needsTap);
             if (needsTap) tapCatcher.Select();
@@ -87,6 +124,33 @@ namespace PuffleWild
             }
             StartCoroutine(ShowSpeech());
             Sounds.Play(Sound.HandlerUp);
+        }
+
+        void Arrange(Pose pose)
+        {
+            foreach (Pose p in poses)
+                foreach (Place t in p.places)
+                {
+                    t.piece.anchoredPosition = t.homePosition;
+                    t.piece.sizeDelta = t.homeSize;
+                }
+            bool own = pose != null && pose.places.Length > 0;
+            words.fontSize = own ? pose.textSize : textSize;
+            mover.localScale = Vector3.one * (own ? Mathf.Min(1f, area.rect.width / pose.width) : 1f);
+            if (own)
+            {
+                foreach (Place t in pose.places)
+                {
+                    t.piece.anchoredPosition = t.position;
+                    t.piece.sizeDelta = t.size;
+                }
+                return;
+            }
+            words.ForceMeshUpdate();
+            float cut = BubbleHeight * 0.06f * Mathf.Max(0, BubbleLines + 1 - words.textInfo.lineCount);
+            bubble.sizeDelta = new Vector2(bubble.sizeDelta.x, BubbleHeight - cut);
+            RectTransform x = (RectTransform)closeButton.transform;
+            x.anchoredPosition = new Vector2(x.anchoredPosition.x, closeHeight - cut * 0.5f);
         }
 
         public void Close()

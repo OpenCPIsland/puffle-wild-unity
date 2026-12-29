@@ -117,7 +117,7 @@ MonoBehaviour:
   win:
     segments:
     - clip: {fileID: 7400000, guid: cfa7d23816b5935bf156b923877c138f, type: 2}
-      loop: 0
+      loop: 1
       hideAt: -1
       props: []
   lose:

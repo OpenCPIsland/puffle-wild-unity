@@ -1,7 +1,6 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -12,8 +11,19 @@ namespace PuffleWild
     {
         const float Unit = 0.01f;
         const float ViewSize = 3.84f;
-        const float WalkSpeed = 3.84f;
-        public const int GateStars = 70;
+        const float WalkSpeed = 2.048f;
+        const int JumpLevels = 2;
+        const float JumpPan = 0.4f;
+        const float WordsWidth = 7.68f;
+        const float WordsPop = 0.45f;
+        const float WordsSmall = 0.2f;
+        const float WordsAbove = 1.6f;
+        const float WordsShine = 0.41f;
+        const float WordsHold = 1.12f;
+        const float WordsLeave = 1.65f;
+        const float WordsRise = 1.68f;
+        const float ShineSize = 3f;
+        const int WordsOrder = 39;
 
         [SerializeField] GameDatabase database;
         [SerializeField] Camera view;
@@ -21,8 +31,8 @@ namespace PuffleWild
         [SerializeField] MapNodeView nodePrefab;
         [SerializeField] MapWalker penguin;
         [SerializeField] InputActionAsset actions;
-        [SerializeField] TMP_Text zoneName;
-        [SerializeField] TextTable texts;
+        [SerializeField] Sprite congratulations;
+        [SerializeField] GameObject textSparkle;
 
         readonly List<MapNodeView> nodes = new List<MapNodeView>();
         readonly List<KeyValuePair<MapSound, AudioSource>> around = new List<KeyValuePair<MapSound, AudioSource>>();
@@ -45,6 +55,7 @@ namespace PuffleWild
         public event Action<LevelData> LevelChosen;
         public event Action<int> ZoneChosen;
         public event Action GateClosed;
+        public event Action<int> GateReady;
 
         void Awake()
         {
@@ -80,7 +91,7 @@ namespace PuffleWild
                 GameObject g = new GameObject(p.sprite.name);
                 g.transform.SetParent(root, false);
                 Vector2 middle = p.position + p.size * 0.5f;
-                g.transform.position = WorldOf(middle, p.inFront ? -2f : 5f);
+                g.transform.position = WorldOf(middle, p.inFront ? -8f : 5f);
                 SpriteRenderer r = g.AddComponent<SpriteRenderer>();
                 r.sprite = p.sprite;
                 r.sortingOrder = p.inFront ? 20 : -20;
@@ -122,7 +133,6 @@ namespace PuffleWild
             for (int i = 0; i < data.nodes.Length; i++)
                 if (data.nodes[i].level != null && (data.nodes[i].level.Key == last && Unlocked(i) || current == 0 && data.nodes[i].level.number == 1 && !data.nodes[i].level.bonus)) current = i;
             Place();
-            zoneName.text = texts.Get(data.nameKey).Trim();
         }
 
         void Place()
@@ -159,13 +169,50 @@ namespace PuffleWild
         bool Unlocked(int i)
         {
             MapNodeData n = map.nodes[i];
-            return Reached(i) && (n.kind != MapNodeKind.Portal || ComesBack(n) || SaveData.TotalStars(database) >= GateStars);
+            return Reached(i) && (n.kind != MapNodeKind.Portal || ComesBack(n) || SaveData.ZoneOpen(n.leadsToZone));
+        }
+
+        bool CanOpen(int i)
+        {
+            return map.nodes[i].kind == MapNodeKind.Portal && Reached(i) && !Unlocked(i) && SaveData.StarsLeft(database) >= SaveData.ZonePrice;
+        }
+
+        public bool HasGateToOpen
+        {
+            get
+            {
+                for (int i = 0; i < nodes.Count; i++) if (CanOpen(i)) return true;
+                return false;
+            }
+        }
+
+        int GateTo(int zone) => Array.FindIndex(map.nodes, n => n.kind == MapNodeKind.Portal && n.leadsToZone == zone);
+
+        public IEnumerator LookAtGate()
+        {
+            int gate = Array.FindIndex(map.nodes, n => n.kind == MapNodeKind.Portal && !ComesBack(n));
+            if (gate < 0) yield break;
+            looking = true;
+            speed = Vector2.zero;
+            Vector3 to = nodes[gate].transform.position, eye = view.transform.position, end = Clamp(new Vector3(to.x, to.y, -30f));
+            yield return Tween.Run(JumpPan, k => view.transform.position = Vector3.Lerp(eye, end, Tween.EaseInOut(k)));
+        }
+
+        public void OpenGate(int zone)
+        {
+            nodes[GateTo(zone)].CelebrateUnlock(0f, () => true);
         }
 
         bool Refuse(int i)
         {
             if (Unlocked(i)) return false;
+            if (CanOpen(i))
+            {
+                GateReady?.Invoke(map.nodes[i].leadsToZone);
+                return true;
+            }
             Sounds.Play(Sound.LevelLocked);
+            nodes[i].Refuse();
             if (map.nodes[i].kind == MapNodeKind.Portal && Reached(i)) GateClosed?.Invoke();
             return true;
         }
@@ -258,7 +305,13 @@ namespace PuffleWild
             if (pointer.press.isPressed) return;
             pressed = false;
             if (dragging) return;
-            int best = -1;
+            int best = nodes.FindIndex(n => n.Covers(world));
+            if (best >= 0)
+            {
+                GoTo(best);
+                return;
+            }
+            foreach (MapNodeView n in nodes) if (n.TapPuffle(world)) return;
             float near = 0.5f;
             for (int i = 0; i < nodes.Count; i++)
             {
@@ -269,8 +322,6 @@ namespace PuffleWild
                     best = i;
                 }
             }
-            if (near > 0.35f)
-                foreach (MapNodeView n in nodes) if (n.TapPuffle(world)) return;
             if (best >= 0) GoTo(best);
         }
 
@@ -310,8 +361,8 @@ namespace PuffleWild
             if (walking || Refuse(node)) return;
             Sounds.Play(Sound.SelectLevel);
             List<int> route = Route(current, node);
-            if (route == null) return;
-            StartCoroutine(Walk(route, true));
+            if (route == null || route.Count > JumpLevels) StartCoroutine(Jump(node));
+            else StartCoroutine(Walk(route, true));
         }
 
         public void GoToLevel(LevelData level)
@@ -324,14 +375,66 @@ namespace PuffleWild
                 }
         }
 
-        public void Celebrate(LevelData level, int newStars, bool first)
+        public void Celebrate(LevelData level, int newStars, bool first, Func<bool> ready)
         {
             int won = nodes.FindIndex(n => n.Level == level);
             if (won < 0) return;
-            if (newStars > 0) nodes[won].CelebrateStars(newStars);
+            if (newStars > 0) nodes[won].CelebrateStars(newStars, ready);
             if (!first) return;
             for (int i = 0; i < nodes.Count; i++)
-                if (Linked(won, i) && Unlocked(i) && !Completed(i) && !ReachedWithout(i, won)) nodes[i].CelebrateUnlock(MapNodeView.StarsTime(newStars));
+                if (Opens(won, i)) nodes[i].CelebrateUnlock(MapNodeView.StarsTime(newStars), ready);
+        }
+
+        public IEnumerator Congratulate()
+        {
+            float zoom = view.orthographicSize / ViewSize;
+            Transform t = new GameObject("Congratulations").transform;
+            t.SetParent(view.transform, false);
+            SpriteRenderer words = t.gameObject.AddComponent<SpriteRenderer>();
+            words.sprite = congratulations;
+            words.sortingOrder = WordsOrder;
+            float full = zoom * WordsWidth / congratulations.bounds.size.x;
+            Sounds.Play(Sound.Congratulations);
+            yield return Tween.Run(WordsPop, k =>
+            {
+                t.localScale = Vector3.one * full * Mathf.Lerp(WordsSmall, 1f, k);
+                t.localPosition = new Vector3(0f, WordsAbove * zoom * (1f - k), 8f);
+                words.color = new Color(1f, 1f, 1f, k);
+            });
+            yield return new WaitForSeconds(WordsShine);
+            Transform shine = Instantiate(textSparkle, view.transform).transform;
+            shine.localPosition = Vector3.forward * 6f;
+            shine.localScale = Vector3.one * ShineSize * zoom;
+            yield return new WaitForSeconds(WordsHold);
+            StartCoroutine(FloatAway(words, zoom));
+        }
+
+        IEnumerator FloatAway(SpriteRenderer words, float zoom)
+        {
+            yield return Tween.Run(WordsLeave, k =>
+            {
+                words.transform.localPosition = new Vector3(0f, WordsRise * zoom * k, 8f);
+                words.color = new Color(1f, 1f, 1f, 1f - k);
+            });
+            Destroy(words.gameObject);
+        }
+
+        public IEnumerator Snuggle(LevelData level)
+        {
+            return nodes.Find(n => n.Level == level).Snuggle(penguin);
+        }
+
+        public bool OpensBonus(LevelData level)
+        {
+            int won = nodes.FindIndex(n => n.Level == level);
+            for (int i = 0; won >= 0 && i < nodes.Count; i++)
+                if (nodes[i].Level != null && nodes[i].Level.bonus && Opens(won, i)) return true;
+            return false;
+        }
+
+        bool Opens(int won, int i)
+        {
+            return Linked(won, i) && Unlocked(i) && !Completed(i) && !ReachedWithout(i, won);
         }
 
         bool Linked(int a, int b)
@@ -376,15 +479,16 @@ namespace PuffleWild
             speed = Vector2.zero;
             List<Vector3> points = new List<Vector3> { penguin.transform.position };
             for (int i = 1; i < route.Count; i++) AddPath(route[i - 1], route[i], points);
-            float total = 0f;
+            float total = 0f, bent = Vector3.Distance(points[0], WorldOf(map.nodes[route[0]].position, -3f));
             for (int i = 1; i < points.Count; i++) total += Vector3.Distance(points[i - 1], points[i]);
+            for (int i = 1; i < route.Count; i++) bent += BendLength(route[i - 1], route[i]);
             if (total > 0.05f)
             {
                 penguin.StartWalking();
-                float gone = 0f;
+                float gone = 0f, pace = WalkSpeed * total / Mathf.Max(total, bent);
                 while (gone < total)
                 {
-                    gone += WalkSpeed * Time.deltaTime;
+                    gone += pace * Time.deltaTime;
                     Vector3 p = Along(points, gone);
                     penguin.StepTo(p);
                     Vector3 eye = Vector3.Lerp(view.transform.position, new Vector3(p.x, p.y, -30f), Time.deltaTime * 10f);
@@ -398,11 +502,24 @@ namespace PuffleWild
             if (choose) Choose();
         }
 
-        void AddPath(int from, int to, List<Vector3> points)
+        IEnumerator Jump(int node)
+        {
+            walking = true;
+            looking = false;
+            speed = Vector2.zero;
+            Vector3 to = WorldOf(map.nodes[node].position, -3f);
+            Vector3 eye = view.transform.position, end = Clamp(new Vector3(to.x, to.y, -30f));
+            penguin.JumpTo(to);
+            yield return Tween.Run(JumpPan, k => view.transform.position = Vector3.Lerp(eye, end, Tween.EaseInOut(k)));
+            current = node;
+            walking = false;
+            Choose();
+        }
+
+        List<Vector3> Bends(int from, int to)
         {
             MapNodeData a = map.nodes[from];
             int k = Array.IndexOf(a.links, to);
-            Vector3 start = WorldOf(a.position, -3f), end = WorldOf(map.nodes[to].position, -3f);
             List<Vector3> bends = new List<Vector3>();
             if (k >= 0 && k * 2 + 1 < a.path.Length)
             {
@@ -410,6 +527,27 @@ namespace PuffleWild
                 if (b1 != Vector2.zero) bends.Add(WorldOf(b1, -3f));
                 if (b2 != Vector2.zero) bends.Add(WorldOf(b2, -3f));
             }
+            return bends;
+        }
+
+        float BendLength(int from, int to)
+        {
+            float length = 0f;
+            Vector3 at = WorldOf(map.nodes[from].position, -3f);
+            List<Vector3> bends = Bends(from, to);
+            bends.Add(WorldOf(map.nodes[to].position, -3f));
+            foreach (Vector3 p in bends)
+            {
+                length += Vector3.Distance(at, p);
+                at = p;
+            }
+            return length;
+        }
+
+        void AddPath(int from, int to, List<Vector3> points)
+        {
+            Vector3 start = WorldOf(map.nodes[from].position, -3f), end = WorldOf(map.nodes[to].position, -3f);
+            List<Vector3> bends = Bends(from, to);
             const int steps = 14;
             for (int i = 1; i <= steps; i++)
             {
@@ -431,6 +569,14 @@ namespace PuffleWild
                 distance -= d;
             }
             return points[points.Count - 1];
+        }
+
+        public void ChooseFirstLevel()
+        {
+            LevelData level = map.nodes[current].level;
+            if (level == null || level.Key != "1-1" || Completed(current)) return;
+            Sounds.Play(Sound.SelectLevel);
+            Choose();
         }
 
         void Choose()

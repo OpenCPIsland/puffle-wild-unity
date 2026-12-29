@@ -58,6 +58,11 @@ namespace PuffleWild
             graph.Evaluate(0f);
         }
 
+        public void Refresh()
+        {
+            if (graph.IsValid()) graph.Evaluate(0f);
+        }
+
         public void Stop()
         {
             if (graph.IsValid()) graph.Destroy();

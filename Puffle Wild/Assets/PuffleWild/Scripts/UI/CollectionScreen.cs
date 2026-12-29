@@ -10,6 +10,8 @@ namespace PuffleWild
     {
         const float SlideTime = 0.25f;
         const float Gap = 5f;
+        const float PortraitScale = 1.296f;
+        const float PortraitBottom = -253f;
 
         [SerializeField] GameDatabase database;
         [SerializeField] PuffleFace cardPrefab;
@@ -37,6 +39,7 @@ namespace PuffleWild
         public override void Show()
         {
             base.Show();
+            SaveData.NewPuffle = false;
             if (cards.Count == 0) Build();
             current = -1;
             ShowCards();
@@ -77,7 +80,7 @@ namespace PuffleWild
             bool opening = current < 0;
             current = index;
             ShowCards();
-            portrait.sprite = p.portrait;
+            ShowPortrait(p.selectedIcon);
             nameText.text = texts.Get(p.nameKey).Trim();
             chargeText.text = texts.Get(p.chargeKey).Trim();
             powerText.text = texts.Get(p.powerKey).Trim().Replace("\n\n", "\n");
@@ -92,6 +95,14 @@ namespace PuffleWild
             MoveTo(detail, half + detail.rect.width * 0.5f);
             StartCoroutine(Slide(detail, detailX));
             StartCoroutine(Slide(board, detailX - (detail.rect.width + board.rect.width) * 0.5f - Gap));
+        }
+
+        void ShowPortrait(Sprite picture)
+        {
+            RectTransform place = portrait.rectTransform;
+            portrait.sprite = picture;
+            place.sizeDelta = picture.rect.size * PortraitScale;
+            place.anchoredPosition = new Vector2(place.anchoredPosition.x, PortraitBottom + place.sizeDelta.y * 0.5f);
         }
 
         void CloseDetail()

@@ -7,10 +7,12 @@ namespace PuffleWild
     {
         [SerializeField] GameFlow flow;
         [SerializeField] Button button;
+        [SerializeField] bool help;
 
         void Awake()
         {
-            button.onClick.AddListener(flow.PauseLevel);
+            if (help) button.onClick.AddListener(flow.OpenHelpMenu);
+            else button.onClick.AddListener(flow.PauseLevel);
         }
     }
 }

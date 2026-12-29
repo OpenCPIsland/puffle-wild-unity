@@ -5,6 +5,7 @@ namespace PuffleWild
     public static class SaveData
     {
         const string Prefix = "PuffleWild.Progress.";
+        public const int ZonePrice = 70;
 
         public static bool SoundOn
         {
@@ -16,6 +17,36 @@ namespace PuffleWild
         {
             get => PlayerPrefs.GetInt(Prefix + "Music", 1) == 1;
             set => Set("Music", value ? 1 : 0);
+        }
+
+        public static bool SeenWelcome
+        {
+            get => PlayerPrefs.GetInt(Prefix + "SeenWelcome", 0) == 1;
+            set => Set("SeenWelcome", value ? 1 : 0);
+        }
+
+        public static bool SeenLessonsDone
+        {
+            get => PlayerPrefs.GetInt(Prefix + "SeenLessonsDone", 0) == 1;
+            set => Set("SeenLessonsDone", value ? 1 : 0);
+        }
+
+        public static bool SeenGateReady
+        {
+            get => PlayerPrefs.GetInt(Prefix + "SeenGateReady", 0) == 1;
+            set => Set("SeenGateReady", value ? 1 : 0);
+        }
+
+        public static bool NewPuffle
+        {
+            get => PlayerPrefs.GetInt(Prefix + "NewPuffle", 0) == 1;
+            set => Set("NewPuffle", value ? 1 : 0);
+        }
+
+        public static bool GoalMessageOff
+        {
+            get => PlayerPrefs.GetInt(Prefix + "HideGoalMessage", 0) == 1;
+            set => Set("HideGoalMessage", value ? 1 : 0);
         }
 
         public static int Language
@@ -83,6 +114,23 @@ namespace PuffleWild
             return n;
         }
 
+        public static bool ZoneOpen(int zone)
+        {
+            return zone <= 1 || PlayerPrefs.GetInt(Prefix + "ZoneOpen." + zone, 0) == 1 || LastLevel(zone) != "";
+        }
+
+        public static void OpenZone(int zone)
+        {
+            Set("ZoneOpen." + zone, 1);
+        }
+
+        public static int StarsLeft(GameDatabase database)
+        {
+            int n = TotalStars(database);
+            foreach (MapData m in database.maps) if (m.zone > 1 && ZoneOpen(m.zone)) n -= ZonePrice;
+            return Mathf.Max(0, n);
+        }
+
         public static void ResetProgress(GameDatabase database)
         {
             foreach (LevelData l in database.levels)
@@ -90,9 +138,18 @@ namespace PuffleWild
                 PlayerPrefs.DeleteKey(Prefix + "Stars." + l.Key);
                 PlayerPrefs.DeleteKey(Prefix + "Score." + l.Key);
             }
-            foreach (MapData m in database.maps) PlayerPrefs.DeleteKey(Prefix + "Level." + m.zone);
+            foreach (MapData m in database.maps)
+            {
+                PlayerPrefs.DeleteKey(Prefix + "Level." + m.zone);
+                PlayerPrefs.DeleteKey(Prefix + "ZoneOpen." + m.zone);
+            }
             for (int i = 0; i < 3; i++) PlayerPrefs.DeleteKey(Prefix + "Slot." + i);
             PlayerPrefs.DeleteKey(Prefix + "Zone");
+            PlayerPrefs.DeleteKey(Prefix + "SeenWelcome");
+            PlayerPrefs.DeleteKey(Prefix + "SeenLessonsDone");
+            PlayerPrefs.DeleteKey(Prefix + "SeenGateReady");
+            PlayerPrefs.DeleteKey(Prefix + "NewPuffle");
+            PlayerPrefs.DeleteKey(Prefix + "HideGoalMessage");
             PlayerPrefs.Save();
         }
 

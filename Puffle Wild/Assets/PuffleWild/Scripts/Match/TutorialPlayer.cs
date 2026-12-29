@@ -10,22 +10,23 @@ namespace PuffleWild
         [SerializeField] TextTable texts;
 
         bool running;
+        bool talking;
         bool locked;
 
-        public bool HoldsClock => running && hud.MessageShown;
+        public bool HoldsClock => talking && hud.MessageShown;
         public bool AllowsPower => !running || !game.Board.HasForcedMove;
 
         public void Begin(LevelScript script)
         {
             Stop();
-            running = true;
+            running = talking = true;
             StartCoroutine(Play(script));
         }
 
         public void Stop()
         {
             StopAllCoroutines();
-            running = false;
+            running = talking = false;
             locked = false;
             game.Board.Locked = false;
             game.Board.ClearForcedMove();
@@ -61,6 +62,10 @@ namespace PuffleWild
                     case TutorialAction.ShowMessage:
                         hud.ShowText(texts.Get(s.textKey), s.pose, false);
                         break;
+                    case TutorialAction.ShowMessageAndWait:
+                        hud.ShowText(texts.Get(s.textKey), s.pose, true);
+                        while (hud.MessageShown) yield return null;
+                        break;
                     case TutorialAction.CloseMessage:
                         hud.CloseMessage();
                         break;
@@ -95,6 +100,7 @@ namespace PuffleWild
             running = false;
             while (!board.IsIdle) yield return null;
             while (hud.MessageShown && board.IsIdle) yield return null;
+            talking = false;
             hud.CloseMessage();
         }
     }

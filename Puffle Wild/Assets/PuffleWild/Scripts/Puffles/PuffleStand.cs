@@ -15,10 +15,11 @@ namespace PuffleWild
             public GameObject bar;
             [NonSerialized] public Puffle puffle;
             [NonSerialized] public bool hidden;
+            [NonSerialized] public bool full;
+            [NonSerialized] public GameObject sparkle;
         }
 
         const float FlightTime = 0.8f;
-        const float SparkleDelay = 0.5f;
 
         [SerializeField] GameDatabase database;
         [SerializeField] Slot[] slots = new Slot[3];
@@ -46,7 +47,7 @@ namespace PuffleWild
                 g.transform.localScale = Vector3.one * (puffleScale / s.feet.lossyScale.x);
                 s.puffle = g.GetComponent<Puffle>();
                 s.puffle.Fed += () => ShowCharge(s);
-                s.puffle.BecameCharged += p => StartCoroutine(Sparkle(s));
+                s.puffle.BecameCharged += p => s.full = true;
                 BerryData berry = database.Berry(data.eats);
                 s.fillColor.color = berry.barColor;
             }
@@ -69,15 +70,28 @@ namespace PuffleWild
         void ShowCharge(Slot s)
         {
             float k = s.puffle == null ? 0f : s.puffle.Charge;
+            if (k < 1f) s.full = false;
             s.fill.localScale = new Vector3(k, 1f, 1f);
             Ate?.Invoke();
         }
 
-        IEnumerator Sparkle(Slot s)
+        void Update()
         {
-            yield return new WaitForSeconds(SparkleDelay);
-            if (database.chargeSparkle != null)
-                Instantiate(database.chargeSparkle, s.bar.transform.position + Vector3.back * 9f, Quaternion.identity, effectRoot);
+            foreach (Slot s in slots)
+            {
+                bool on = s.full && s.puffle != null && !s.hidden && !s.puffle.Busy;
+                if (on == (s.sparkle != null)) continue;
+                if (on) Sparkle(s);
+                else Destroy(s.sparkle);
+            }
+        }
+
+        void Sparkle(Slot s)
+        {
+            if (database.chargeSparkle == null) return;
+            s.sparkle = Instantiate(database.chargeSparkle, s.bar.transform.position + Vector3.back * 9f, Quaternion.identity, effectRoot);
+            ClipPlayer player = s.sparkle.GetComponent<ClipPlayer>();
+            player.Play(player.Current, true);
         }
 
         public void ShowPowerText(int slot)
@@ -151,6 +165,7 @@ namespace PuffleWild
                 if (s.puffle != null) Destroy(s.puffle.gameObject);
                 s.puffle = null;
                 s.hidden = false;
+                s.full = false;
                 s.fill.localScale = new Vector3(0f, 1f, 1f);
             }
             foreach (Transform t in effectRoot) Destroy(t.gameObject);

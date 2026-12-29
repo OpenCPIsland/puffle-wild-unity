@@ -563,6 +563,7 @@ GameObject:
   - component: {fileID: 2291354122630624635}
   - component: {fileID: 450186758845246613}
   - component: {fileID: 155006583734807267}
+  - component: {fileID: 3356064425258417221}
   m_Layer: 0
   m_Name: Bonus Node Glow
   m_TagString: Untagged
@@ -621,8 +622,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playOnStart: {fileID: 7400000, guid: 66805f2539c3323cd602292e6c5516b7, type: 2}
-  loop: 1
+  loop: 0
   speed: 1
+--- !u!114 &3356064425258417221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3822945605975012187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73bdf85c561f59b5b64d7e165b72582e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 155006583734807267}
+  seconds: 0
 --- !u!1 &3950575837295843435
 GameObject:
   m_ObjectHideFlags: 0

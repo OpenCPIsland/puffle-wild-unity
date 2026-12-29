@@ -29,7 +29,9 @@ namespace PuffleWild
         Tile swapB;
         bool swapHorizontal;
         Vector2Int[] forced;
+        Vector2Int[] hint;
         readonly List<Berry> queuedBlasts = new List<Berry>();
+        readonly List<Berry> hinted = new List<Berry>();
 
         public int Width { get; private set; }
         public int Height { get; private set; }
@@ -93,6 +95,8 @@ namespace PuffleWild
             idleTime = 0f;
             forced = null;
             queuedBlasts.Clear();
+            hinted.Clear();
+            hint = null;
             Locked = false;
             tiles = new Tile[0];
             foreach (Transform t in berryRoot) Destroy(t.gameObject);
@@ -174,12 +178,14 @@ namespace PuffleWild
 
         public void ForceMove(Vector2Int from, Vector2Int to)
         {
+            StopHint();
             forced = new[] { from, to };
             idleTime = HintDelay - 1f;
         }
 
         public void ClearForcedMove()
         {
+            StopHint();
             forced = null;
         }
 
@@ -212,6 +218,7 @@ namespace PuffleWild
                 working--;
                 yield break;
             }
+            StopHint();
             forced = null;
             cascade = 0;
             swapA = a;
@@ -345,17 +352,14 @@ namespace PuffleWild
                 {
                     case BerryPower.Row:
                         foreach (Tile o in tiles) if (o.Y == t.Y) open.Enqueue(o);
-                        ShowLine(t, true);
                         Sounds.Play(Sound.LineBlast);
                         break;
                     case BerryPower.Column:
                         foreach (Tile o in tiles) if (o.X == t.X) open.Enqueue(o);
-                        ShowLine(t, false);
                         Sounds.Play(Sound.LineBlast);
                         break;
                     case BerryPower.Area:
                         foreach (Tile o in Diamond(t, 2)) open.Enqueue(o);
-                        Effect(database.zapEffect, t.Position + Vector3.back * 2f);
                         Sounds.Play(Sound.ZapBlast);
                         break;
                     case BerryPower.ColorBomb:
@@ -366,17 +370,6 @@ namespace PuffleWild
             }
             RemoveGroup(all, 1f);
             yield return new WaitForSeconds(0.4f);
-        }
-
-        void ShowLine(Tile t, bool row)
-        {
-            if (database.lineEffect == null) return;
-            GameObject g = Effect(database.lineEffect, t.Position + Vector3.back * 2f);
-            LineBeam beam = g.GetComponent<LineBeam>();
-            if (beam == null) return;
-            Vector3 a = row ? PositionOf(0, t.Y) : PositionOf(t.X, 0);
-            Vector3 b = row ? PositionOf(Width - 1, t.Y) : PositionOf(t.X, Height - 1);
-            beam.Play(t.Position, a, b);
         }
 
         GameObject Effect(GameObject prefab, Vector3 position)
@@ -783,6 +776,7 @@ namespace PuffleWild
 
         public void BeginPower()
         {
+            hint = null;
             working++;
         }
 
@@ -818,7 +812,7 @@ namespace PuffleWild
             if (!IsIdle || Locked || Time.timeScale == 0f) return;
             idleTime += Time.deltaTime;
             if (idleTime < HintDelay) return;
-            idleTime = forced != null ? HintDelay - 1f : 0f;
+            idleTime = 0f;
             ShowHint();
         }
 
@@ -829,19 +823,25 @@ namespace PuffleWild
             {
                 List<Vector2Int[]> moves = MatchFinder.PossibleMoves(tiles, Width, Height);
                 if (moves.Count == 0) return;
-                move = moves[UnityEngine.Random.Range(0, moves.Count)];
-                Sounds.Play(Sound.Hint);
+                if (hint == null) hint = moves[UnityEngine.Random.Range(0, moves.Count)];
+                move = hint;
             }
+            else if (hinted.Count > 0) return;
             Tile a = TileAt(move[0].x, move[0].y), b = TileAt(move[1].x, move[1].y);
-            Sparkle(a);
-            Sparkle(b);
+            if (!MatchFinder.CanSwap(a, b)) return;
+            Sounds.Play(Sound.Hint);
+            foreach (Tile t in MatchFinder.MatchedBy(tiles, Width, Height, a, b, forced != null))
+            {
+                t.Berry.Hop(forced != null);
+                if (forced != null) hinted.Add(t.Berry);
+            }
         }
 
-        void Sparkle(Tile t)
+        void StopHint()
         {
-            if (t == null || t.Berry == null) return;
-            t.Berry.Hop();
-            Effect(database.hintEffect, t.Position + Vector3.back);
+            foreach (Berry b in hinted) if (b != null) b.StopHop();
+            hinted.Clear();
+            hint = null;
         }
     }
 }

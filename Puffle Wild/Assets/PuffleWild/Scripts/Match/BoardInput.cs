@@ -56,7 +56,7 @@ namespace PuffleWild
         {
             if (pause.WasPressedThisFrame())
             {
-                game.TogglePause();
+                if (!game.Paused && !game.JustToggled) game.TogglePause();
                 return;
             }
             if (!game.AcceptsInput)

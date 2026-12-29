@@ -55,6 +55,16 @@ namespace PuffleWild
 
         void Idle()
         {
+            if (OnTheWay > 0)
+            {
+                GoEat();
+                return;
+            }
+            if (IsCharged)
+            {
+                GetCharged();
+                return;
+            }
             state = State.Idle;
             float roll = UnityEngine.Random.value;
             PuffleSequence next = roll < 0.85f ? data.idle : roll < 0.95f ? data.blink : data.lookAround;
@@ -172,6 +182,12 @@ namespace PuffleWild
             if (data.tapSounds.Length > 0) Sounds.Play(data.tapSounds[UnityEngine.Random.Range(0, data.tapSounds.Length)]);
             Sounds.Play(Sound.PuffleHop);
             Run(data.tap);
+        }
+
+        public void Snuggle()
+        {
+            state = State.Tapped;
+            Run(data.snuggle);
         }
 
         void GoEat()

@@ -9,7 +9,9 @@ namespace PuffleWild
     public class GameFlow : MonoBehaviour
     {
         const float MatchView = 5.4375f;
-        const string FirstBonusOpener = "1-9";
+        const string LastLesson = "1-5";
+        const float AnnounceWait = 1f;
+        const float CongratulateWait = 0.65f;
 
         [SerializeField] GameDatabase database;
         [SerializeField] Camera view;
@@ -21,6 +23,7 @@ namespace PuffleWild
         [SerializeField] PuffleSelectScreen puffleSelect;
         [SerializeField] ResultScreen result;
         [SerializeField] PauseScreen pause;
+        [SerializeField] HelpMenuScreen helpMenu;
         [SerializeField] CollectionScreen collection;
         [SerializeField] SettingsScreen settings;
         [SerializeField] HelpScreen help;
@@ -32,47 +35,61 @@ namespace PuffleWild
         LevelData chosenLevel;
         readonly int[] chosen = new int[3];
         InputAction back;
+        InputAction pauseKey;
+        Coroutine announcing;
         bool busy;
+        bool meeting;
+        bool helping;
         bool unlocked;
-        bool bonusOpened;
-        PuffleData wonPuffle;
+        bool lessonsDone;
+        PuffleData foundPuffle;
         int newStars;
 
         public int[] ChosenPuffles => chosen;
+        public int Zone => map.Zone;
 
         void Awake()
         {
             if (Application.platform != RuntimePlatform.WebGLPlayer) Application.targetFrameRate = 60;
             back = actions.FindAction("Menu/Back", true);
+            pauseKey = actions.FindAction("Match/Pause", true);
             actions.FindActionMap("Menu").Enable();
             LoadChosen();
             map.LevelChosen += OpenLevelStart;
             map.ZoneChosen += OpenZone;
             map.GateClosed += ShowGateMessage;
+            map.GateReady += ShowGatePrompt;
             match.Ended += ShowResult;
             match.PauseChanged += PauseChanged;
         }
 
         void LoadChosen()
         {
-            chosen[0] = SaveData.Slot(0, 0);
-            chosen[1] = SaveData.Slot(1, 5);
-            chosen[2] = SaveData.Slot(2, 2);
-            for (int i = 0; i < chosen.Length; i++) if (!SaveData.HasPuffle(database, chosen[i])) chosen[i] = -1;
+            for (int i = 0; i < chosen.Length; i++)
+            {
+                int saved = SaveData.Slot(i, -1);
+                chosen[i] = database.Puffle(saved) != null && SaveData.HasPuffle(database, saved) ? saved : -1;
+            }
+        }
+
+        void ClearChosen()
+        {
+            for (int i = 0; i < chosen.Length; i++) chosen[i] = -1;
         }
 
         void Start()
         {
             match.Leave();
             map.gameObject.SetActive(false);
-            foreach (GameScreen s in new GameScreen[] { mapScreen, levelStart, puffleSelect, result, pause, collection, settings, help, reset }) s.gameObject.SetActive(false);
+            foreach (GameScreen s in new GameScreen[] { mapScreen, levelStart, puffleSelect, result, pause, helpMenu, collection, settings, help, reset }) s.gameObject.SetActive(false);
             fade.gameObject.SetActive(false);
             home.Show();
         }
 
         void Update()
         {
-            if (busy || match.IsPlaying && !match.Paused || !back.WasPressedThisFrame()) return;
+            if (busy || match.JustToggled || match.IsPlaying && !match.Paused) return;
+            if (!back.WasPressedThisFrame() && !(match.Paused && pauseKey.WasPressedThisFrame())) return;
             GameScreen top = Top();
             if (top != null)
             {
@@ -83,7 +100,7 @@ namespace PuffleWild
 
         GameScreen Top()
         {
-            foreach (GameScreen s in new GameScreen[] { reset, help, settings, collection, puffleSelect, result, pause, levelStart, mapScreen })
+            foreach (GameScreen s in new GameScreen[] { reset, help, settings, collection, puffleSelect, result, pause, helpMenu, levelStart, mapScreen })
                 if (s.isActiveAndEnabled) return s;
             return null;
         }
@@ -147,12 +164,59 @@ namespace PuffleWild
             if (at != null) map.GoToLevel(at);
             mapScreen.Show();
             Sounds.Music(data.mapMusic);
+            if (announcing != null) StopCoroutine(announcing);
+            announcing = null;
+            if (SaveData.SeenWelcome)
+            {
+                if (!SaveData.SeenGateReady && map.HasGateToOpen) announcing = StartCoroutine(AnnounceGate(MapNodeView.StarsTime(newStars) + AnnounceWait));
+                return;
+            }
+            SaveData.SeenWelcome = true;
+            map.Interactive = false;
+            mapScreen.ShowWelcome();
+        }
+
+        public void StartFirstLevel()
+        {
+            map.ChooseFirstLevel();
         }
 
         void ShowGateMessage()
         {
             map.Interactive = false;
             mapScreen.ShowGateMessage();
+        }
+
+        void ShowGatePrompt(int zone)
+        {
+            map.Interactive = false;
+            mapScreen.ShowGatePrompt(zone);
+        }
+
+        IEnumerator AnnounceGate(float wait)
+        {
+            while (busy || meeting || mapScreen.Talking) yield return null;
+            map.Interactive = false;
+            yield return new WaitForSeconds(wait);
+            if (busy || Top() != mapScreen) yield break;
+            SaveData.SeenGateReady = true;
+            mapScreen.ShowGateReady();
+        }
+
+        public IEnumerator LookAtGate()
+        {
+            return map.LookAtGate();
+        }
+
+        public void OpenGate(int zone)
+        {
+            SaveData.OpenZone(zone);
+            map.OpenGate(zone);
+        }
+
+        public void OpenPreviousZone()
+        {
+            OpenZone(map.Zone - 1);
         }
 
         public void FreeMap()
@@ -234,6 +298,7 @@ namespace PuffleWild
 
         void ShowResult(MatchResult r)
         {
+            PuffleData found = null;
             if (r.won)
             {
                 int before = SaveData.Stars(r.level);
@@ -241,12 +306,17 @@ namespace PuffleWild
                 newStars = Mathf.Max(newStars, r.stars - before);
                 unlocked |= first;
                 SaveData.Record(r.level, r.stars, r.score);
-                if (first && r.level.givesPuffle >= 0) LoadChosen();
-                if (first && r.level.bonus) wonPuffle = database.Puffle(r.level.givesPuffle);
-                if (first && r.level.Key == FirstBonusOpener) bonusOpened = true;
+                if (first && r.level.bonus) found = database.Puffle(r.level.givesPuffle);
+                if (found != null)
+                {
+                    foundPuffle = found;
+                    SaveData.NewPuffle = true;
+                }
+                else if (r.level.celebrateEveryWin) foundPuffle = database.Puffle(r.level.givesPuffle);
+                if (r.level.Key == LastLesson && !SaveData.SeenLessonsDone) lessonsDone = true;
             }
             result.Show();
-            result.Open(r);
+            result.Open(r, found);
         }
 
         public void ReplayLevel()
@@ -260,21 +330,51 @@ namespace PuffleWild
             {
                 result.Hide();
                 ShowMap(chosenLevel.zone, chosenLevel);
-                map.Celebrate(chosenLevel, newStars, unlocked);
+                bool bonusOpened = unlocked && map.OpensBonus(chosenLevel);
+                if (foundPuffle || bonusOpened || lessonsDone) map.Interactive = false;
+                if (foundPuffle) StartCoroutine(ShowFound(foundPuffle, newStars));
+                else if (bonusOpened) mapScreen.ShowBonusHint();
+                else if (lessonsDone)
+                {
+                    SaveData.SeenLessonsDone = true;
+                    mapScreen.ShowLessonsDone();
+                }
+                bool talkFirst = lessonsDone;
+                map.Celebrate(chosenLevel, newStars, unlocked, () => !talkFirst || !mapScreen.Talking);
                 newStars = 0;
                 unlocked = false;
-                if (wonPuffle != null || bonusOpened) map.Interactive = false;
-                if (wonPuffle != null) mapScreen.ShowReward(wonPuffle);
-                else if (bonusOpened) mapScreen.ShowBonusHint();
-                wonPuffle = null;
-                bonusOpened = false;
+                foundPuffle = null;
+                lessonsDone = false;
             });
+        }
+
+        IEnumerator ShowFound(PuffleData puffle, int stars)
+        {
+            meeting = true;
+            while (busy) yield return null;
+            busy = true;
+            fade.color = Color.clear;
+            fade.gameObject.SetActive(true);
+            yield return new WaitForSeconds(MapNodeView.StarsTime(stars) + CongratulateWait);
+            yield return map.Congratulate();
+            if (puffle.penguinSnuggle != null) yield return map.Snuggle(chosenLevel);
+            fade.gameObject.SetActive(false);
+            busy = false;
+            meeting = false;
+            mapScreen.ShowPuffleFound(chosenLevel.lastChallenge);
         }
 
         void PauseChanged(bool paused)
         {
-            if (paused) pause.Show();
-            else pause.Hide();
+            if (paused)
+            {
+                if (helping) helpMenu.Show();
+                else pause.Show();
+                return;
+            }
+            helping = false;
+            pause.Hide();
+            helpMenu.Hide();
         }
 
         public void ResumeLevel()
@@ -285,6 +385,13 @@ namespace PuffleWild
         public void PauseLevel()
         {
             match.TogglePause();
+        }
+
+        public void OpenHelpMenu()
+        {
+            if (match.Paused || !match.IsPlaying) return;
+            helping = true;
+            match.SetPaused(true);
         }
 
         public void QuitLevel()
@@ -303,9 +410,9 @@ namespace PuffleWild
             Overlay(settings, from);
         }
 
-        public void OpenHelp(GameScreen from)
+        public void OpenHelp(bool powers)
         {
-            help.Show();
+            help.Open(powers);
         }
 
         public void AskReset()
@@ -317,8 +424,9 @@ namespace PuffleWild
         {
             Go(() =>
             {
+                match.Leave();
                 SaveData.ResetProgress(database);
-                LoadChosen();
+                ClearChosen();
                 chosenLevel = null;
                 reset.Hide();
                 settings.Hide();
@@ -342,6 +450,7 @@ namespace PuffleWild
             if (screen == help || screen == reset)
             {
                 if (settings.isActiveAndEnabled) settings.Focus();
+                else if (helpMenu.isActiveAndEnabled) helpMenu.Focus();
                 return;
             }
             map.Interactive = true;

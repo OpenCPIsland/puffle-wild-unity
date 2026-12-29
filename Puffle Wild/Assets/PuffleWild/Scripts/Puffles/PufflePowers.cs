@@ -7,6 +7,7 @@ namespace PuffleWild
 {
     public class PufflePowers : MonoBehaviour
     {
+        const int ManyExtraPoints = 2000;
         const float GunTurnSpeed = 344f;
         const float PropTravelTime = 0.133f;
 
@@ -15,6 +16,7 @@ namespace PuffleWild
         [SerializeField] Camera view;
 
         public event Action<int, int> Bonus;
+        public event Action<int, Vector3> BonusPoints;
 
         public IEnumerator Use(Puffle puffle, bool timed)
         {
@@ -248,7 +250,8 @@ namespace PuffleWild
             puffle.transform.position = new Vector3(corner.x + d.counterSpot.x, corner.y + d.counterSpot.y, home.z - 8f);
             StartCoroutine(puffle.PlayPower(d.powerAction));
             yield return Until(began + (many ? 2.5f : 3.5f));
-            Bonus?.Invoke(timed ? 0 : many ? 10 : 5, timed ? many ? 20 : 15 : 0);
+            Bonus?.Invoke(timed ? 0 : many ? 10 : 5, timed ? many ? 20 : 10 : 0);
+            if (many) BonusPoints?.Invoke(ManyExtraPoints, home);
             yield return puffle.WaitForSequence();
             puffle.transform.position = home;
             yield return puffle.PlayPower(d.powerEnd);

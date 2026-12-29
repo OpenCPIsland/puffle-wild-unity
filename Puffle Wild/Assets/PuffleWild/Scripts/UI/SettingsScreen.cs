@@ -11,7 +11,12 @@ namespace PuffleWild
         [SerializeField] Button musicOff;
         [SerializeField] Button soundOn;
         [SerializeField] Button soundOff;
+        [SerializeField] Sprite yellow;
+        [SerializeField] Sprite yellowDown;
+        [SerializeField] Sprite cream;
+        [SerializeField] Sprite creamDown;
         [SerializeField] Button howToPlay;
+        [SerializeField] Button powerUps;
         [SerializeField] Button language;
         [SerializeField] Button resetProgress;
         [SerializeField] TMP_Text languageText;
@@ -24,7 +29,8 @@ namespace PuffleWild
             musicOff.onClick.AddListener(() => Set(false, SaveData.SoundOn));
             soundOn.onClick.AddListener(() => Set(SaveData.MusicOn, true));
             soundOff.onClick.AddListener(() => Set(SaveData.MusicOn, false));
-            howToPlay.onClick.AddListener(() => flow.OpenHelp(this));
+            howToPlay.onClick.AddListener(() => flow.OpenHelp(false));
+            powerUps.onClick.AddListener(() => flow.OpenHelp(true));
             language.onClick.AddListener(NextLanguage);
             resetProgress.onClick.AddListener(flow.AskReset);
         }
@@ -51,16 +57,24 @@ namespace PuffleWild
 
         void Refresh()
         {
-            Shade(musicOn, SaveData.MusicOn);
-            Shade(musicOff, !SaveData.MusicOn);
-            Shade(soundOn, SaveData.SoundOn);
-            Shade(soundOff, !SaveData.SoundOn);
+            Switch(musicOn, musicOff, SaveData.MusicOn);
+            Switch(soundOn, soundOff, SaveData.SoundOn);
             languageText.text = texts.languages[texts.Current];
         }
 
-        static void Shade(Button b, bool active)
+        void Switch(Button left, Button right, bool on)
         {
-            b.image.color = active ? Color.white : new Color(0.55f, 0.55f, 0.6f, 1f);
+            Paint(left, on, !on);
+            Paint(right, !on, !on);
+        }
+
+        void Paint(Button b, bool chosen, bool mirrored)
+        {
+            b.image.sprite = chosen ? yellow : cream;
+            SpriteState state = b.spriteState;
+            state.pressedSprite = chosen ? yellowDown : creamDown;
+            b.spriteState = state;
+            b.GetComponent<MirrorImage>().Mirrored = mirrored;
         }
 
         void NextLanguage()

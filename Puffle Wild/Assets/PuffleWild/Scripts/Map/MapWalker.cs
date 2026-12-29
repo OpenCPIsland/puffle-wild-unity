@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 namespace PuffleWild
@@ -15,9 +16,18 @@ namespace PuffleWild
 
         public bool OnWood { get; set; }
 
+        const int NameOrder = 24;
+        const int NameOrderWalking = 19;
+
+        Renderer label;
         bool walking;
         float nextStep;
         float facing;
+
+        void Awake()
+        {
+            label = GetComponentInChildren<TMP_Text>().GetComponent<Renderer>();
+        }
 
         void OnEnable()
         {
@@ -39,6 +49,7 @@ namespace PuffleWild
         public void StartWalking()
         {
             walking = true;
+            label.sortingOrder = NameOrderWalking;
             nextStep = 0f;
             player.Play(walk, true);
         }
@@ -50,9 +61,21 @@ namespace PuffleWild
             transform.position = p;
         }
 
+        public void JumpTo(Vector3 to)
+        {
+            Sounds.Play(Sound.PenguinJump);
+            Place(to);
+        }
+
+        public void Snuggle(AnimationClip clip)
+        {
+            player.Play(clip, false);
+        }
+
         public void StopWalking()
         {
             walking = false;
+            label.sortingOrder = NameOrder;
             facing = 0f;
             Idle();
         }

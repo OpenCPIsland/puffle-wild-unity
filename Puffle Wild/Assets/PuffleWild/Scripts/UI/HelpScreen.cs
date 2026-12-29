@@ -6,9 +6,11 @@ namespace PuffleWild
     public class HelpScreen : GameScreen
     {
         [SerializeField] GameObject[] pages;
+        [SerializeField] GameObject[] powerPages;
         [SerializeField] Button next;
         [SerializeField] Button previous;
 
+        GameObject[] shown;
         int page;
 
         protected override void Awake()
@@ -18,19 +20,21 @@ namespace PuffleWild
             previous.onClick.AddListener(() => Turn(-1));
         }
 
-        public override void Show()
+        public void Open(bool powers)
         {
-            base.Show();
+            foreach (GameObject g in shown ?? (powers ? pages : powerPages)) g.SetActive(false);
+            shown = powers ? powerPages : pages;
             page = 0;
+            Show();
             Turn(0);
         }
 
         void Turn(int by)
         {
-            page = Mathf.Clamp(page + by, 0, pages.Length - 1);
-            for (int i = 0; i < pages.Length; i++) pages[i].SetActive(i == page);
+            page = Mathf.Clamp(page + by, 0, shown.Length - 1);
+            for (int i = 0; i < shown.Length; i++) shown[i].SetActive(i == page);
             previous.gameObject.SetActive(page > 0);
-            next.gameObject.SetActive(page < pages.Length - 1);
+            next.gameObject.SetActive(page < shown.Length - 1);
         }
 
         public override void Back()

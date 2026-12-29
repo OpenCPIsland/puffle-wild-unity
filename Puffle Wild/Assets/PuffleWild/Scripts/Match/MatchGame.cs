@@ -38,11 +38,13 @@ namespace PuffleWild
         float seconds;
         int berriesThisMove;
         int movesWithChargedPuffle;
+        bool powerReminded;
         bool goalsShown;
         bool goalReached;
         bool over;
         bool paused;
         bool usingPower;
+        int toggledFrame;
         int warnedSecond;
 
         public LevelData Level => level;
@@ -50,6 +52,7 @@ namespace PuffleWild
         public bool GoalsShown => goalsShown;
         public bool IsPlaying => level != null && !over;
         public bool Paused => paused;
+        public bool JustToggled => toggledFrame == Time.frameCount;
         public int Score => score;
         public int Moves => moves;
         public int PowersUsed { get; private set; }
@@ -67,6 +70,7 @@ namespace PuffleWild
             board.Settled += BoardSettled;
             board.Shuffling += () => hud.Praise(-1);
             powers.Bonus += GiveBonus;
+            powers.BonusPoints += AddScore;
         }
 
         public void Begin(LevelData data, int[] puffles)
@@ -75,6 +79,7 @@ namespace PuffleWild
             level = data;
             chosen = puffles;
             score = stars = berriesThisMove = movesWithChargedPuffle = PowersUsed = 0;
+            powerReminded = false;
             collected.Clear();
             moves = data.moves;
             seconds = data.seconds;
@@ -96,8 +101,9 @@ namespace PuffleWild
         {
             if (level.script != null) tutorial.Begin(level.script);
             else tutorial.Stop();
-            yield return new WaitForSeconds(0.6f);
-            yield return hud.HighlightGoals();
+            yield return null;
+            while (!board.IsIdle) yield return null;
+            yield return hud.ShowBrief();
             goalsShown = true;
         }
 
@@ -129,13 +135,14 @@ namespace PuffleWild
         {
             if (paused == value) return;
             paused = value;
+            toggledFrame = Time.frameCount;
             Time.timeScale = value ? 0f : 1f;
             PauseChanged?.Invoke(value);
         }
 
         void Update()
         {
-            if (level == null || !level.HasTimer || over || paused || !goalsShown || tutorial.HoldsClock) return;
+            if (level == null || !level.HasTimer || over || paused || usingPower || !goalsShown || tutorial.HoldsClock) return;
             if (seconds <= 0f) return;
             seconds = Mathf.Max(0f, seconds - Time.deltaTime);
             int whole = Mathf.CeilToInt(seconds);
@@ -197,11 +204,11 @@ namespace PuffleWild
             if (!goalReached && GoalsMet(out _, out _, out _) && level.script == null)
             {
                 goalReached = true;
-                hud.ShowMessage("goal", true);
+                if (!SaveData.GoalMessageOff) hud.ShowMessage("goal", true);
             }
-            else if (movesWithChargedPuffle >= 3 && level.script == null)
+            else if (!powerReminded && movesWithChargedPuffle >= 3 && level.script == null)
             {
-                movesWithChargedPuffle = 0;
+                powerReminded = true;
                 hud.ShowMessage("charged", true);
             }
         }
@@ -267,6 +274,7 @@ namespace PuffleWild
             if (over) yield break;
             over = true;
             tutorial.Stop();
+            board.Locked = true;
             hud.ShowLogo();
             float shown = Time.time;
             while (!board.IsIdle) yield return null;

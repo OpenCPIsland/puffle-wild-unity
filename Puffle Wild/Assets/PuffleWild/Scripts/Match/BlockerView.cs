@@ -54,16 +54,12 @@ namespace PuffleWild
 
         void Update()
         {
-            if (!player.IsFinished) return;
-            AnimationClip next = ClipFor(shown);
-            if (next == null)
-            {
-                Destroy(gameObject);
-                return;
-            }
-            if (player.Current == next && player.Speed == 0f) return;
-            player.Play(next, false);
-            player.Speed = 0f;
+            if (player.IsFinished && ClipFor(shown) == null) Destroy(gameObject);
+        }
+
+        void LateUpdate()
+        {
+            if (player.IsFinished || player.Speed == 0f) player.Refresh();
         }
     }
 }

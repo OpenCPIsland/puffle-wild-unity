@@ -45,7 +45,7 @@ MonoBehaviour:
     from: {x: 0, y: 0}
     to: {x: 0, y: 0}
     highlight: []
-  - action: 5
+  - action: 14
     textKey: pw_tutorial.puffle_tip_1
     pose: 2
     amount: 0

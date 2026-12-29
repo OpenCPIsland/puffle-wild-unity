@@ -65,6 +65,8 @@ namespace PuffleWild
         public PuffleSequence win;
         public PuffleSequence lose;
         public PuffleSequence tap;
+        public PuffleSequence snuggle;
+        public AnimationClip penguinSnuggle;
 
         [Header("Sounds")]
         public AudioClip chargedSound;

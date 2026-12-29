@@ -162,6 +162,47 @@ namespace PuffleWild
             return n;
         }
 
+        public static List<Tile> MatchedBy(Tile[] tiles, int width, int height, Tile a, Tile b, bool all)
+        {
+            if (IsSpecialSwap(a, b)) return new List<Tile> { a, b };
+            Berry keep = a.Berry;
+            a.Berry = b.Berry;
+            b.Berry = keep;
+            List<Tile> found = RunsThrough(tiles, width, height, a, all);
+            Tile from = b;
+            if (found.Count == 0)
+            {
+                found = RunsThrough(tiles, width, height, b, all);
+                from = a;
+            }
+            b.Berry = a.Berry;
+            a.Berry = keep;
+            if (found.Count > 0) found[0] = from;
+            return found;
+        }
+
+        static List<Tile> RunsThrough(Tile[] tiles, int width, int height, Tile t, bool all)
+        {
+            List<Tile> found = new List<Tile>();
+            BerryColor c = t.Color;
+            if (c == BerryColor.None) return found;
+            for (int down = 0; down < 2; down++)
+            {
+                int dx = 1 - down, dy = down;
+                int before = Count(tiles, width, height, t, -dx, -dy, c), after = Count(tiles, width, height, t, dx, dy, c);
+                if (before + after < 2 || found.Count > 0 && !all) continue;
+                if (!all)
+                {
+                    before = Mathf.Min(before, 2);
+                    after = 2 - before;
+                }
+                if (found.Count == 0) found.Add(t);
+                for (int i = -before; i <= after; i++)
+                    if (i != 0) found.Add(tiles[(t.Y + dy * i) * width + t.X + dx * i]);
+            }
+            return found;
+        }
+
         public static List<Vector2Int[]> PossibleMoves(Tile[] tiles, int width, int height)
         {
             List<Vector2Int[]> moves = new List<Vector2Int[]>();

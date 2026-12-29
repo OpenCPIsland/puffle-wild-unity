@@ -7,12 +7,12 @@ namespace PuffleWild
     {
         WaitForGoals, WaitSeconds, WaitForBoard, WaitForPuffleToEat, WaitForPower,
         ShowMessage, CloseMessage, ForceMove, HidePuffles, ShowPuffle, SetPuffle,
-        LockBoard, UnlockBoard, ChargePuffle
+        LockBoard, UnlockBoard, ChargePuffle, ShowMessageAndWait
     }
 
     public enum HandlerPose
     {
-        Puffles, Rocks, BluePuffle, Pointing, Berries
+        Puffles, Rocks, BluePuffle, Pointing, Berries, Goal
     }
 
     [Serializable]

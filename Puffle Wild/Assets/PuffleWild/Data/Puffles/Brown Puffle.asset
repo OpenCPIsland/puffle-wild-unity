@@ -122,6 +122,6 @@ MonoBehaviour:
       loop: 1
       hideAt: -1
       props: []
-  chargedSound: {fileID: 8300000, guid: 0e04bbbac58f9354bb6a0342f1714fbc, type: 3}
-  chargedLoop: {fileID: 8300000, guid: 3c94eeaaff3e0b467a723ef36efa2563, type: 3}
-  powerSound: {fileID: 8300000, guid: 3f9c13e37df79a9c3daef34fb1cac1b5, type: 3}
+  chargedSound: {fileID: 8300000, guid: b4622bfd74b8b598ef7c0e820c10778a, type: 3}
+  chargedLoop: {fileID: 0}
+  powerSound: {fileID: 8300000, guid: 805d247473477f2fa04e631a603cbf79, type: 3}

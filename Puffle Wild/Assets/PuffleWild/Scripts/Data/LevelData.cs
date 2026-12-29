@@ -18,6 +18,10 @@ namespace PuffleWild
         public int number = 1;
         public bool bonus;
         public int givesPuffle = -1;
+        [Tooltip("Adds the Keep Earning message after the My Puffles one.")]
+        public bool lastChallenge;
+        [Tooltip("On: Congratulations and the messages play on every win. Off: only the first time.")]
+        public bool celebrateEveryWin;
 
         [Header("Limits (0 = not used)")]
         [Min(0)] public int moves = 20;

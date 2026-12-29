@@ -210,8 +210,16 @@ MonoBehaviour:
     clips:
     - {fileID: 8300000, guid: 8955eb84c6f81de5c17fc68f6ec74599, type: 3}
     - {fileID: 8300000, guid: 66a93cb943ade4b42f226cc03179530c, type: 3}
+  - sound: 44
+    volume: 1
+    clips:
+    - {fileID: 8300000, guid: 3e618414646fce8787a7c346f896d13e, type: 3}
     - {fileID: 8300000, guid: 8611b0c9bbb8c0ac75a432f5aaf718e9, type: 3}
     - {fileID: 8300000, guid: 92850c4fc224f0e0352ed26c8177d33b, type: 3}
+  - sound: 46
+    volume: 1
+    clips:
+    - {fileID: 8300000, guid: 7c1d5e0a94b34f6f8a2e6d3b915c40f8, type: 3}
   titleMusic: {fileID: 8300000, guid: 30de81dc28c2b7496308270dd1b1fe3d, type: 3}
   musicVolume: 0.5
   loudness: 2.5

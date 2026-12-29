@@ -9,6 +9,7 @@ namespace PuffleWild
     {
         [SerializeField] Sound sound = Sound.Button;
         [SerializeField] RectTransform face;
+        [SerializeField] bool still;
 
         float target = 1f;
         float now = 1f;
@@ -52,6 +53,11 @@ namespace PuffleWild
 
         void Update()
         {
+            if (still)
+            {
+                face.localScale = Vector3.one * (chosen ? 1.08f : 1f);
+                return;
+            }
             float goal = target * (chosen ? 1.08f : 1f);
             now = Mathf.MoveTowards(now, goal, Time.unscaledDeltaTime * 2f);
             face.localScale = new Vector3(now, now, 1f);

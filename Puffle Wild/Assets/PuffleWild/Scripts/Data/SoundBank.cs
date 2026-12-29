@@ -10,7 +10,8 @@ namespace PuffleWild
         BerryFall, ShuffleOut, ShuffleIn, Hint, FeedPuffle, PuffleEat, PuffleNotReady, MovesWarning,
         TimeWarning, StarEarned, Praise, LevelStart, LevelWin, LevelFail, PuffleCelebrate,
         Button, SmallButton, Back, WindowOpen, WindowClose, PickPuffle, DropPuffle, SelectLevel, LevelUnlocked,
-        LogoStinger, HandlerUp, HandlerDown, Footstep, PuffleHop, Congratulations, LevelLocked, PuffleWon, MapStar, GoalShown, WoodFootstep
+        LogoStinger, HandlerUp, HandlerDown, Footstep, PuffleHop, Congratulations, LevelLocked, PuffleWon, MapStar, GoalShown, WoodFootstep, PuffleSlot,
+        None, PenguinJump
     }
 
     [Serializable]

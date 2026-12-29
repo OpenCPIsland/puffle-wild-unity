@@ -13,9 +13,11 @@ namespace PuffleWild
         [SerializeField] AnimationClip blink;
 
         const float SpinSpeed = 8f * Mathf.Rad2Deg;
+        const float GlowDepth = 0.55f;
 
         GameObject glow;
         bool spinning;
+        bool hopping;
         float angle;
 
         public BerryColor Color { get; private set; }
@@ -40,7 +42,7 @@ namespace PuffleWild
             if (glowPrefab != null)
             {
                 glow = Instantiate(glowPrefab, transform);
-                glow.transform.localPosition = new Vector3(0f, 0f, 0.55f);
+                glow.transform.localPosition = new Vector3(0f, 0f, -GlowDepth);
             }
             spinning = power == BerryPower.Row || power == BerryPower.Column;
         }
@@ -50,9 +52,18 @@ namespace PuffleWild
             if (Color != BerryColor.Disco && !Removing) player.Play(land, false);
         }
 
-        public void Hop()
+        public void Hop(bool repeat = false)
         {
-            if (Color != BerryColor.Disco && !Removing) player.Play(hop, false);
+            if (Removing || hopping) return;
+            player.Play(hop, repeat);
+            hopping = repeat;
+        }
+
+        public void StopHop()
+        {
+            if (!hopping) return;
+            hopping = false;
+            player.Stop();
         }
 
         public IEnumerator Appear(float delay)
@@ -66,6 +77,7 @@ namespace PuffleWild
         public IEnumerator Disappear(bool destroy)
         {
             Removing = destroy;
+            if (destroy && Power == BerryPower.Area && glow != null) Destroy(glow);
             yield return Tween.Scale(transform, 1f, 1.25f, 0.15f);
             yield return Tween.Scale(transform, 1.25f, 0.01f, 0.25f);
             if (destroy) Destroy(gameObject);
@@ -74,7 +86,7 @@ namespace PuffleWild
         void Update()
         {
             if (!spinning || model == null) return;
-            angle = player.IsPlaying ? 0f : angle - SpinSpeed * Time.deltaTime;
+            angle = player.IsPlaying && player.Current == hop ? 0f : angle - SpinSpeed * Time.deltaTime;
             model.localRotation = Quaternion.Euler(Power == BerryPower.Row ? 0f : angle, Power == BerryPower.Row ? angle : 0f, 0f);
         }
     }

@@ -25,6 +25,8 @@ namespace PuffleWild
         const float GoalSpacing = 70f;
         const float GrowTime = 0.3f;
         const float ShrinkTime = 0.4f;
+        const float LimitIconSize = 1.6f;
+        const float LimitGlow = 4f;
         const float ScoreGlow = 1.35f;
         const float SnowGlow = 1.17f;
         const float BerryGlow = 2.025f;
@@ -43,6 +45,7 @@ namespace PuffleWild
         [SerializeField] Sprite starOff;
         [SerializeField] TMP_Text limitText;
         [SerializeField] Image limitIcon;
+        [SerializeField] RectTransform limitGlow;
         [SerializeField] Sprite movesIcon;
         [SerializeField] Sprite timeIcon;
         [SerializeField] Color limitColor = Color.white;
@@ -58,8 +61,6 @@ namespace PuffleWild
         [SerializeField] string chargedKey;
 
         LevelData level;
-        int shownScore;
-        int realScore;
         Coroutine praising;
 
         public bool MessageShown => talk.IsOpen;
@@ -68,12 +69,11 @@ namespace PuffleWild
         public void Setup(LevelData data)
         {
             level = data;
-            shownScore = realScore = 0;
-            scoreText.text = "0";
             praise.gameObject.SetActive(false);
             talk.Clear();
             goalGlow.gameObject.SetActive(false);
-            goalText.rectTransform.localScale = Vector3.one;
+            limitGlow.gameObject.SetActive(false);
+            goalText.rectTransform.localScale = limitText.rectTransform.localScale = limitIcon.rectTransform.localScale = Vector3.one;
             foreach (GoalItem g in goalItems) g.root.transform.localScale = Vector3.one;
             foreach (Transform t in floatRoot) Destroy(t.gameObject);
             bool counts = data.berryGoals.Length > 0;
@@ -101,13 +101,24 @@ namespace PuffleWild
                     g.amount.text = n.ToString();
                 }
             }
+            PlaceStars();
             ShowStars(0);
-            ratingFill.fillAmount = 0f;
+            ShowScore(0);
         }
 
         public void ShowScore(int score)
         {
-            realScore = score;
+            scoreText.text = score.ToString("N0");
+            ratingFill.fillAmount = Mathf.Clamp01(score / (float)Mathf.Max(1, level.star3));
+        }
+
+        void PlaceStars()
+        {
+            RectTransform bar = ratingFill.rectTransform;
+            float left = bar.anchoredPosition.x - bar.sizeDelta.x * 0.5f;
+            int[] scores = { level.star1, level.star2, level.star3 };
+            for (int i = 0; i < starImages.Length; i++)
+                starImages[i].rectTransform.anchoredPosition = new Vector2(left + bar.sizeDelta.x * scores[i] / Mathf.Max(1, level.star3), bar.anchoredPosition.y);
         }
 
         public void ShowStars(int count)
@@ -143,44 +154,37 @@ namespace PuffleWild
             if (level != null && level.berryGoals.Length == 0 && level.clearSnow) goalItems[0].amount.text = left.ToString();
         }
 
-        void Update()
+        public IEnumerator ShowBrief()
         {
-            if (level == null) return;
-            if (shownScore != realScore)
-            {
-                int step = Mathf.Max(5, Mathf.CeilToInt((realScore - shownScore) * Time.deltaTime * 6f));
-                shownScore = Mathf.Min(realScore, shownScore + step);
-                scoreText.text = shownScore.ToString("N0");
-            }
-            float full = Mathf.Max(1, level.star3);
-            float third = 1f / 3f, k;
-            if (shownScore <= level.star1) k = third * shownScore / Mathf.Max(1, level.star1);
-            else if (shownScore <= level.star2) k = third + third * (shownScore - level.star1) / Mathf.Max(1, level.star2 - level.star1);
-            else k = 2f * third + third * (shownScore - level.star2) / Mathf.Max(1f, full - level.star2);
-            ratingFill.fillAmount = Mathf.Clamp01(k);
-        }
-
-        public IEnumerator HighlightGoals()
-        {
+            limitGlow.gameObject.SetActive(true);
+            yield return Highlight(limitIcon.rectTransform, limitGlow, LimitIconSize, LimitGlow);
+            Sounds.Play(Sound.GoalShown);
+            yield return Highlight(limitText.rectTransform, limitGlow, GoalSize, LimitGlow);
+            limitGlow.gameObject.SetActive(false);
             goalGlow.gameObject.SetActive(true);
-            if (goalText.gameObject.activeSelf) yield return Highlight(goalText.rectTransform, ScoreGlow);
+            if (goalText.gameObject.activeSelf) yield return HighlightGoal(goalText.rectTransform, ScoreGlow);
             foreach (GoalItem g in goalItems)
-                if (g.root.activeSelf) yield return Highlight((RectTransform)g.root.transform, g.color == BerryColor.None ? SnowGlow : BerryGlow);
+                if (g.root.activeSelf) yield return HighlightGoal((RectTransform)g.root.transform, g.color == BerryColor.None ? SnowGlow : BerryGlow);
             goalGlow.gameObject.SetActive(false);
         }
 
-        IEnumerator Highlight(RectTransform goal, float glow)
+        IEnumerator HighlightGoal(RectTransform goal, float glowSize)
         {
             Sounds.Play(Sound.GoalShown);
-            goalGlow.anchoredPosition = goal.anchoredPosition;
-            yield return Tween.Run(GrowTime, k => Enlarge(goal, glow, Tween.EaseOut(k)));
-            yield return Tween.Run(ShrinkTime, k => Enlarge(goal, glow, 1f - Tween.EaseOut(k)));
+            return Highlight(goal, goalGlow, GoalSize, glowSize);
         }
 
-        void Enlarge(RectTransform goal, float glow, float amount)
+        static IEnumerator Highlight(RectTransform item, RectTransform glow, float size, float glowSize)
         {
-            goal.localScale = Vector3.one * Mathf.Lerp(1f, GoalSize, amount);
-            goalGlow.localScale = Vector3.one * glow * amount;
+            glow.anchoredPosition = item.anchoredPosition;
+            yield return Tween.Run(GrowTime, k => Enlarge(item, glow, size, glowSize, Tween.EaseOut(k)));
+            yield return Tween.Run(ShrinkTime, k => Enlarge(item, glow, size, glowSize, 1f - Tween.EaseOut(k)));
+        }
+
+        static void Enlarge(RectTransform item, RectTransform glow, float size, float glowSize, float amount)
+        {
+            item.localScale = Vector3.one * Mathf.Lerp(1f, size, amount);
+            glow.localScale = Vector3.one * glowSize * amount;
         }
 
         public void FloatPoints(int points, Vector3 where)
@@ -190,21 +194,17 @@ namespace PuffleWild
 
         public void FloatBonus(string text)
         {
-            StartCoroutine(Rise(text, limitText.transform.position, 60f, true));
+            StartCoroutine(Rise(text, limitText.transform.position, 60f));
         }
 
-        IEnumerator Rise(string text, Vector3 where, float size, bool onScreen = false)
+        IEnumerator Rise(string text, Vector3 where, float size)
         {
             TMP_Text t = Instantiate(floatPrefab, floatRoot);
             t.text = text;
             t.fontSize = size;
             RectTransform r = t.rectTransform;
-            if (onScreen) r.position = where;
-            else
-            {
-                RectTransformUtility.ScreenPointToLocalPointInRectangle(floatRoot, view.WorldToScreenPoint(where), null, out Vector2 p);
-                r.anchoredPosition = p;
-            }
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(floatRoot, view.WorldToScreenPoint(where), null, out Vector2 p);
+            r.anchoredPosition = p;
             Vector2 from = r.anchoredPosition;
             yield return Tween.Run(0.9f, k =>
             {
@@ -256,7 +256,8 @@ namespace PuffleWild
 
         public void ShowMessage(string which, bool needsTap)
         {
-            ShowText(texts.Get(which == "goal" ? goalMetKey : chargedKey), HandlerPose.Puffles, needsTap);
+            if (which == "goal") talk.Open(HandlerPose.Goal, texts.Get(goalMetKey), needsTap, off => SaveData.GoalMessageOff = off);
+            else ShowText(texts.Get(chargedKey), HandlerPose.Puffles, needsTap);
         }
 
         public void ShowText(string text, HandlerPose pose, bool needsTap)
