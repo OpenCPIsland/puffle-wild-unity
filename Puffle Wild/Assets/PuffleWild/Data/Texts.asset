@@ -286,12 +286,12 @@ MonoBehaviour:
     - "\u0421\u043C\u043E\u0442\u0440\u0438, \u0442\u0443\u0442 \u0435\u0441\u0442\u044C \u0434\u0438\u043A\u0438\u0439 \u043F\u0430\u0444\u043B. \u0412\u044B\u043F\u043E\u043B\u043D\u0438 \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u0443\u044E \u0437\u0430\u0434\u0430\u0447\u0443, \u0447\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0435\u0433\u043E \u0432 \u0441\u0432\u043E\u044E \u043A\u043E\u043B\u043B\u0435\u043A\u0446\u0438\u044E!"
   - key: pw_ph.assetsspeechbubble_container.ph_dontshowagain_text
     texts:
-    - "Don't Show Again"
-    - "Nicht mehr anzeigen"
-    - "No volver a mostrar"
-    - "Ne plus afficher"
-    - "N\u00e3o mostrar de novo"
-    - "\u0411\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0442\u044c"
+    - Don't Show Again
+    - Nicht mehr anzeigen
+    - No volver a mostrar
+    - Ne plus afficher
+    - "N\xE3o mostrar de novo"
+    - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043D\u0435 \u043F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C"
   - key: pw_ph.assetsspeechbubble_container.ph_reward_wildpuffle_collection_prompt_text
     texts:
     - To see your puffles, tap the My Puffles button in the corner.
@@ -1600,97 +1600,101 @@ MonoBehaviour:
     - "\u0412\u044B\u0445\u043E\u0434"
   - key: pw_help.settings_btn.__common_librarybuttonslib_grn_btn.grn_btn_up_text
     texts:
-    - "Power-Ups"
-    - "Power-ups"
-    - "Poderes"
-    - "Pouvoirs"
-    - "Habilidades"
+    - Power-Ups
+    - Power-ups
+    - Poderes
+    - Pouvoirs
+    - Habilidades
     - "\u0423\u0441\u0438\u043B\u0435\u043D\u0438\u044F"
   - key: pw_ph.assetsspeechbubble_container.ph_intro_welcome_text
     texts:
-    - "G'day adventurers! These wilds are full of powerful puffle creatures."
-    - "Hallo Abenteurer! Diese Wildnis ist voller starker Puffle-Wesen."
+    - G'day adventurers! These wilds are full of powerful puffle creatures.
+    - Hallo Abenteurer! Diese Wildnis ist voller starker Puffle-Wesen.
     - "\xA1Buen d\xEDa, aventureros! Este bosque est\xE1 lleno de criaturas puffl\xEDsticas poderosas."
-    - "Bonjour aventuriers ! La nature est remplie de puissants puffles."
+    - Bonjour aventuriers ! La nature est remplie de puissants puffles.
     - "Bom dia, gurizada! Estas florestas est\xE3o cheias de seres puff\xEDsticos poderosos."
     - "\u041F\u0440\u0438\u0432\u0435\u0442, \u043B\u044E\u0431\u0438\u0442\u0435\u043B\u044C \u043F\u0440\u0438\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0439! \u0412 \u044D\u0442\u0438\u0445 \u043B\u0435\u0441\u0430\u0445 \u0432\u043E\u0434\u044F\u0442\u0441\u044F \u0443\u0434\u0438\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0435 \u043F\u0430\u0444\u043B\u044B."
   - key: pw_ph.assetsspeechbubble_container.ph_tutorial_levelfour_g_text
     texts:
-    - "You're on your way mate! You'll soon discover more puffle creatures in the wilds."
-    - "Du bist auf dem richtigen Weg! Sicher wirst du bald noch mehr Puffles in der Wildnis entdecken."
+    - You're on your way mate! You'll soon discover more puffle creatures in the wilds.
+    - Du bist auf dem richtigen Weg! Sicher wirst du bald noch mehr Puffles in der Wildnis entdecken.
     - "\xA1Ya est\xE1s en camino! En el bosque descubrir\xE1s m\xE1s criaturas puffl\xEDsticas."
     - "Tu es sur la bonne voie ! Je pense que tu d\xE9couvriras bient\xF4t d'autres puffles dans la nature."
     - "Massa! Voc\xEA est\xE1 no caminho certo! Acho que voc\xEA descobrir\xE1 mais puffles no bosque selvagem em breve."
     - "\u0417\u0430\u043C\u0435\u0447\u0430\u0442\u0435\u043B\u044C\u043D\u043E \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442\u0441\u044F! \u0421\u043A\u043E\u0440\u043E \u0442\u044B \u043D\u0430\u0432\u0435\u0440\u043D\u044F\u043A\u0430 \u0432\u0441\u0442\u0440\u0435\u0442\u0438\u0448\u044C\u0441\u044F \u0441 \u043D\u043E\u0432\u044B\u043C\u0438 \u043F\u0430\u0444\u043B\u0430\u043C\u0438."
   - key: game.puffle_found
     texts:
-    - "You found the\n{0}!"
-    - "Du hast gefunden:\n{0}!"
+    - 'You found the
+
+      {0}!'
+    - 'Du hast gefunden:
+
+      {0}!'
     - "\xA1Encontraste:\n{0}!"
     - "Tu as trouv\xE9 :\n{0} !"
     - "Voc\xEA encontrou:\n{0}!"
     - "\u041D\u043E\u0432\u0430\u044F \u043D\u0430\u0445\u043E\u0434\u043A\u0430:\n{0}!"
   - key: pw_help.assetshelp_menu.header_help_text
     texts:
-    - "Help Menu"
+    - Help Menu
     - "Hilfe-Men\xFC"
     - "Men\xFA Ayuda"
-    - "Menu d'aide"
-    - "Ajuda"
+    - Menu d'aide
+    - Ajuda
     - "\u041C\u0435\u043D\u044E \u043F\u043E\u043C\u043E\u0449\u0438"
   - key: levelstart.assetheader_items.header_number_level
     texts:
-    - "Level"
-    - "Level"
-    - "Nivel"
-    - "Niveau"
+    - Level
+    - Level
+    - Nivel
+    - Niveau
     - "N\xEDvel"
     - "\u0423\u0440\u043E\u0432\u0435\u043D\u044C"
   - key: level_start.berries
     texts:
-    - "O'berries:"
-    - "O-Beeren:"
-    - "Puffitos silvestres:"
-    - "Baies :"
-    - "Puffitos:"
+    - 'O''berries:'
+    - 'O-Beeren:'
+    - 'Puffitos silvestres:'
+    - 'Baies :'
+    - 'Puffitos:'
     - "\u042F\u0433\u043E\u0434\u044B \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438:"
   - key: pw_map.assetsremind_last_node_text
     texts:
     - "Don\u2019t stop now!\nMore challenges and puffles to collect in the Wild Woods.\nEnter near level 9"
-    - "H\u00f6r jetzt noch nicht auf!\nHerausforderungen und Puffles zum Sammeln im Wilden Wald.\nEintritt in der N\u00e4he von Level 9"
-    - "\u00a1No pares!\nDescubre m\u00e1s retos y puffles en el \nBosque salvaje. Entra por la \npuerta cerca del nivel 9."
-    - "N\u2019abandonne pas !\nD'autres d\u00e9fis t'attendent dans les Bois Sauvages, pr\u00e8s du niveau 9."
-    - "N\u00e3o pare agora!\nMais desafios e puffles no Bosque Selvagem.\nEntrada pr\u00f3ximo ao n\u00edvel 9."
-    - "\u041d\u0435 \u043e\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0439\u0441\u044f!\n\u0415\u0449\u0435 \u0431\u043e\u043b\u044c\u0448\u0435 \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438\u0439 \u0438 \u043f\u0430\u0444\u043b\u043e\u0432 \u0436\u0434\u0451\u0442 \u0432 \u0414\u0438\u043a\u043e\u043c \u043b\u0435\u0441\u0443.\n\u0412\u0445\u043e\u0434 \u0440\u044f\u0434\u043e\u043c \u0441 \u0443\u0440\u043e\u0432\u043d\u0435\u043c 9."
+    - "H\xF6r jetzt noch nicht auf!\nHerausforderungen und Puffles zum Sammeln im Wilden Wald.\nEintritt in der N\xE4he von Level 9"
+    - "\xA1No pares!\nDescubre m\xE1s retos y puffles en el \nBosque salvaje. Entra por la \npuerta cerca del nivel 9."
+    - "N\u2019abandonne pas !\nD'autres d\xE9fis t'attendent dans les Bois Sauvages, pr\xE8s du niveau 9."
+    - "N\xE3o pare agora!\nMais desafios e puffles no Bosque Selvagem.\nEntrada pr\xF3ximo ao n\xEDvel 9."
+    - "\u041D\u0435 \u043E\u0441\u0442\u0430\u043D\u0430\u0432\u043B\u0438\u0432\u0430\u0439\u0441\u044F!\n\u0415\u0449\u0435 \u0431\u043E\u043B\u044C\u0448\u0435 \u0438\u0441\u043F\u044B\u0442\u0430\u043D\u0438\u0439 \u0438 \u043F\u0430\u0444\u043B\u043E\u0432 \u0436\u0434\u0451\u0442 \u0432 \u0414\u0438\u043A\u043E\u043C \u043B\u0435\u0441\u0443.\n\u0412\u0445\u043E\u0434 \u0440\u044F\u0434\u043E\u043C \u0441 \u0443\u0440\u043E\u0432\u043D\u0435\u043C 9."
   - key: pw_ph.assetsspeechbubble_container.ph_wild_woods_available_earn_stars
     texts:
     - "Wild Woods is ready to be explored! Earn 70 star O\u2019berries to enter."
-    - "Du kannst jetzt den Wilden Wald erforschen! Hol dir 70 Stern-O-Beeren, um ihn zu \u00f6ffnen."
-    - "\u00a1El bosque salvaje est\u00e1 listo para que lo explores! Gana 70 Puffitos estrella para entrar."
-    - "Les Bois Sauvages peuvent maintenant \u00eatre explor\u00e9s ! Remporte 70 Baies d'\u00e9toile pour y entrer."
-    - "O Bosque Selvagem est\u00e1 pronto para ser explorado! Ganhe 70 puffitos Estrela para entrar."
-    - "\u0422\u0435\u043f\u0435\u0440\u044c \u0442\u044b \u043c\u043e\u0436\u0435\u0448\u044c \u043f\u043e\u043f\u0430\u0441\u0442\u044c \u0432 \u0414\u0438\u043a\u0438\u0435 \u043b\u0435\u0441\u0430! \u0417\u0430\u0440\u0430\u0431\u043e\u0442\u0430\u0439 70 \u044f\u0433\u043e\u0434 \u0437\u0432\u0451\u0437\u0434\u043d\u043e\u0439 \u043f\u0430\u0444\u043b\u043e\u043d\u0438\u043a\u0438, \u0447\u0442\u043e\u0431\u044b \u043f\u043e\u043f\u0430\u0441\u0442\u044c \u0442\u0443\u0434\u0430."
+    - "Du kannst jetzt den Wilden Wald erforschen! Hol dir 70 Stern-O-Beeren, um ihn zu \xF6ffnen."
+    - "\xA1El bosque salvaje est\xE1 listo para que lo explores! Gana 70 Puffitos estrella para entrar."
+    - "Les Bois Sauvages peuvent maintenant \xEAtre explor\xE9s ! Remporte 70 Baies d'\xE9toile pour y entrer."
+    - "O Bosque Selvagem est\xE1 pronto para ser explorado! Ganhe 70 puffitos Estrela para entrar."
+    - "\u0422\u0435\u043F\u0435\u0440\u044C \u0442\u044B \u043C\u043E\u0436\u0435\u0448\u044C \u043F\u043E\u043F\u0430\u0441\u0442\u044C \u0432 \u0414\u0438\u043A\u0438\u0435 \u043B\u0435\u0441\u0430! \u0417\u0430\u0440\u0430\u0431\u043E\u0442\u0430\u0439 70 \u044F\u0433\u043E\u0434 \u0437\u0432\u0451\u0437\u0434\u043D\u043E\u0439 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043F\u0430\u0441\u0442\u044C \u0442\u0443\u0434\u0430."
   - key: pw_map.assetsgate_node_popup.descriptive_node_text
     texts:
-    - "Use 70 star O'berries to open the Wild Woods?"
-    - "70 Stern-O-Beeren verwenden, um den Wilden Wald zu \u00f6ffnen?"
-    - "\u00bfUsar 70 Puffitos estrella para abrir el Bosque?"
-    - "Utiliser 70\u00a0baies d'\u00e9toile pour d\u00e9verrouiller les Bois Sauvages\u00a0?"
-    - "Usar 70 Puffitos-Estrela para acessar o Bosque?"
-    - "\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u044c 70 \u044f\u0433\u043e\u0434 \u0437\u0432\u0451\u0437\u0434\u043d\u043e\u0439 \u043f\u0430\u0444\u043b\u043e\u043d\u0438\u043a\u0438, \u0447\u0442\u043e\u0431\u044b \u043e\u0442\u043a\u0440\u044b\u0442\u044c \u0414\u0438\u043a\u0438\u0435 \u043b\u0435\u0441\u0430?"
+    - Use 70 star O'berries to open the Wild Woods?
+    - "70 Stern-O-Beeren verwenden, um den Wilden Wald zu \xF6ffnen?"
+    - "\xBFUsar 70 Puffitos estrella para abrir el Bosque?"
+    - "Utiliser 70\_baies d'\xE9toile pour d\xE9verrouiller les Bois Sauvages\_?"
+    - Usar 70 Puffitos-Estrela para acessar o Bosque?
+    - "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C 70 \u044F\u0433\u043E\u0434 \u0437\u0432\u0451\u0437\u0434\u043D\u043E\u0439 \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0438, \u0447\u0442\u043E\u0431\u044B \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0414\u0438\u043A\u0438\u0435 \u043B\u0435\u0441\u0430?"
   - key: alerts.snowball_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text
     texts:
-    - "OK"
-    - "Okay"
-    - "Aceptar"
-    - "OK"
-    - "OK!"
-    - "\u041e\u041a"
+    - OK
+    - Okay
+    - Aceptar
+    - OK
+    - OK!
+    - "\u041E\u041A"
   - key: pw_ph.assetsspeechbubble_container.ph_level_complete_text
     texts:
     - "Keep earning Star O\u2019berries!\nMore new levels to explore coming soon."
-    - "Hol dir weiter Stern-O-Beeren!\nWeitere Levels zum Erkunden bald erh\u00e4ltlich."
-    - "\u00a1Sigue ganando Puffitos estrella!\nPr\u00f3ximamente podr\u00e1s explorar m\u00e1s niveles."
-    - "Continue \u00e0 remporter des Baies d'\u00e9toile ! Il y aura bient\u00f4t de nouveaux niveaux \u00e0 explorer."
-    - "Continue ganhando puffitos Estrela!\nNovos n\u00edveis para explorar em breve."
-    - "\u041f\u0440\u043e\u0434\u043e\u043b\u0436\u0430\u0439 \u0437\u0430\u0440\u0430\u0431\u0430\u0442\u044b\u0432\u0430\u0442\u044c \u0437\u0432\u0451\u0437\u0434\u043d\u0443\u044e \u043f\u0430\u0444\u043b\u043e\u043d\u0438\u043a\u0443!\n\u041d\u043e\u0432\u044b\u0435 \u0443\u0440\u043e\u0432\u043d\u0438 \u0443\u0436\u0435 \u0441\u043a\u043e\u0440\u043e \u043e\u0442\u043a\u0440\u043e\u044e\u0442\u0441\u044f \u0434\u043b\u044f \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u0442\u0435\u043b\u0435\u0439."
+    - "Hol dir weiter Stern-O-Beeren!\nWeitere Levels zum Erkunden bald erh\xE4ltlich."
+    - "\xA1Sigue ganando Puffitos estrella!\nPr\xF3ximamente podr\xE1s explorar m\xE1s niveles."
+    - "Continue \xE0 remporter des Baies d'\xE9toile ! Il y aura bient\xF4t de nouveaux niveaux \xE0 explorer."
+    - "Continue ganhando puffitos Estrela!\nNovos n\xEDveis para explorar em breve."
+    - "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439 \u0437\u0430\u0440\u0430\u0431\u0430\u0442\u044B\u0432\u0430\u0442\u044C \u0437\u0432\u0451\u0437\u0434\u043D\u0443\u044E \u043F\u0430\u0444\u043B\u043E\u043D\u0438\u043A\u0443!\n\u041D\u043E\u0432\u044B\u0435 \u0443\u0440\u043E\u0432\u043D\u0438 \u0443\u0436\u0435 \u0441\u043A\u043E\u0440\u043E \u043E\u0442\u043A\u0440\u043E\u044E\u0442\u0441\u044F \u0434\u043B\u044F \u0438\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u0442\u0435\u043B\u0435\u0439."

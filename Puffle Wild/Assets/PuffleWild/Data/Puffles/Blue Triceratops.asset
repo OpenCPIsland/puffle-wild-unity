@@ -126,6 +126,12 @@ MonoBehaviour:
       loop: 1
       hideAt: -1
       props: []
+  tap:
+    segments: []
+  snuggle:
+    segments: []
+  penguinSnuggle: {fileID: 0}
   chargedSound: {fileID: 8300000, guid: 8054f1c7436bc24b38b2235646fa7f7c, type: 3}
   chargedLoop: {fileID: 0}
   powerSound: {fileID: 8300000, guid: 2a7c98cbcf254aecc4cc46fc6a48e47a, type: 3}
+  tapSounds: []

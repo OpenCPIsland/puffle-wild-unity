@@ -16,6 +16,8 @@ MonoBehaviour:
   number: 5
   bonus: 0
   givesPuffle: 0
+  lastChallenge: 0
+  celebrateEveryWin: 0
   moves: 20
   seconds: 0
   scoreGoal: 3500

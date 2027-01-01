@@ -215,6 +215,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sound: 25
   face: {fileID: 9039583547379938091}
+  still: 0
 --- !u!114 &2856917252629216609
 MonoBehaviour:
   m_ObjectHideFlags: 0
